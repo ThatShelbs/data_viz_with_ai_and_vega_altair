@@ -7827,6 +7827,27 @@ a.anchor-link {
 </div>
 </div>
 </div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9f39323a">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="How-to-use-the-AI-prompts">How to use the AI prompts<a class="anchor-link" href="#How-to-use-the-AI-prompts">¶</a></h2><p>Text in a typewriter font, like the line below, is a prompt you can copy into any AI assistant:</p>
+<div class="highlight"><pre><span></span>I'm a prompt. Copy me, paste me, and watch me turn into a chart.
+</pre></div>
+<p>You don't need to write any code. Here's how:</p>
+<ol>
+<li><strong>Copy and paste.</strong> Copy the prompt text and paste it into an AI chat like ChatGPT, Claude, Gemini or Copilot.</li>
+<li><strong>Attach the data.</strong> If a prompt names a file, like <code>datasets/disasters.csv</code>, grab it from the course's <a href="https://github.com/ThatShelbs/data_viz_with_ai_and_vega_altair/tree/main/datasets">datasets folder</a> (click the file, then the download button) and attach it to your message.</li>
+<li><strong>Look at the chart.</strong> Many chat AIs run the code and show you the chart. If yours only hands back code, run the Setup cells below, add a new code cell (<strong>+ Code</strong> in Colab), paste the code in and press play. Something look off? Tell the AI what to fix in plain words, like "sort the bars."</li>
+</ol>
+<p><strong>Prompt add-ons</strong> are a little different. They're rules, not full requests, so stick one on the end of any chart request, like "Make a bar chart of the top 10 candies in datasets/candy.csv." plus an add-on.</p>
+<p>Using an AI coding tool like Claude Code, Cursor or Copilot in VS Code? Open this course folder and paste the prompts as they are. The file paths already point to the right place.</p>
+</div>
+</div>
+</div>
+</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9c1f35ff">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -7979,7 +8000,8 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Bar charts must start the value axis at zero.</textarea>
+<div class="highlight"><pre><span></span>Bar charts must start the value axis at zero.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8050,7 +8072,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Sort bars from largest to smallest, unless the categories have a natural order (months, weekdays, age groups).</textarea>
+<div class="highlight"><pre><span></span>Sort bars from largest to smallest, unless the categories have a natural order
+(months, weekdays, age groups).
+</pre></div>
 </div>
 </div>
 </div>
@@ -8125,7 +8149,10 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Remove chart junk: no borders, no background color, light or no gridlines, no legend unless it is needed. Prefer direct data labels over an axis when there are only a few bars.</textarea>
+<div class="highlight"><pre><span></span>Remove chart junk: no borders, no background color, light or no gridlines, no
+legend unless it is needed. Prefer direct data labels over an axis when there
+are only a few bars.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8195,7 +8222,9 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Fun fact: "One dime" is not a candy. It's an actual ten-cent coin that FiveThirtyEight slipped into the matchups. It still beat Nik L Nip.</p>
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Never rotate axis labels. If category labels are long, use a horizontal bar chart.</textarea>
+<div class="highlight"><pre><span></span>Never rotate axis labels. If category labels are long, use a horizontal bar
+chart.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8281,7 +8310,9 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Notice the x-axis only labels every other decade. That's a small trick to keep the labels flat without crowding. And the good news hiding in this chart: disaster deaths have fallen dramatically since the early 1900s, even as the world's population grew.</p>
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Use at most 5 colors. Highlight the categories that matter and group the rest into a grey "Everything else".</textarea>
+<div class="highlight"><pre><span></span>Use at most 5 colors. Highlight the categories that matter and group the rest
+into a grey "Everything else".
+</pre></div>
 </div>
 </div>
 </div>
@@ -8360,7 +8391,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Label lines directly at their ends in the same color as the line, and remove the legend.</textarea>
+<div class="highlight"><pre><span></span>Label lines directly at their ends in the same color as the line, and remove the
+legend.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8435,7 +8468,9 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Pies aren't evil. With two or three very different slices (like the Iowa donut in 101) they work fine. They just fall apart the moment slices get similar or numerous.</p>
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Use a sorted bar chart instead of a pie chart unless there are 3 or fewer slices with clearly different sizes.</textarea>
+<div class="highlight"><pre><span></span>Use a sorted bar chart instead of a pie chart unless there are 3 or fewer slices
+with clearly different sizes.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8511,7 +8546,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">If there are more than 4 lines that cross each other, use small multiples (one panel per group) with shared axes instead.</textarea>
+<div class="highlight"><pre><span></span>If there are more than 4 lines that cross each other, use small multiples (one
+panel per group) with shared axes instead.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8587,7 +8624,9 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Amazon fell from about $64 to under $6 between 2000 and 2001 (the dot-com crash), then climbed to about $129 by 2010. The 2008 drop is real, but it's not the story of the decade.</p>
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Show the full available time range for context. If one period matters, highlight it with a light shaded band rather than cropping the data.</textarea>
+<div class="highlight"><pre><span></span>Show the full available time range for context. If one period matters, highlight
+it with a light shaded band rather than cropping the data.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8668,7 +8707,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Write a chart title that states the main takeaway as a short sentence, and use the subtitle for the details (what, where, when, units).</textarea>
+<div class="highlight"><pre><span></span>Write a chart title that states the main takeaway as a short sentence, and use
+the subtitle for the details (what, where, when, units).
+</pre></div>
 </div>
 </div>
 </div>
@@ -8680,17 +8721,23 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="The-whole-checklist,-ready-to-paste">The whole checklist, ready to paste<a class="anchor-link" href="#The-whole-checklist,-ready-to-paste">¶</a></h2><p>Here are all 10 prompt add-ons in one block. Paste it at the end of any chart request to an AI and you'll skip most of the "before" charts in this notebook.</p>
-<textarea rows="12" style="width:100%">Follow these chart rules:
+<div class="highlight"><pre><span></span>Follow these chart rules:
 1. Bar charts start the value axis at zero.
-2. Sort bars from largest to smallest, unless the categories have a natural order.
-3. Remove chart junk: no borders, no background color, light gridlines, no unneeded legend.
+2. Sort bars from largest to smallest, unless the categories have a natural
+   order.
+3. Remove chart junk: no borders, no background color, light gridlines, no
+   unneeded legend.
 4. Never rotate axis labels. Use horizontal bars when labels are long.
 5. Use at most 5 colors. Group minor categories into a grey "Everything else".
 6. Label lines directly at their ends instead of using a legend.
-7. Use a sorted bar chart instead of a pie unless there are 3 or fewer clearly different slices.
+7. Use a sorted bar chart instead of a pie unless there are 3 or fewer clearly
+   different slices.
 8. Use small multiples with shared axes instead of more than 4 crossing lines.
-9. Show the full time range for context and highlight the key period with a shaded band.
-10. Write a title that states the main takeaway, and put the details in the subtitle.</textarea>
+9. Show the full time range for context and highlight the key period with a
+   shaded band.
+10. Write a title that states the main takeaway, and put the details in the
+    subtitle.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8707,6 +8754,14 @@ a.anchor-link {
 <li><strong>Fewer colors.</strong> Grey is your best friend.</li>
 <li><strong>Title the takeaway.</strong> Tell people what to see.</li>
 </ol>
+<h3 id="Try-it-yourself">Try it yourself<a class="anchor-link" href="#Try-it-yourself">¶</a></h3><p>Paste this into your favorite AI assistant (and attach the CSV) to see what you get:</p>
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair and datasets/disasters.csv (columns: entity, year,
+deaths), show which type of natural disaster has killed the most people since
+1900. Leave out the "All natural disasters" rows, since they are a total. Follow
+these chart rules: start bars at zero, sort with intention, use at most 5 colors
+and grey out the rest, keep labels flat, and write a title that states the
+takeaway.
+</pre></div>
 <h2 id="Keep-learning">Keep learning<a class="anchor-link" href="#Keep-learning">¶</a></h2><ul>
 <li><a href="https://clauswilke.com/dataviz/"><em>Fundamentals of Data Visualization</em></a> by Claus Wilke: a free online book full of good and bad examples.</li>
 <li><em>How Charts Lie</em> by Alberto Cairo (2019): a fun, short read on misleading charts and how to spot them.</li>
