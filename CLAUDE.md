@@ -65,6 +65,7 @@ This is a rough outline of what I would expect.
 - `images` - course banners, assets, and data visualizations are all saved here and named with the notebook they belong to and their order, e.g. 101_1_intro_banner.png is the very first image used in the first notebook.
 - `portables` - each notebook is also exported as a .html version and saved here.
 - `scripts` - small helper scripts that rebuild the datasets, banners, and diagrams.
+- `start_jupyter.bat` and `start_jupyter.command` - double-click launchers (Windows, and Mac/Linux) that install uv if needed, run `uv sync`, and open JupyterLab in the repo folder. The Windows one also makes a `Start Jupyter.lnk` shortcut (gitignored) with the Jupyter logo from `images/jupyter_logo.ico`. Keep `.bat` files CRLF and `.command` files LF and executable (see `.gitattributes`).
 - `101_introduction_to_altair.ipynb` - history of the package, popularity of the package, age of the package, comparison with other similar packages, what makes it unique, and 10 fundamental charts (bar chart, time series, etc.)
 - `102_data_visualization_best_practices_with_altair.ipynb` - run through 10 best practices of data visualization and show a bad example and a good example of each rule in a chart
 - `103_effective_ai_prompting_with_altair.ipynb` - given a dataset, run through prompt engineering best practices and show an ineffective prompt and an effective prompt for 10 different chart types
