@@ -109,3 +109,7 @@ uv run jupyter nbconvert --to html --output-dir portables 101_introduction_to_al
 - [The Datawrapper blog](https://blog.datawrapper.de/), especially its posts on color
 
 Each notebook ends with its own reading list for that topic.
+
+## License
+
+The course notebooks, code and images are released under the [MIT License](LICENSE). The datasets keep their original licenses, listed in [Datasets and credits](#datasets-and-credits) (for example, the candy data is CC BY 4.0 from FiveThirtyEight).
