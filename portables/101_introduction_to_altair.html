@@ -7833,6 +7833,26 @@ a.anchor-link {
 </div>
 </div>
 </div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=abc1d0b1">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="How-to-use-the-AI-prompts">How to use the AI prompts<a class="anchor-link" href="#How-to-use-the-AI-prompts">¶</a></h2><p>Text in a typewriter font, like the line below, is a prompt you can copy into any AI assistant:</p>
+<div class="highlight"><pre><span></span>I'm a prompt. Copy me, paste me, and watch me turn into a chart.
+</pre></div>
+<p>You don't need to write any code. Here's how:</p>
+<ol>
+<li><strong>Copy and paste.</strong> Copy the prompt text and paste it into an AI chat like ChatGPT, Claude, Gemini or Copilot.</li>
+<li><strong>Attach the data.</strong> If a prompt names a file, like <code>datasets/candy.csv</code>, grab it from the course's <a href="https://github.com/ThatShelbs/data_viz_with_ai_and_vega_altair/tree/main/datasets">datasets folder</a> (click the file, then the download button) and attach it to your message.</li>
+<li><strong>Look at the chart.</strong> Many chat AIs run the code and show you the chart. If yours only hands back code, run the Setup cells below, add a new code cell (<strong>+ Code</strong> in Colab), paste the code in and press play. Something look off? Tell the AI what to fix in plain words, like "sort the bars."</li>
+</ol>
+<p>Using an AI coding tool like Claude Code, Cursor or Copilot in VS Code? Open this course folder and paste the prompts as they are. The file paths already point to the right place.</p>
+</div>
+</div>
+</div>
+</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c33ee4da">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -8319,7 +8339,11 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/candy.parquet, make a horizontal bar chart of the 10 candies with the highest winpercent, sorted with the biggest bar on top. Title: "Reese's wins the candy wars".</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/candy.csv, make a horizontal bar chart of the 10
+candies with the highest winpercent, sorted with the biggest bar on top. Title:
+"Reese's wins the candy wars".
+</pre></div>
 </div>
 </div>
 </div>
@@ -8404,7 +8428,11 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/stocks.parquet (columns: symbol, date, price), make a line chart of monthly price over time, one line per company. Color Google and Apple, make the rest grey, and label each line at its end instead of using a legend.</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/stocks.csv (columns: symbol, date, price), make a line
+chart of monthly price over time, one line per company. Color Google and Apple,
+make the rest grey, and label each line at its end instead of using a legend.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8471,7 +8499,11 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/iowa_electricity.parquet (columns: year, source, net_generation), make a 100% stacked area chart of each source's share by year. Fossil fuels dark blue, nuclear grey, renewables green. Legend on top.</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/iowa_electricity.csv (columns: year, source,
+net_generation), make a 100% stacked area chart of each source's share by year.
+Fossil fuels dark blue, nuclear grey, renewables green. Legend on top.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8532,7 +8564,11 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/penguins.parquet, make a scatter plot of flipper_length_mm (x) vs body_mass_g (y), colored by species. Don't force the axes to start at zero.</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/penguins.csv, make a scatter plot of flipper_length_mm
+(x) vs body_mass_g (y), colored by species. Don't force the axes to start at
+zero.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8592,7 +8628,10 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/seattle_weather.parquet, make a histogram of temp_max with 2 degree bins. Y axis is the number of days.</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/seattle_weather.csv, make a histogram of temp_max with
+2 degree bins. Y axis is the number of days.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8652,7 +8691,10 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/cars.parquet, make a horizontal box plot of miles_per_gallon by origin, sorted by median with the highest on top.</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/cars.csv, make a horizontal box plot of
+miles_per_gallon by origin, sorted by median with the highest on top.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8720,7 +8762,11 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/coffee_shop.parquet, total the cups per day, then make a heatmap with month (Jan to Dec) on x, weekday (Monday to Sunday) on y, and average cups per day as viridis color.</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/coffee_shop.csv, total the cups per day, then make a
+heatmap with month (Jan to Dec) on x, weekday (Monday to Sunday) on y, and
+average cups per day as viridis color.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8783,7 +8829,11 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/barley.parquet, make a horizontal grouped bar chart of average yield by site, with 1931 and 1932 side by side (use yOffset). 1931 in grey, 1932 in blue.</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/barley.csv, make a horizontal grouped bar chart of
+average yield by site, with 1931 and 1932 side by side (use yOffset). 1931 in
+grey, 1932 in blue.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8858,7 +8908,10 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/iowa_electricity.parquet, keep only 2017 and make a donut chart of net_generation by source with percentage labels on each slice.</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/iowa_electricity.csv, keep only 2017 and make a donut
+chart of net_generation by source with percentage labels on each slice.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8921,7 +8974,11 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<textarea rows="3" style="width:100%">Using Altair and datasets/gapminder.parquet, make small multiples of life_expect over year: one thin line per country, one panel per region, 3 columns, same y-axis range in every panel.</textarea>
+<p><strong>Try it with AI:</strong></p>
+<div class="highlight"><pre><span></span>Using Altair and datasets/gapminder.csv, make small multiples of life_expect
+over year: one thin line per country, one panel per region, 3 columns, same
+y-axis range in every panel.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8941,7 +8998,11 @@ a.anchor-link {
 <li>Ten charts (bar, line, area, scatter, histogram, box plot, heatmap, grouped bar, donut and small multiples) will get you through most days.</li>
 </ol>
 <h3 id="Try-it-yourself">Try it yourself<a class="anchor-link" href="#Try-it-yourself">¶</a></h3><p>Paste this into your favorite AI assistant and see what you get:</p>
-<textarea rows="4" style="width:100%">I'm learning Vega-Altair in Python. Using datasets/coffee_shop.parquet (columns: date, weekday, month, drink, cups, price, revenue), make a horizontal bar chart of total revenue by drink, sorted biggest on top, with a title that states the main takeaway. Keep the code short and add a comment on each step.</textarea>
+<div class="highlight"><pre><span></span>I'm learning Vega-Altair in Python. Using datasets/coffee_shop.csv (columns:
+date, weekday, month, drink, cups, price, revenue), make a horizontal bar chart
+of total revenue by drink, sorted biggest on top, with a title that states the
+main takeaway. Keep the code short and add a comment on each step.
+</pre></div>
 <h2 id="Keep-learning">Keep learning<a class="anchor-link" href="#Keep-learning">¶</a></h2><ul>
 <li><a href="https://altair-viz.github.io/">Vega-Altair documentation</a> and its <a href="https://altair-viz.github.io/gallery/index.html">example gallery</a>: hundreds of charts with code you can copy.</li>
 <li><a href="https://uwdata.github.io/visualization-curriculum/">Visualization Curriculum</a> from the UW Interactive Data Lab: a free, deeper course built on Altair.</li>

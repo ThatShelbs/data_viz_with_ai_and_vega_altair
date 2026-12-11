@@ -7817,10 +7817,30 @@ a.anchor-link {
 <h1 id="103:-Effective-AI-Prompting-with-Altair">103: Effective AI Prompting with Altair<a class="anchor-link" href="#103:-Effective-AI-Prompting-with-Altair">¶</a></h1><p>AI can write chart code faster than any human. It just can't read your mind. Ask for "a chart of movies" and it will happily hand you <em>a</em> chart of movies, with every decision you didn't make filled in by a guess.</p>
 <p>This notebook fixes that. You'll see <strong>10 chart types</strong>, each made twice from the same dataset:</p>
 <ol>
-<li><strong>The vague prompt</strong>, the one-liner most of us type first, and the kind of chart it usually produces</li>
+<li><strong>The ineffective prompt</strong>, the vague one-liner most of us type first, and the kind of chart it usually produces</li>
 <li><strong>The effective prompt</strong>, written with the six-part recipe below, and the chart it produces</li>
 </ol>
-<p>A quick note on honesty: the "vague" charts are representative of what AI assistants commonly return for a one-line request. They do exactly what you said and pick defaults for everything else. Your AI might do a little better or a little worse on any given day. The effective prompts are written so that almost any modern assistant will land close to the result shown.</p>
+<p>A quick note on honesty: the "ineffective" charts are representative of what AI assistants commonly return for a one-line request. They do exactly what you said and pick defaults for everything else. Your AI might do a little better or a little worse on any given day. The effective prompts are written so that almost any modern assistant will land close to the result shown.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7512830d">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="How-to-use-the-AI-prompts">How to use the AI prompts<a class="anchor-link" href="#How-to-use-the-AI-prompts">¶</a></h2><p>Text in a typewriter font, like the line below, is a prompt you can copy into any AI assistant:</p>
+<div class="highlight"><pre><span></span>I'm a prompt. Copy me, paste me, and watch me turn into a chart.
+</pre></div>
+<p>You don't need to write any code. Here's how:</p>
+<ol>
+<li><strong>Copy and paste.</strong> Copy the prompt text and paste it into an AI chat like ChatGPT, Claude, Gemini or Copilot.</li>
+<li><strong>Attach the data.</strong> If a prompt names a file, like <code>datasets/movies.csv</code>, grab it from the course's <a href="https://github.com/ThatShelbs/data_viz_with_ai_and_vega_altair/tree/main/datasets">datasets folder</a> (click the file, then the download button) and attach it to your message.</li>
+<li><strong>Look at the chart.</strong> Many chat AIs run the code and show you the chart. If yours only hands back code, run the Setup cells below, add a new code cell (<strong>+ Code</strong> in Colab), paste the code in and press play. Something look off? Tell the AI what to fix in plain words, like "sort the bars."</li>
+</ol>
+<p>Using an AI coding tool like Claude Code, Cursor or Copilot in VS Code? Open this course folder and paste the prompts as they are. The file paths already point to the right place.</p>
 </div>
 </div>
 </div>
@@ -7842,15 +7862,19 @@ a.anchor-link {
 <li><strong>Check</strong>: how the AI should prove it worked (print the numbers, save the image)</li>
 </ol>
 <p>Copy this template and fill in the blanks:</p>
-<textarea rows="9" style="width:100%">Using Python and Vega-Altair:
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
 GOAL: [the question this chart should answer]
 AUDIENCE: [who reads it, and how fast]
 DATA: [file path]. Columns: [name (type, units, any missing values)]
-CHART: [chart type]. x = [column], y = [column], color = [column or "one color"]. Sort [how].
-STYLE: [palette], flat axis labels, [labels on bars/lines?], no legend unless needed.
-TITLE: a short sentence stating the takeaway. Subtitle: what, where, when, units.
+CHART: [chart type]. x = [column], y = [column], color = [column or "one
+  color"]. Sort [how].
+STYLE: [palette], flat axis labels, [labels on bars/lines?], no legend unless
+  needed.
+TITLE: a short sentence stating the takeaway. Subtitle: what, where, when,
+  units.
 CHECK: print the numbers behind the chart, then save it as a PNG.
-Keep the code short and simple, with a comment on each step.</textarea>
+Keep the code short and simple, with a comment on each step.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8079,8 +8103,9 @@ Keep the code short and simple, with a comment on each step.</textarea>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="1.-Bar-chart">1. Bar chart<a class="anchor-link" href="#1.-Bar-chart">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Make a bar chart of movies by genre.</textarea>
+<h2 id="1.-Bar-chart">1. Bar chart<a class="anchor-link" href="#1.-Bar-chart">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Make a bar chart of movies by genre.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8125,14 +8150,18 @@ Keep the code short and simple, with a comment on each step.</textarea>
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> the AI had to guess <em>what</em> to measure, so it counted movies. The labels are sideways, the bars are alphabetical, and there's a mystery bar for movies with no genre. Nothing is technically incorrect. It just doesn't say anything.</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="8" style="width:100%">Using Python and Vega-Altair:
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
 GOAL: Show which movie genres earn the most money per film.
 AUDIENCE: A studio executive skimming a slide.
-DATA: datasets/movies.parquet. Columns: major_genre (text, some missing), worldwide_gross (US dollars).
-CHART: Horizontal bar chart of the MEDIAN worldwide_gross per genre. Drop missing genres and genres with fewer than 20 movies. Sort biggest on top.
-STYLE: One color (#31688E). Label each bar with its value like "$134M" and hide the x-axis. Flat labels.
+DATA: datasets/movies.csv. Columns: major_genre (text, some missing),
+  worldwide_gross (US dollars).
+CHART: Horizontal bar chart of the MEDIAN worldwide_gross per genre. Drop
+  missing genres and genres with fewer than 20 movies. Sort biggest on top.
+STYLE: One color (#31688E). Label each bar with its value like "$134M" and hide
+  the x-axis. Flat labels.
 TITLE: State the takeaway. Subtitle explains the metric.
-CHECK: Print the median per genre, then save as a PNG.</textarea>
+CHECK: Print the median per genre, then save as a PNG.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8208,8 +8237,9 @@ Thriller/Suspense  $40M
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="2.-Line-chart">2. Line chart<a class="anchor-link" href="#2.-Line-chart">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Plot movie box office over time.</textarea>
+<h2 id="2.-Line-chart">2. Line chart<a class="anchor-link" href="#2.-Line-chart">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Plot movie box office over time.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8254,14 +8284,18 @@ Thriller/Suspense  $40M
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> one line connecting 3,000 movies in date order is a seismograph, not a chart. "Over time" could mean years, months or seasons, and the AI picked "every single day."</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="8" style="width:100%">Using Python and Vega-Altair:
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
 GOAL: Show which time of year movies earn the most (seasonality, not a trend).
 AUDIENCE: A marketing team planning release dates.
-DATA: datasets/movies.parquet. Columns: release_date (date), worldwide_gross (US dollars).
-CHART: Line chart with points. x = release month (Jan to Dec, short names, flat labels). y = MEDIAN worldwide_gross in millions.
-STYLE: One color (#31688E). Label only the summer peak, the holiday peak and the worst month, like "$70M". Light gridlines only.
+DATA: datasets/movies.csv. Columns: release_date (date), worldwide_gross (US
+  dollars).
+CHART: Line chart with points. x = release month (Jan to Dec, short names, flat
+  labels). y = MEDIAN worldwide_gross in millions.
+STYLE: One color (#31688E). Label only the summer peak, the holiday peak and the
+  worst month, like "$70M". Light gridlines only.
 TITLE: State the takeaway. Subtitle explains median and the years covered.
-CHECK: Print the median per month, then save as a PNG.</textarea>
+CHECK: Print the median per month, then save as a PNG.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8326,8 +8360,9 @@ CHECK: Print the median per month, then save as a PNG.</textarea>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="3.-Scatter-plot">3. Scatter plot<a class="anchor-link" href="#3.-Scatter-plot">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Scatter plot of budget vs gross.</textarea>
+<h2 id="3.-Scatter-plot">3. Scatter plot<a class="anchor-link" href="#3.-Scatter-plot">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Scatter plot of budget vs gross.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8372,14 +8407,21 @@ CHECK: Print the median per month, then save as a PNG.</textarea>
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> a few mega-hits stretch the axes, so 95% of movies are crushed into the bottom-left corner. There's no reference for "good" or "bad," and the numbers on the axes have nine digits.</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="9" style="width:100%">Using Python and Vega-Altair:
-GOAL: Show how many movies made back their production budget at the worldwide box office.
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
+GOAL: Show how many movies made back their production budget at the worldwide
+  box office.
 AUDIENCE: Film students who know movies but not statistics.
-DATA: datasets/movies.parquet. Columns: production_budget, worldwide_gross (both US dollars, some missing or zero). Budgets under $100,000 are data errors, drop them.
-CHART: Scatter plot, budget on x, worldwide gross on y, both on LOG scales in millions. Drop missing and zero values. Add a dashed diagonal "break-even" line where gross = budget.
-STYLE: Small, semi-transparent circles. Color: made back budget = #31688E, did not = #ED6925. Legend on top. Only label powers of ten on the log axes.
+DATA: datasets/movies.csv. Columns: production_budget, worldwide_gross (both US
+  dollars, some missing or zero). Budgets under $100,000 are data errors, drop
+  them.
+CHART: Scatter plot, budget on x, worldwide gross on y, both on LOG scales in
+  millions. Drop missing and zero values. Add a dashed diagonal "break-even"
+  line where gross = budget.
+STYLE: Small, semi-transparent circles. Color: made back budget = #31688E, did
+  not = #ED6925. Legend on top. Only label powers of ten on the log axes.
 TITLE: State the share that broke even. Subtitle explains how to read the line.
-CHECK: Print the share of movies above the line, then save as a PNG.</textarea>
+CHECK: Print the share of movies above the line, then save as a PNG.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8460,8 +8502,9 @@ CHECK: Print the share of movies above the line, then save as a PNG.</textarea>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="4.-Histogram">4. Histogram<a class="anchor-link" href="#4.-Histogram">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Histogram of movie ratings.</textarea>
+<h2 id="4.-Histogram">4. Histogram<a class="anchor-link" href="#4.-Histogram">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Histogram of movie ratings.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8506,14 +8549,16 @@ CHECK: Print the share of movies above the line, then save as a PNG.</textarea>
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> not much is broken, which makes it a sneaky one. But the bins are chunky, the axis titles are raw column names, and the reader is left to work out the point on their own.</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="8" style="width:100%">Using Python and Vega-Altair:
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
 GOAL: Show what a typical IMDb rating looks like and how spread out ratings are.
 AUDIENCE: Movie fans on social media.
-DATA: datasets/movies.parquet. Column: imdb_rating (0 to 10, some missing).
-CHART: Histogram with bins 0.5 wide. Add a dashed vertical line at the median with a small label "median 6.4".
+DATA: datasets/movies.csv. Column: imdb_rating (0 to 10, some missing).
+CHART: Histogram with bins 0.5 wide. Add a dashed vertical line at the median
+  with a small label "median 6.4".
 STYLE: One color (#31688E), small gaps between bars, plain-English axis titles.
 TITLE: State where most movies land. Subtitle gives the number of movies.
-CHECK: Print the median and the middle 50% range, then save as a PNG.</textarea>
+CHECK: Print the median and the middle 50% range, then save as a PNG.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8579,8 +8624,9 @@ CHECK: Print the median and the middle 50% range, then save as a PNG.</textarea>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="5.-Box-plot">5. Box plot<a class="anchor-link" href="#5.-Box-plot">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Box plot of ratings by MPAA rating.</textarea>
+<h2 id="5.-Box-plot">5. Box plot<a class="anchor-link" href="#5.-Box-plot">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Box plot of ratings by MPAA rating.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8625,14 +8671,17 @@ CHECK: Print the median and the middle 50% range, then save as a PNG.</textarea>
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> the groups include blanks, an "Open" category with 2 movies and "NC-17" with 8, which all add noise. G, PG, PG-13 and R have a natural order (from family friendly to grown-ups only) that alphabetical order happens to get right here mostly by luck.</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="8" style="width:100%">Using Python and Vega-Altair:
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
 GOAL: Compare IMDb ratings across the four main MPAA ratings.
 AUDIENCE: Parents deciding whether "family friendly" means "worse".
-DATA: datasets/movies.parquet. Columns: mpaa_rating (text), imdb_rating (0 to 10). Keep only G, PG, PG-13 and R.
-CHART: Horizontal box plot, one box per MPAA rating in the order G, PG, PG-13, R from top to bottom. Show outliers.
+DATA: datasets/movies.csv. Columns: mpaa_rating (text), imdb_rating (0 to 10).
+  Keep only G, PG, PG-13 and R.
+CHART: Horizontal box plot, one box per MPAA rating in the order G, PG, PG-13, R
+  from top to bottom. Show outliers.
 STYLE: One color (#31688E), white median line. Plain-English axis title.
 TITLE: State the takeaway. Subtitle explains what the box shows.
-CHECK: Print the median IMDb rating for each group, then save as a PNG.</textarea>
+CHECK: Print the median IMDb rating for each group, then save as a PNG.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8693,8 +8742,9 @@ Name: imdb_rating, dtype: float64
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="6.-Heatmap">6. Heatmap<a class="anchor-link" href="#6.-Heatmap">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Heatmap of genre and MPAA rating.</textarea>
+<h2 id="6.-Heatmap">6. Heatmap<a class="anchor-link" href="#6.-Heatmap">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Heatmap of genre and MPAA rating.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8740,14 +8790,20 @@ Name: imdb_rating, dtype: float64
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> raw counts mostly tell you which genres are common (lots of dramas and comedies). The interesting question is the <em>mix</em> within each genre, and the AI had no way of knowing that's what you wanted.</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="9" style="width:100%">Using Python and Vega-Altair:
-GOAL: Show the mix of MPAA ratings within each genre (e.g. what share of horror movies are rated R).
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
+GOAL: Show the mix of MPAA ratings within each genre (e.g. what share of horror
+  movies are rated R).
 AUDIENCE: A streaming service's content team.
-DATA: datasets/movies.parquet. Columns: major_genre, mpaa_rating. Keep G, PG, PG-13, R. Drop genres with fewer than 20 movies.
-CHART: Heatmap. Columns = G, PG, PG-13, R in that order. Rows = genres sorted by share rated R (highest on top). Color = share of the genre's movies (each row adds to 100%).
-STYLE: Viridis. Write the percentage in every cell, in white or black depending on the background. Flat labels, no legend.
+DATA: datasets/movies.csv. Columns: major_genre, mpaa_rating. Keep G, PG, PG-13,
+  R. Drop genres with fewer than 20 movies.
+CHART: Heatmap. Columns = G, PG, PG-13, R in that order. Rows = genres sorted by
+  share rated R (highest on top). Color = share of the genre's movies (each row
+  adds to 100%).
+STYLE: Viridis. Write the percentage in every cell, in white or black depending
+  on the background. Flat labels, no legend.
 TITLE: State the most striking pattern.
-CHECK: Print the table of shares, then save as a PNG.</textarea>
+CHECK: Print the table of shares, then save as a PNG.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8829,8 +8885,9 @@ Western            0.00  0.00   0.52  0.48
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="7.-Top-10-ranking">7. Top 10 ranking<a class="anchor-link" href="#7.-Top-10-ranking">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Show me the top 10 highest grossing movies.</textarea>
+<h2 id="7.-Top-10-ranking">7. Top 10 ranking<a class="anchor-link" href="#7.-Top-10-ranking">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Show me the top 10 highest grossing movies.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8876,14 +8933,19 @@ Western            0.00  0.00   0.52  0.48
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> long movie titles on a sideways axis, alphabetical order (so the ranking is lost), and y-axis numbers like 3,000,000,000. The data is right and the chart still fails at its only job: show the ranking.</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="8" style="width:100%">Using Python and Vega-Altair:
-GOAL: Show the 10 highest grossing movies worldwide and how far ahead number 1 is.
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
+GOAL: Show the 10 highest grossing movies worldwide and how far ahead number 1
+  is.
 AUDIENCE: Readers of a fun movie trivia newsletter.
-DATA: datasets/movies.parquet. Columns: title, release_year, worldwide_gross (US dollars).
-CHART: Horizontal bar chart, ranked with number 1 on top. Label like "Avatar (2009)". Values in billions, labeled at the end of each bar like "$2.77B". Hide the x-axis.
+DATA: datasets/movies.csv. Columns: title, release_year, worldwide_gross (US
+  dollars).
+CHART: Horizontal bar chart, ranked with number 1 on top. Label like "Avatar
+  (2009)". Values in billions, labeled at the end of each bar like "$2.77B".
+  Hide the x-axis.
 STYLE: Highlight number 1 in #ED6925, the rest in #31688E.
 TITLE: State the takeaway.
-CHECK: Print the 10 titles and values, then save as a PNG.</textarea>
+CHECK: Print the 10 titles and values, then save as a PNG.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8958,8 +9020,9 @@ The Lord of the Rings: The Return of the King (2003) $1.13B
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="8.-Small-multiples">8. Small multiples<a class="anchor-link" href="#8.-Small-multiples">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Compare IMDb and Rotten Tomatoes ratings by genre.</textarea>
+<h2 id="8.-Small-multiples">8. Small multiples<a class="anchor-link" href="#8.-Small-multiples">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Compare IMDb and Rotten Tomatoes ratings by genre.
+</pre></div>
 </div>
 </div>
 </div>
@@ -9005,14 +9068,20 @@ The Lord of the Rings: The Return of the King (2003) $1.13B
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> 12 genres means 12 colors stacked on top of each other. You can't find any genre, let alone compare them. When the prompt says "by group," small multiples are usually the answer.</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="9" style="width:100%">Using Python and Vega-Altair:
-GOAL: Show whether critics (Rotten Tomatoes) and audiences (IMDb) agree, and whether that differs by genre.
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
+GOAL: Show whether critics (Rotten Tomatoes) and audiences (IMDb) agree, and
+  whether that differs by genre.
 AUDIENCE: A film blog's readers.
-DATA: datasets/movies.parquet. Columns: major_genre, rotten_tomatoes_rating (0 to 100), imdb_rating (0 to 10). Drop rows missing either rating.
-CHART: Small multiples, one scatter plot per genre for the 6 genres with the most movies, 3 columns, shared axes. Add a straight trend line in each panel.
-STYLE: Small semi-transparent circles in #31688E, trend line in #ED6925. Panel titles are the genre names.
+DATA: datasets/movies.csv. Columns: major_genre, rotten_tomatoes_rating (0 to
+  100), imdb_rating (0 to 10). Drop rows missing either rating.
+CHART: Small multiples, one scatter plot per genre for the 6 genres with the
+  most movies, 3 columns, shared axes. Add a straight trend line in each panel.
+STYLE: Small semi-transparent circles in #31688E, trend line in #ED6925. Panel
+  titles are the genre names.
 TITLE: State the takeaway.
-CHECK: Print the correlation between the two ratings for each genre, then save as a PNG.</textarea>
+CHECK: Print the correlation between the two ratings for each genre, then save
+  as a PNG.
+</pre></div>
 </div>
 </div>
 </div>
@@ -9083,8 +9152,9 @@ Thriller/Suspense: correlation 0.72
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="9.-Pie-chart-(or-not)">9. Pie chart (or not)<a class="anchor-link" href="#9.-Pie-chart-(or-not)">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Make a pie chart of movies by MPAA rating.</textarea>
+<h2 id="9.-Pie-chart-(or-not)">9. Pie chart (or not)<a class="anchor-link" href="#9.-Pie-chart-(or-not)">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Make a pie chart of movies by MPAA rating.
+</pre></div>
 </div>
 </div>
 </div>
@@ -9129,14 +9199,18 @@ Thriller/Suspense: correlation 0.72
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> the AI did exactly what it was told. Eight slices, including blanks and two tiny ones you can't even see. This is where a good prompt gives the AI <strong>permission to push back</strong>.</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="9" style="width:100%">Using Python and Vega-Altair:
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
 GOAL: Show what share of rated movies fall into each MPAA rating.
 AUDIENCE: A board meeting. They asked for a pie chart.
-DATA: datasets/movies.parquet. Column: mpaa_rating. Leave out missing ratings and the "Open" rating, and say how many were left out.
-CHART: If a pie chart is a poor fit for this data, tell me why in one sentence and use a better chart instead.
-STYLE: Highlight the biggest group in #ED6925 and the rest in #31688E. Label values as percentages.
+DATA: datasets/movies.csv. Column: mpaa_rating. Leave out missing ratings and
+  the "Open" rating, and say how many were left out.
+CHART: If a pie chart is a poor fit for this data, tell me why in one sentence
+  and use a better chart instead.
+STYLE: Highlight the biggest group in #ED6925 and the rest in #31688E. Label
+  values as percentages.
 TITLE: State the takeaway.
-CHECK: Print the shares, then save as a PNG.</textarea>
+CHECK: Print the shares, then save as a PNG.
+</pre></div>
 <p>A good AI reply starts with something like: <em>"Six slices with two under 1% would be hard to read, so I used a sorted bar chart."</em> Then it delivers this:</p>
 </div>
 </div>
@@ -9208,8 +9282,9 @@ CHECK: Print the shares, then save as a PNG.</textarea>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="10.-Dot-plot">10. Dot plot<a class="anchor-link" href="#10.-Dot-plot">¶</a></h2><p><strong>Vague prompt:</strong></p>
-<textarea rows="2" style="width:100%">Compare US and worldwide gross by genre.</textarea>
+<h2 id="10.-Dot-plot">10. Dot plot<a class="anchor-link" href="#10.-Dot-plot">¶</a></h2><p><strong>Ineffective prompt:</strong></p>
+<div class="highlight"><pre><span></span>Compare US and worldwide gross by genre.
+</pre></div>
 </div>
 </div>
 </div>
@@ -9258,14 +9333,19 @@ CHECK: Print the shares, then save as a PNG.</textarea>
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>What went wrong:</strong> worldwide gross already <em>includes</em> the US, so the two bars aren't even separate things. Big genres dwarf small ones, so you can't compare their mix. The real question hiding in the prompt is "which genres rely on audiences outside the US?" That's a percentage, and a dot plot shows it cleanly.</p>
 <p><strong>Effective prompt:</strong></p>
-<textarea rows="9" style="width:100%">Using Python and Vega-Altair:
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair:
 GOAL: Show which genres earn the most of their money outside the US.
 AUDIENCE: A studio's international distribution team.
-DATA: datasets/movies.parquet. Columns: major_genre, us_gross, worldwide_gross (US dollars; worldwide includes the US). Drop genres with fewer than 20 movies.
-CHART: Dot plot. For each genre, international share = 1 - (sum of us_gross / sum of worldwide_gross). Genres on y sorted highest on top, share on x as a percentage. Add a thin vertical line at 50% labeled "half from abroad".
-STYLE: Large dots in #31688E, light grey line from 0 to each dot. Label each dot with its percentage.
+DATA: datasets/movies.csv. Columns: major_genre, us_gross, worldwide_gross (US
+  dollars; worldwide includes the US). Drop genres with fewer than 20 movies.
+CHART: Dot plot. For each genre, international share = 1 - (sum of us_gross /
+  sum of worldwide_gross). Genres on y sorted highest on top, share on x as a
+  percentage. Add a thin vertical line at 50% labeled "half from abroad".
+STYLE: Large dots in #31688E, light grey line from 0 to each dot. Label each dot
+  with its percentage.
 TITLE: State the takeaway (a little humor is welcome).
-CHECK: Print the share per genre, then save as a PNG.</textarea>
+CHECK: Print the share per genre, then save as a PNG.
+</pre></div>
 </div>
 </div>
 </div>
@@ -9349,11 +9429,14 @@ Thriller/Suspense   0.498
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Prompting-is-a-conversation">Prompting is a conversation<a class="anchor-link" href="#Prompting-is-a-conversation">¶</a></h2><p>Your first prompt rarely nails it, and that's fine. Here are five follow-ups worth keeping in your back pocket:</p>
-<textarea rows="7" style="width:100%">1. "What could make this chart misleading? Fix it."
+<div class="highlight"><pre><span></span>1. "What could make this chart misleading? Fix it."
 2. "Print the numbers behind every label so I can check them."
-3. "Apply these rules: flat labels, sorted bars, no legend if you can label directly, title states the takeaway."
+3. "Apply these rules: flat labels, sorted bars, no legend if you can label
+   directly, title states the takeaway."
 4. "Explain each line of the code in plain English."
-5. "Show me two other chart types that could answer the same question, and tell me which is best and why."</textarea>
+5. "Show me two other chart types that could answer the same question, and tell
+   me which is best and why."
+</pre></div>
 <p>And one rule for you, the human: <strong>always check the numbers.</strong> AI will write code that runs, draws a beautiful chart, and is wrong. The CHECK step in every prompt above is there for a reason.</p>
 </div>
 </div>

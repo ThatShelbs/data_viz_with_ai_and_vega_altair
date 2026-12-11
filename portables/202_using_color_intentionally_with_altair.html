@@ -7822,6 +7822,27 @@ a.anchor-link {
 </div>
 </div>
 </div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6a3f43e1">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="How-to-use-the-AI-prompts">How to use the AI prompts<a class="anchor-link" href="#How-to-use-the-AI-prompts">¶</a></h2><p>Text in a typewriter font, like the line below, is a prompt you can copy into any AI assistant:</p>
+<div class="highlight"><pre><span></span>I'm a prompt. Copy me, paste me, and watch me turn into a chart.
+</pre></div>
+<p>You don't need to write any code. Here's how:</p>
+<ol>
+<li><strong>Copy and paste.</strong> Copy the prompt text and paste it into an AI chat like ChatGPT, Claude, Gemini or Copilot.</li>
+<li><strong>Attach the data.</strong> If a prompt names a file, like <code>datasets/seattle_weather.csv</code>, grab it from the course's <a href="https://github.com/ThatShelbs/data_viz_with_ai_and_vega_altair/tree/main/datasets">datasets folder</a> (click the file, then the download button) and attach it to your message.</li>
+<li><strong>Look at the chart.</strong> Many chat AIs run the code and show you the chart. If yours only hands back code, run the Setup cells below, add a new code cell (<strong>+ Code</strong> in Colab), paste the code in and press play. Something look off? Tell the AI what to fix in plain words, like "sort the bars."</li>
+</ol>
+<p><strong>Prompt add-ons</strong> are a little different. They're rules, not full requests, so stick one on the end of any chart request, like "Make a bar chart of the top 10 candies in datasets/candy.csv." plus an add-on.</p>
+<p>Using an AI coding tool like Claude Code, Cursor or Copilot in VS Code? Open this course folder and paste the prompts as they are. The file paths already point to the right place.</p>
+</div>
+</div>
+</div>
+</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8e51728c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -7978,7 +7999,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Draw all lines in light grey and highlight only [the one that matters] in a strong color, labeled directly.</textarea>
+<div class="highlight"><pre><span></span>Draw all lines in light grey and highlight only [the one that matters] in a
+strong color, labeled directly.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8050,7 +8073,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Use a single color unless color encodes a variable that is not already shown on an axis.</textarea>
+<div class="highlight"><pre><span></span>Use a single color unless color encodes a variable that is not already shown on
+an axis.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8127,7 +8152,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">For numbers that go from low to high, use a sequential palette like viridis or inferno, never a categorical one.</textarea>
+<div class="highlight"><pre><span></span>For numbers that go from low to high, use a sequential palette like viridis or
+inferno, never a categorical one.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8201,7 +8228,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">If the values have a meaningful midpoint (zero, average, 50%), use a diverging palette centered on it with domainMid.</textarea>
+<div class="highlight"><pre><span></span>If the values have a meaningful midpoint (zero, average, 50%), use a diverging
+palette centered on it with domainMid.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8279,7 +8308,9 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>In the "after," darker means more children per family. Fertility fell between 1955 and 2005 in all 63 countries in this dataset. Afghanistan, in the top row, barely changed (7.7 children per woman in 1955, 7.1 in 2005). Now look at Iran, right below it: from 7.0 to 2.0 in fifty years, one of the fastest drops ever recorded.</p>
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Never use the rainbow or jet color schemes. Use viridis, inferno or another perceptually uniform scheme.</textarea>
+<div class="highlight"><pre><span></span>Never use the rainbow or jet color schemes. Use viridis, inferno or another
+perceptually uniform scheme.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8362,7 +8393,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">If categories fall into groups, give each group its own hue and use lighter and darker shades within a group.</textarea>
+<div class="highlight"><pre><span></span>If categories fall into groups, give each group its own hue and use lighter and
+darker shades within a group.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8442,7 +8475,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Define one color scale with an explicit domain and range for each category, and reuse it in every chart so a category always has the same color.</textarea>
+<div class="highlight"><pre><span></span>Define one color scale with an explicit domain and range for each category, and
+reuse it in every chart so a category always has the same color.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8521,7 +8556,9 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Two more tricks that help everyone: label lines directly (so color isn't the only clue), and vary lightness as well as hue (so a dark line and a light line differ even without color).</p>
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Use a colorblind-safe palette. Never rely on red vs green alone. Prefer blue vs orange, and label series directly so color is not the only cue.</textarea>
+<div class="highlight"><pre><span></span>Use a colorblind-safe palette. Never rely on red vs green alone. Prefer blue vs
+orange, and label series directly so color is not the only cue.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8601,7 +8638,9 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Snow is drawn dark here instead of white, because white bars on a white page would vanish. Meaning matters, but so does being visible. (Also, yes, the "fog" days in this dataset are suspiciously common. Real data is weird. That's why we love it.)</p>
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">When categories have familiar colors (weather, temperature, political parties, brands), use those colors.</textarea>
+<div class="highlight"><pre><span></span>When categories have familiar colors (weather, temperature, political parties,
+brands), use those colors.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8674,7 +8713,9 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Prompt add-on:</strong></p>
-<textarea rows="2" style="width:100%">Pick colors that differ in lightness, not just hue, so the chart still works in black and white.</textarea>
+<div class="highlight"><pre><span></span>Pick colors that differ in lightness, not just hue, so the chart still works in
+black and white.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8685,17 +8726,21 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="The-color-checklist,-ready-to-paste">The color checklist, ready to paste<a class="anchor-link" href="#The-color-checklist,-ready-to-paste">¶</a></h2><textarea rows="12" style="width:100%">Follow these color rules:
+<h2 id="The-color-checklist,-ready-to-paste">The color checklist, ready to paste<a class="anchor-link" href="#The-color-checklist,-ready-to-paste">¶</a></h2><div class="highlight"><pre><span></span>Follow these color rules:
 1. Highlight what matters in one strong color and grey out the rest.
 2. Use a single color unless color encodes something not already on an axis.
 3. Use a sequential palette (viridis, inferno) for ordered numbers.
-4. Use a diverging palette centered on a meaningful midpoint (zero, average, 50%).
+4. Use a diverging palette centered on a meaningful midpoint (zero, average,
+   50%).
 5. Never use rainbow or jet.
 6. Give related categories shades of the same hue.
-7. Define one color scale per category (explicit domain and range) and reuse it everywhere.
-8. Be colorblind-safe: never red vs green alone, prefer blue vs orange, label directly.
+7. Define one color scale per category (explicit domain and range) and reuse it
+   everywhere.
+8. Be colorblind-safe: never red vs green alone, prefer blue vs orange, label
+   directly.
 9. Use familiar colors when they exist (sun = yellow, rain = blue).
-10. Make colors differ in lightness so the chart works in black and white.</textarea>
+10. Make colors differ in lightness so the chart works in black and white.
+</pre></div>
 </div>
 </div>
 </div>
@@ -8707,6 +8752,15 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Recap">Recap<a class="anchor-link" href="#Recap">¶</a></h2><p>Color has four jobs: <strong>sequential, diverging, categorical and highlight</strong>. Pick the job first, then the palette. And when in doubt, the most underrated color in data visualization is grey.</p>
+<h3 id="Try-it-yourself">Try it yourself<a class="anchor-link" href="#Try-it-yourself">¶</a></h3><p>Paste this into your favorite AI assistant (and attach the CSV) to see what you get:</p>
+<div class="highlight"><pre><span></span>Using Python and Vega-Altair and datasets/seattle_weather.csv (columns: date,
+precipitation, temp_max, temp_min, wind, weather), make a stacked bar chart of
+the number of days of each weather type per month. Follow these color rules: use
+familiar colors (sun = yellow, rain = blue, fog = grey), give related types
+shades of the same hue (drizzle a lighter blue than rain), make the colors
+differ in lightness so the chart works in black and white, and never use a
+rainbow.
+</pre></div>
 <h2 id="Keep-learning">Keep learning<a class="anchor-link" href="#Keep-learning">¶</a></h2><ul>
 <li><a href="https://blog.datawrapper.de/which-color-scale-to-use-in-data-vis/">Which color scale to use when visualizing data</a> by Lisa Charlotte Muth (Datawrapper): the best plain-English guide to palettes.</li>
 <li><a href="https://blog.datawrapper.de/beautifulcolors/">How to pick more beautiful colors for your data visualizations</a>, also from Datawrapper.</li>

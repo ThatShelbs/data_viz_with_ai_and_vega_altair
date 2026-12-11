@@ -17,7 +17,7 @@ A person will walk away with important skills for an AI coding future:
 
 ## Project Methodology
 - The .ipynb notebook is the core interface where people learn
-- We use markdown for the course writing, HTML textarea blocks for AI prompts, and Python code blocks for code
+- We use markdown for the course writing, fenced ```text code blocks for AI prompts (GitHub's notebook preview deletes `<textarea>` boxes, so never use them), and Python code blocks for code
 - We use uv to manage the Python environment
 - Every data visualization is saved as an image file in `images/` so it is viewable in both the .ipynb notebooks and the .html portables
 - We generate an opening banner for each notebook that is consistent, professional, engaging, and clean, and that includes the actual notebook name
