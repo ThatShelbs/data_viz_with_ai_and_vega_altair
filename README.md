@@ -36,7 +36,23 @@ Start at 101 if you're new. If you already know Altair, 102 and 202 are the ones
 
 ## Quick start (on your own computer)
 
-This project uses [uv](https://docs.astral.sh/uv/) to manage Python. Install uv, then from this folder run:
+Download this repo (green **Code** button, then **Download ZIP**), unzip it, and double-click the launcher for your computer:
+
+| Computer | Double-click this | |
+|---|---|---|
+| Windows | `start_jupyter.bat` | After the first run, a **Start Jupyter** shortcut with the Jupyter logo appears in the folder. Use that from then on, or drag it to your desktop. |
+| Mac | `start_jupyter.command` | If your Mac says it can't be opened, right-click it, choose **Open**, then **Open** again. You only have to do this once. |
+| Linux | Run `sh start_jupyter.command` in a terminal | |
+
+The launcher does three things:
+
+1. Installs [uv](https://docs.astral.sh/uv/), the tool that manages Python for this course, if you don't have it yet
+2. Installs the exact packages the course needs into a private `.venv` folder (it won't touch anything else on your computer)
+3. Opens JupyterLab in your browser, right in this folder
+
+The first run takes a minute or two. After that it opens in a few seconds. Keep the black window open while you work and close it when you're done. Then open any notebook and run it top to bottom.
+
+**Prefer typing commands?** From this folder, run:
 
 ```powershell
 uv sync
@@ -46,12 +62,12 @@ uv sync
 uv run jupyter lab
 ```
 
-Open any notebook and run it top to bottom.
-
 ## What's in the repo
 
 ```
 101_ ... 202_*.ipynb   the course notebooks (start here)
+start_jupyter.bat      double-click on Windows to install everything and open Jupyter
+start_jupyter.command  the same thing for Mac and Linux
 portables/             each notebook as a single HTML file you can open anywhere
 images/                banners, diagrams and every chart, named <notebook>_<order>_<name>.png
 datasets/              every dataset as .csv and .parquet
