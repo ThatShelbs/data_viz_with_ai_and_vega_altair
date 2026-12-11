@@ -1,0 +1,2191 @@
+date,weekday,month,drink,cups,price,revenue
+2025-01-01,Wednesday,January,Drip Coffee,98,3.0,294.0
+2025-01-01,Wednesday,January,Latte,80,5.25,420.0
+2025-01-01,Wednesday,January,Cold Brew,14,4.75,66.5
+2025-01-01,Wednesday,January,Cappuccino,23,4.75,109.25
+2025-01-01,Wednesday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-01,Wednesday,January,Hot Chocolate,30,4.0,120.0
+2025-01-02,Thursday,January,Drip Coffee,94,3.0,282.0
+2025-01-02,Thursday,January,Latte,69,5.25,362.25
+2025-01-02,Thursday,January,Cold Brew,12,4.75,57.0
+2025-01-02,Thursday,January,Cappuccino,36,4.75,171.0
+2025-01-02,Thursday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-02,Thursday,January,Hot Chocolate,37,4.0,148.0
+2025-01-03,Friday,January,Drip Coffee,98,3.0,294.0
+2025-01-03,Friday,January,Latte,69,5.25,362.25
+2025-01-03,Friday,January,Cold Brew,7,4.75,33.25
+2025-01-03,Friday,January,Cappuccino,27,4.75,128.25
+2025-01-03,Friday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-03,Friday,January,Hot Chocolate,32,4.0,128.0
+2025-01-04,Saturday,January,Drip Coffee,107,3.0,321.0
+2025-01-04,Saturday,January,Latte,86,5.25,451.5
+2025-01-04,Saturday,January,Cold Brew,14,4.75,66.5
+2025-01-04,Saturday,January,Cappuccino,44,4.75,209.0
+2025-01-04,Saturday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-04,Saturday,January,Hot Chocolate,42,4.0,168.0
+2025-01-05,Sunday,January,Drip Coffee,127,3.0,381.0
+2025-01-05,Sunday,January,Latte,85,5.25,446.25
+2025-01-05,Sunday,January,Cold Brew,18,4.75,85.5
+2025-01-05,Sunday,January,Cappuccino,44,4.75,209.0
+2025-01-05,Sunday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-05,Sunday,January,Hot Chocolate,43,4.0,172.0
+2025-01-06,Monday,January,Drip Coffee,78,3.0,234.0
+2025-01-06,Monday,January,Latte,74,5.25,388.5
+2025-01-06,Monday,January,Cold Brew,12,4.75,57.0
+2025-01-06,Monday,January,Cappuccino,32,4.75,152.0
+2025-01-06,Monday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-06,Monday,January,Hot Chocolate,34,4.0,136.0
+2025-01-07,Tuesday,January,Drip Coffee,81,3.0,243.0
+2025-01-07,Tuesday,January,Latte,80,5.25,420.0
+2025-01-07,Tuesday,January,Cold Brew,4,4.75,19.0
+2025-01-07,Tuesday,January,Cappuccino,26,4.75,123.5
+2025-01-07,Tuesday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-07,Tuesday,January,Hot Chocolate,34,4.0,136.0
+2025-01-08,Wednesday,January,Drip Coffee,95,3.0,285.0
+2025-01-08,Wednesday,January,Latte,79,5.25,414.75
+2025-01-08,Wednesday,January,Cold Brew,13,4.75,61.75
+2025-01-08,Wednesday,January,Cappuccino,24,4.75,114.0
+2025-01-08,Wednesday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-08,Wednesday,January,Hot Chocolate,26,4.0,104.0
+2025-01-09,Thursday,January,Drip Coffee,88,3.0,264.0
+2025-01-09,Thursday,January,Latte,65,5.25,341.25
+2025-01-09,Thursday,January,Cold Brew,9,4.75,42.75
+2025-01-09,Thursday,January,Cappuccino,39,4.75,185.25
+2025-01-09,Thursday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-09,Thursday,January,Hot Chocolate,38,4.0,152.0
+2025-01-10,Friday,January,Drip Coffee,89,3.0,267.0
+2025-01-10,Friday,January,Latte,57,5.25,299.25
+2025-01-10,Friday,January,Cold Brew,10,4.75,47.5
+2025-01-10,Friday,January,Cappuccino,27,4.75,128.25
+2025-01-10,Friday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-10,Friday,January,Hot Chocolate,27,4.0,108.0
+2025-01-11,Saturday,January,Drip Coffee,130,3.0,390.0
+2025-01-11,Saturday,January,Latte,93,5.25,488.25
+2025-01-11,Saturday,January,Cold Brew,15,4.75,71.25
+2025-01-11,Saturday,January,Cappuccino,30,4.75,142.5
+2025-01-11,Saturday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-11,Saturday,January,Hot Chocolate,41,4.0,164.0
+2025-01-12,Sunday,January,Drip Coffee,105,3.0,315.0
+2025-01-12,Sunday,January,Latte,97,5.25,509.25
+2025-01-12,Sunday,January,Cold Brew,15,4.75,71.25
+2025-01-12,Sunday,January,Cappuccino,56,4.75,266.0
+2025-01-12,Sunday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-12,Sunday,January,Hot Chocolate,50,4.0,200.0
+2025-01-13,Monday,January,Drip Coffee,90,3.0,270.0
+2025-01-13,Monday,January,Latte,87,5.25,456.75
+2025-01-13,Monday,January,Cold Brew,10,4.75,47.5
+2025-01-13,Monday,January,Cappuccino,27,4.75,128.25
+2025-01-13,Monday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-13,Monday,January,Hot Chocolate,32,4.0,128.0
+2025-01-14,Tuesday,January,Drip Coffee,78,3.0,234.0
+2025-01-14,Tuesday,January,Latte,58,5.25,304.5
+2025-01-14,Tuesday,January,Cold Brew,8,4.75,38.0
+2025-01-14,Tuesday,January,Cappuccino,34,4.75,161.5
+2025-01-14,Tuesday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-14,Tuesday,January,Hot Chocolate,28,4.0,112.0
+2025-01-15,Wednesday,January,Drip Coffee,91,3.0,273.0
+2025-01-15,Wednesday,January,Latte,79,5.25,414.75
+2025-01-15,Wednesday,January,Cold Brew,9,4.75,42.75
+2025-01-15,Wednesday,January,Cappuccino,26,4.75,123.5
+2025-01-15,Wednesday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-15,Wednesday,January,Hot Chocolate,29,4.0,116.0
+2025-01-16,Thursday,January,Drip Coffee,79,3.0,237.0
+2025-01-16,Thursday,January,Latte,82,5.25,430.5
+2025-01-16,Thursday,January,Cold Brew,11,4.75,52.25
+2025-01-16,Thursday,January,Cappuccino,35,4.75,166.25
+2025-01-16,Thursday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-16,Thursday,January,Hot Chocolate,31,4.0,124.0
+2025-01-17,Friday,January,Drip Coffee,97,3.0,291.0
+2025-01-17,Friday,January,Latte,86,5.25,451.5
+2025-01-17,Friday,January,Cold Brew,7,4.75,33.25
+2025-01-17,Friday,January,Cappuccino,32,4.75,152.0
+2025-01-17,Friday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-17,Friday,January,Hot Chocolate,27,4.0,108.0
+2025-01-18,Saturday,January,Drip Coffee,121,3.0,363.0
+2025-01-18,Saturday,January,Latte,82,5.25,430.5
+2025-01-18,Saturday,January,Cold Brew,9,4.75,42.75
+2025-01-18,Saturday,January,Cappuccino,44,4.75,209.0
+2025-01-18,Saturday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-18,Saturday,January,Hot Chocolate,38,4.0,152.0
+2025-01-19,Sunday,January,Drip Coffee,129,3.0,387.0
+2025-01-19,Sunday,January,Latte,82,5.25,430.5
+2025-01-19,Sunday,January,Cold Brew,21,4.75,99.75
+2025-01-19,Sunday,January,Cappuccino,37,4.75,175.75
+2025-01-19,Sunday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-19,Sunday,January,Hot Chocolate,40,4.0,160.0
+2025-01-20,Monday,January,Drip Coffee,94,3.0,282.0
+2025-01-20,Monday,January,Latte,59,5.25,309.75
+2025-01-20,Monday,January,Cold Brew,10,4.75,47.5
+2025-01-20,Monday,January,Cappuccino,25,4.75,118.75
+2025-01-20,Monday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-20,Monday,January,Hot Chocolate,35,4.0,140.0
+2025-01-21,Tuesday,January,Drip Coffee,93,3.0,279.0
+2025-01-21,Tuesday,January,Latte,67,5.25,351.75
+2025-01-21,Tuesday,January,Cold Brew,10,4.75,47.5
+2025-01-21,Tuesday,January,Cappuccino,25,4.75,118.75
+2025-01-21,Tuesday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-21,Tuesday,January,Hot Chocolate,39,4.0,156.0
+2025-01-22,Wednesday,January,Drip Coffee,72,3.0,216.0
+2025-01-22,Wednesday,January,Latte,60,5.25,315.0
+2025-01-22,Wednesday,January,Cold Brew,9,4.75,42.75
+2025-01-22,Wednesday,January,Cappuccino,39,4.75,185.25
+2025-01-22,Wednesday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-22,Wednesday,January,Hot Chocolate,29,4.0,116.0
+2025-01-23,Thursday,January,Drip Coffee,77,3.0,231.0
+2025-01-23,Thursday,January,Latte,52,5.25,273.0
+2025-01-23,Thursday,January,Cold Brew,4,4.75,19.0
+2025-01-23,Thursday,January,Cappuccino,33,4.75,156.75
+2025-01-23,Thursday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-23,Thursday,January,Hot Chocolate,30,4.0,120.0
+2025-01-24,Friday,January,Drip Coffee,67,3.0,201.0
+2025-01-24,Friday,January,Latte,63,5.25,330.75
+2025-01-24,Friday,January,Cold Brew,12,4.75,57.0
+2025-01-24,Friday,January,Cappuccino,18,4.75,85.5
+2025-01-24,Friday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-24,Friday,January,Hot Chocolate,33,4.0,132.0
+2025-01-25,Saturday,January,Drip Coffee,134,3.0,402.0
+2025-01-25,Saturday,January,Latte,112,5.25,588.0
+2025-01-25,Saturday,January,Cold Brew,18,4.75,85.5
+2025-01-25,Saturday,January,Cappuccino,46,4.75,218.5
+2025-01-25,Saturday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-25,Saturday,January,Hot Chocolate,45,4.0,180.0
+2025-01-26,Sunday,January,Drip Coffee,135,3.0,405.0
+2025-01-26,Sunday,January,Latte,91,5.25,477.75
+2025-01-26,Sunday,January,Cold Brew,12,4.75,57.0
+2025-01-26,Sunday,January,Cappuccino,40,4.75,190.0
+2025-01-26,Sunday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-26,Sunday,January,Hot Chocolate,38,4.0,152.0
+2025-01-27,Monday,January,Drip Coffee,86,3.0,258.0
+2025-01-27,Monday,January,Latte,67,5.25,351.75
+2025-01-27,Monday,January,Cold Brew,17,4.75,80.75
+2025-01-27,Monday,January,Cappuccino,27,4.75,128.25
+2025-01-27,Monday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-27,Monday,January,Hot Chocolate,39,4.0,156.0
+2025-01-28,Tuesday,January,Drip Coffee,99,3.0,297.0
+2025-01-28,Tuesday,January,Latte,73,5.25,383.25
+2025-01-28,Tuesday,January,Cold Brew,14,4.75,66.5
+2025-01-28,Tuesday,January,Cappuccino,33,4.75,156.75
+2025-01-28,Tuesday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-28,Tuesday,January,Hot Chocolate,25,4.0,100.0
+2025-01-29,Wednesday,January,Drip Coffee,75,3.0,225.0
+2025-01-29,Wednesday,January,Latte,78,5.25,409.5
+2025-01-29,Wednesday,January,Cold Brew,19,4.75,90.25
+2025-01-29,Wednesday,January,Cappuccino,31,4.75,147.25
+2025-01-29,Wednesday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-29,Wednesday,January,Hot Chocolate,34,4.0,136.0
+2025-01-30,Thursday,January,Drip Coffee,92,3.0,276.0
+2025-01-30,Thursday,January,Latte,69,5.25,362.25
+2025-01-30,Thursday,January,Cold Brew,12,4.75,57.0
+2025-01-30,Thursday,January,Cappuccino,40,4.75,190.0
+2025-01-30,Thursday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-30,Thursday,January,Hot Chocolate,24,4.0,96.0
+2025-01-31,Friday,January,Drip Coffee,94,3.0,282.0
+2025-01-31,Friday,January,Latte,77,5.25,404.25
+2025-01-31,Friday,January,Cold Brew,10,4.75,47.5
+2025-01-31,Friday,January,Cappuccino,34,4.75,161.5
+2025-01-31,Friday,January,Pumpkin Spice Latte,0,6.5,0.0
+2025-01-31,Friday,January,Hot Chocolate,30,4.0,120.0
+2025-02-01,Saturday,February,Drip Coffee,109,3.0,327.0
+2025-02-01,Saturday,February,Latte,113,5.25,593.25
+2025-02-01,Saturday,February,Cold Brew,15,4.75,71.25
+2025-02-01,Saturday,February,Cappuccino,41,4.75,194.75
+2025-02-01,Saturday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-01,Saturday,February,Hot Chocolate,50,4.0,200.0
+2025-02-02,Sunday,February,Drip Coffee,106,3.0,318.0
+2025-02-02,Sunday,February,Latte,98,5.25,514.5
+2025-02-02,Sunday,February,Cold Brew,17,4.75,80.75
+2025-02-02,Sunday,February,Cappuccino,47,4.75,223.25
+2025-02-02,Sunday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-02,Sunday,February,Hot Chocolate,43,4.0,172.0
+2025-02-03,Monday,February,Drip Coffee,84,3.0,252.0
+2025-02-03,Monday,February,Latte,77,5.25,404.25
+2025-02-03,Monday,February,Cold Brew,10,4.75,47.5
+2025-02-03,Monday,February,Cappuccino,33,4.75,156.75
+2025-02-03,Monday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-03,Monday,February,Hot Chocolate,25,4.0,100.0
+2025-02-04,Tuesday,February,Drip Coffee,81,3.0,243.0
+2025-02-04,Tuesday,February,Latte,74,5.25,388.5
+2025-02-04,Tuesday,February,Cold Brew,14,4.75,66.5
+2025-02-04,Tuesday,February,Cappuccino,40,4.75,190.0
+2025-02-04,Tuesday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-04,Tuesday,February,Hot Chocolate,35,4.0,140.0
+2025-02-05,Wednesday,February,Drip Coffee,66,3.0,198.0
+2025-02-05,Wednesday,February,Latte,59,5.25,309.75
+2025-02-05,Wednesday,February,Cold Brew,15,4.75,71.25
+2025-02-05,Wednesday,February,Cappuccino,37,4.75,175.75
+2025-02-05,Wednesday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-05,Wednesday,February,Hot Chocolate,36,4.0,144.0
+2025-02-06,Thursday,February,Drip Coffee,83,3.0,249.0
+2025-02-06,Thursday,February,Latte,52,5.25,273.0
+2025-02-06,Thursday,February,Cold Brew,15,4.75,71.25
+2025-02-06,Thursday,February,Cappuccino,21,4.75,99.75
+2025-02-06,Thursday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-06,Thursday,February,Hot Chocolate,37,4.0,148.0
+2025-02-07,Friday,February,Drip Coffee,92,3.0,276.0
+2025-02-07,Friday,February,Latte,88,5.25,462.0
+2025-02-07,Friday,February,Cold Brew,14,4.75,66.5
+2025-02-07,Friday,February,Cappuccino,23,4.75,109.25
+2025-02-07,Friday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-07,Friday,February,Hot Chocolate,30,4.0,120.0
+2025-02-08,Saturday,February,Drip Coffee,106,3.0,318.0
+2025-02-08,Saturday,February,Latte,88,5.25,462.0
+2025-02-08,Saturday,February,Cold Brew,17,4.75,80.75
+2025-02-08,Saturday,February,Cappuccino,43,4.75,204.25
+2025-02-08,Saturday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-08,Saturday,February,Hot Chocolate,41,4.0,164.0
+2025-02-09,Sunday,February,Drip Coffee,124,3.0,372.0
+2025-02-09,Sunday,February,Latte,94,5.25,493.5
+2025-02-09,Sunday,February,Cold Brew,19,4.75,90.25
+2025-02-09,Sunday,February,Cappuccino,44,4.75,209.0
+2025-02-09,Sunday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-09,Sunday,February,Hot Chocolate,46,4.0,184.0
+2025-02-10,Monday,February,Drip Coffee,99,3.0,297.0
+2025-02-10,Monday,February,Latte,68,5.25,357.0
+2025-02-10,Monday,February,Cold Brew,12,4.75,57.0
+2025-02-10,Monday,February,Cappuccino,39,4.75,185.25
+2025-02-10,Monday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-10,Monday,February,Hot Chocolate,32,4.0,128.0
+2025-02-11,Tuesday,February,Drip Coffee,85,3.0,255.0
+2025-02-11,Tuesday,February,Latte,70,5.25,367.5
+2025-02-11,Tuesday,February,Cold Brew,6,4.75,28.5
+2025-02-11,Tuesday,February,Cappuccino,27,4.75,128.25
+2025-02-11,Tuesday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-11,Tuesday,February,Hot Chocolate,28,4.0,112.0
+2025-02-12,Wednesday,February,Drip Coffee,102,3.0,306.0
+2025-02-12,Wednesday,February,Latte,60,5.25,315.0
+2025-02-12,Wednesday,February,Cold Brew,9,4.75,42.75
+2025-02-12,Wednesday,February,Cappuccino,35,4.75,166.25
+2025-02-12,Wednesday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-12,Wednesday,February,Hot Chocolate,34,4.0,136.0
+2025-02-13,Thursday,February,Drip Coffee,87,3.0,261.0
+2025-02-13,Thursday,February,Latte,71,5.25,372.75
+2025-02-13,Thursday,February,Cold Brew,10,4.75,47.5
+2025-02-13,Thursday,February,Cappuccino,28,4.75,133.0
+2025-02-13,Thursday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-13,Thursday,February,Hot Chocolate,36,4.0,144.0
+2025-02-14,Friday,February,Drip Coffee,89,3.0,267.0
+2025-02-14,Friday,February,Latte,50,5.25,262.5
+2025-02-14,Friday,February,Cold Brew,12,4.75,57.0
+2025-02-14,Friday,February,Cappuccino,31,4.75,147.25
+2025-02-14,Friday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-14,Friday,February,Hot Chocolate,22,4.0,88.0
+2025-02-15,Saturday,February,Drip Coffee,134,3.0,402.0
+2025-02-15,Saturday,February,Latte,99,5.25,519.75
+2025-02-15,Saturday,February,Cold Brew,25,4.75,118.75
+2025-02-15,Saturday,February,Cappuccino,38,4.75,180.5
+2025-02-15,Saturday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-15,Saturday,February,Hot Chocolate,39,4.0,156.0
+2025-02-16,Sunday,February,Drip Coffee,121,3.0,363.0
+2025-02-16,Sunday,February,Latte,106,5.25,556.5
+2025-02-16,Sunday,February,Cold Brew,29,4.75,137.75
+2025-02-16,Sunday,February,Cappuccino,48,4.75,228.0
+2025-02-16,Sunday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-16,Sunday,February,Hot Chocolate,41,4.0,164.0
+2025-02-17,Monday,February,Drip Coffee,76,3.0,228.0
+2025-02-17,Monday,February,Latte,84,5.25,441.0
+2025-02-17,Monday,February,Cold Brew,12,4.75,57.0
+2025-02-17,Monday,February,Cappuccino,24,4.75,114.0
+2025-02-17,Monday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-17,Monday,February,Hot Chocolate,41,4.0,164.0
+2025-02-18,Tuesday,February,Drip Coffee,84,3.0,252.0
+2025-02-18,Tuesday,February,Latte,75,5.25,393.75
+2025-02-18,Tuesday,February,Cold Brew,16,4.75,76.0
+2025-02-18,Tuesday,February,Cappuccino,38,4.75,180.5
+2025-02-18,Tuesday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-18,Tuesday,February,Hot Chocolate,38,4.0,152.0
+2025-02-19,Wednesday,February,Drip Coffee,97,3.0,291.0
+2025-02-19,Wednesday,February,Latte,71,5.25,372.75
+2025-02-19,Wednesday,February,Cold Brew,14,4.75,66.5
+2025-02-19,Wednesday,February,Cappuccino,34,4.75,161.5
+2025-02-19,Wednesday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-19,Wednesday,February,Hot Chocolate,23,4.0,92.0
+2025-02-20,Thursday,February,Drip Coffee,98,3.0,294.0
+2025-02-20,Thursday,February,Latte,78,5.25,409.5
+2025-02-20,Thursday,February,Cold Brew,18,4.75,85.5
+2025-02-20,Thursday,February,Cappuccino,18,4.75,85.5
+2025-02-20,Thursday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-20,Thursday,February,Hot Chocolate,33,4.0,132.0
+2025-02-21,Friday,February,Drip Coffee,98,3.0,294.0
+2025-02-21,Friday,February,Latte,76,5.25,399.0
+2025-02-21,Friday,February,Cold Brew,8,4.75,38.0
+2025-02-21,Friday,February,Cappuccino,32,4.75,152.0
+2025-02-21,Friday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-21,Friday,February,Hot Chocolate,33,4.0,132.0
+2025-02-22,Saturday,February,Drip Coffee,118,3.0,354.0
+2025-02-22,Saturday,February,Latte,99,5.25,519.75
+2025-02-22,Saturday,February,Cold Brew,30,4.75,142.5
+2025-02-22,Saturday,February,Cappuccino,48,4.75,228.0
+2025-02-22,Saturday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-22,Saturday,February,Hot Chocolate,42,4.0,168.0
+2025-02-23,Sunday,February,Drip Coffee,114,3.0,342.0
+2025-02-23,Sunday,February,Latte,85,5.25,446.25
+2025-02-23,Sunday,February,Cold Brew,22,4.75,104.5
+2025-02-23,Sunday,February,Cappuccino,36,4.75,171.0
+2025-02-23,Sunday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-23,Sunday,February,Hot Chocolate,32,4.0,128.0
+2025-02-24,Monday,February,Drip Coffee,93,3.0,279.0
+2025-02-24,Monday,February,Latte,84,5.25,441.0
+2025-02-24,Monday,February,Cold Brew,13,4.75,61.75
+2025-02-24,Monday,February,Cappuccino,20,4.75,95.0
+2025-02-24,Monday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-24,Monday,February,Hot Chocolate,32,4.0,128.0
+2025-02-25,Tuesday,February,Drip Coffee,88,3.0,264.0
+2025-02-25,Tuesday,February,Latte,76,5.25,399.0
+2025-02-25,Tuesday,February,Cold Brew,16,4.75,76.0
+2025-02-25,Tuesday,February,Cappuccino,25,4.75,118.75
+2025-02-25,Tuesday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-25,Tuesday,February,Hot Chocolate,38,4.0,152.0
+2025-02-26,Wednesday,February,Drip Coffee,97,3.0,291.0
+2025-02-26,Wednesday,February,Latte,74,5.25,388.5
+2025-02-26,Wednesday,February,Cold Brew,16,4.75,76.0
+2025-02-26,Wednesday,February,Cappuccino,26,4.75,123.5
+2025-02-26,Wednesday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-26,Wednesday,February,Hot Chocolate,34,4.0,136.0
+2025-02-27,Thursday,February,Drip Coffee,88,3.0,264.0
+2025-02-27,Thursday,February,Latte,78,5.25,409.5
+2025-02-27,Thursday,February,Cold Brew,20,4.75,95.0
+2025-02-27,Thursday,February,Cappuccino,30,4.75,142.5
+2025-02-27,Thursday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-27,Thursday,February,Hot Chocolate,21,4.0,84.0
+2025-02-28,Friday,February,Drip Coffee,82,3.0,246.0
+2025-02-28,Friday,February,Latte,69,5.25,362.25
+2025-02-28,Friday,February,Cold Brew,17,4.75,80.75
+2025-02-28,Friday,February,Cappuccino,22,4.75,104.5
+2025-02-28,Friday,February,Pumpkin Spice Latte,0,6.5,0.0
+2025-02-28,Friday,February,Hot Chocolate,24,4.0,96.0
+2025-03-01,Saturday,March,Drip Coffee,118,3.0,354.0
+2025-03-01,Saturday,March,Latte,107,5.25,561.75
+2025-03-01,Saturday,March,Cold Brew,28,4.75,133.0
+2025-03-01,Saturday,March,Cappuccino,37,4.75,175.75
+2025-03-01,Saturday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-01,Saturday,March,Hot Chocolate,44,4.0,176.0
+2025-03-02,Sunday,March,Drip Coffee,113,3.0,339.0
+2025-03-02,Sunday,March,Latte,87,5.25,456.75
+2025-03-02,Sunday,March,Cold Brew,31,4.75,147.25
+2025-03-02,Sunday,March,Cappuccino,37,4.75,175.75
+2025-03-02,Sunday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-02,Sunday,March,Hot Chocolate,24,4.0,96.0
+2025-03-03,Monday,March,Drip Coffee,96,3.0,288.0
+2025-03-03,Monday,March,Latte,51,5.25,267.75
+2025-03-03,Monday,March,Cold Brew,29,4.75,137.75
+2025-03-03,Monday,March,Cappuccino,24,4.75,114.0
+2025-03-03,Monday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-03,Monday,March,Hot Chocolate,21,4.0,84.0
+2025-03-04,Tuesday,March,Drip Coffee,82,3.0,246.0
+2025-03-04,Tuesday,March,Latte,72,5.25,378.0
+2025-03-04,Tuesday,March,Cold Brew,23,4.75,109.25
+2025-03-04,Tuesday,March,Cappuccino,26,4.75,123.5
+2025-03-04,Tuesday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-04,Tuesday,March,Hot Chocolate,27,4.0,108.0
+2025-03-05,Wednesday,March,Drip Coffee,100,3.0,300.0
+2025-03-05,Wednesday,March,Latte,78,5.25,409.5
+2025-03-05,Wednesday,March,Cold Brew,18,4.75,85.5
+2025-03-05,Wednesday,March,Cappuccino,27,4.75,128.25
+2025-03-05,Wednesday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-05,Wednesday,March,Hot Chocolate,32,4.0,128.0
+2025-03-06,Thursday,March,Drip Coffee,97,3.0,291.0
+2025-03-06,Thursday,March,Latte,82,5.25,430.5
+2025-03-06,Thursday,March,Cold Brew,16,4.75,76.0
+2025-03-06,Thursday,March,Cappuccino,33,4.75,156.75
+2025-03-06,Thursday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-06,Thursday,March,Hot Chocolate,21,4.0,84.0
+2025-03-07,Friday,March,Drip Coffee,103,3.0,309.0
+2025-03-07,Friday,March,Latte,73,5.25,383.25
+2025-03-07,Friday,March,Cold Brew,20,4.75,95.0
+2025-03-07,Friday,March,Cappuccino,36,4.75,171.0
+2025-03-07,Friday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-07,Friday,March,Hot Chocolate,29,4.0,116.0
+2025-03-08,Saturday,March,Drip Coffee,136,3.0,408.0
+2025-03-08,Saturday,March,Latte,98,5.25,514.5
+2025-03-08,Saturday,March,Cold Brew,30,4.75,142.5
+2025-03-08,Saturday,March,Cappuccino,45,4.75,213.75
+2025-03-08,Saturday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-08,Saturday,March,Hot Chocolate,35,4.0,140.0
+2025-03-09,Sunday,March,Drip Coffee,122,3.0,366.0
+2025-03-09,Sunday,March,Latte,79,5.25,414.75
+2025-03-09,Sunday,March,Cold Brew,31,4.75,147.25
+2025-03-09,Sunday,March,Cappuccino,34,4.75,161.5
+2025-03-09,Sunday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-09,Sunday,March,Hot Chocolate,31,4.0,124.0
+2025-03-10,Monday,March,Drip Coffee,87,3.0,261.0
+2025-03-10,Monday,March,Latte,76,5.25,399.0
+2025-03-10,Monday,March,Cold Brew,29,4.75,137.75
+2025-03-10,Monday,March,Cappuccino,22,4.75,104.5
+2025-03-10,Monday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-10,Monday,March,Hot Chocolate,19,4.0,76.0
+2025-03-11,Tuesday,March,Drip Coffee,97,3.0,291.0
+2025-03-11,Tuesday,March,Latte,67,5.25,351.75
+2025-03-11,Tuesday,March,Cold Brew,27,4.75,128.25
+2025-03-11,Tuesday,March,Cappuccino,28,4.75,133.0
+2025-03-11,Tuesday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-11,Tuesday,March,Hot Chocolate,37,4.0,148.0
+2025-03-12,Wednesday,March,Drip Coffee,81,3.0,243.0
+2025-03-12,Wednesday,March,Latte,67,5.25,351.75
+2025-03-12,Wednesday,March,Cold Brew,20,4.75,95.0
+2025-03-12,Wednesday,March,Cappuccino,25,4.75,118.75
+2025-03-12,Wednesday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-12,Wednesday,March,Hot Chocolate,23,4.0,92.0
+2025-03-13,Thursday,March,Drip Coffee,80,3.0,240.0
+2025-03-13,Thursday,March,Latte,69,5.25,362.25
+2025-03-13,Thursday,March,Cold Brew,26,4.75,123.5
+2025-03-13,Thursday,March,Cappuccino,26,4.75,123.5
+2025-03-13,Thursday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-13,Thursday,March,Hot Chocolate,17,4.0,68.0
+2025-03-14,Friday,March,Drip Coffee,84,3.0,252.0
+2025-03-14,Friday,March,Latte,57,5.25,299.25
+2025-03-14,Friday,March,Cold Brew,28,4.75,133.0
+2025-03-14,Friday,March,Cappuccino,24,4.75,114.0
+2025-03-14,Friday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-14,Friday,March,Hot Chocolate,27,4.0,108.0
+2025-03-15,Saturday,March,Drip Coffee,115,3.0,345.0
+2025-03-15,Saturday,March,Latte,92,5.25,483.0
+2025-03-15,Saturday,March,Cold Brew,42,4.75,199.5
+2025-03-15,Saturday,March,Cappuccino,53,4.75,251.75
+2025-03-15,Saturday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-15,Saturday,March,Hot Chocolate,44,4.0,176.0
+2025-03-16,Sunday,March,Drip Coffee,113,3.0,339.0
+2025-03-16,Sunday,March,Latte,84,5.25,441.0
+2025-03-16,Sunday,March,Cold Brew,36,4.75,171.0
+2025-03-16,Sunday,March,Cappuccino,49,4.75,232.75
+2025-03-16,Sunday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-16,Sunday,March,Hot Chocolate,35,4.0,140.0
+2025-03-17,Monday,March,Drip Coffee,82,3.0,246.0
+2025-03-17,Monday,March,Latte,77,5.25,404.25
+2025-03-17,Monday,March,Cold Brew,28,4.75,133.0
+2025-03-17,Monday,March,Cappuccino,31,4.75,147.25
+2025-03-17,Monday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-17,Monday,March,Hot Chocolate,19,4.0,76.0
+2025-03-18,Tuesday,March,Drip Coffee,112,3.0,336.0
+2025-03-18,Tuesday,March,Latte,89,5.25,467.25
+2025-03-18,Tuesday,March,Cold Brew,29,4.75,137.75
+2025-03-18,Tuesday,March,Cappuccino,26,4.75,123.5
+2025-03-18,Tuesday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-18,Tuesday,March,Hot Chocolate,22,4.0,88.0
+2025-03-19,Wednesday,March,Drip Coffee,89,3.0,267.0
+2025-03-19,Wednesday,March,Latte,71,5.25,372.75
+2025-03-19,Wednesday,March,Cold Brew,33,4.75,156.75
+2025-03-19,Wednesday,March,Cappuccino,27,4.75,128.25
+2025-03-19,Wednesday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-19,Wednesday,March,Hot Chocolate,23,4.0,92.0
+2025-03-20,Thursday,March,Drip Coffee,93,3.0,279.0
+2025-03-20,Thursday,March,Latte,78,5.25,409.5
+2025-03-20,Thursday,March,Cold Brew,39,4.75,185.25
+2025-03-20,Thursday,March,Cappuccino,32,4.75,152.0
+2025-03-20,Thursday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-20,Thursday,March,Hot Chocolate,15,4.0,60.0
+2025-03-21,Friday,March,Drip Coffee,77,3.0,231.0
+2025-03-21,Friday,March,Latte,73,5.25,383.25
+2025-03-21,Friday,March,Cold Brew,40,4.75,190.0
+2025-03-21,Friday,March,Cappuccino,34,4.75,161.5
+2025-03-21,Friday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-21,Friday,March,Hot Chocolate,27,4.0,108.0
+2025-03-22,Saturday,March,Drip Coffee,121,3.0,363.0
+2025-03-22,Saturday,March,Latte,90,5.25,472.5
+2025-03-22,Saturday,March,Cold Brew,45,4.75,213.75
+2025-03-22,Saturday,March,Cappuccino,50,4.75,237.5
+2025-03-22,Saturday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-22,Saturday,March,Hot Chocolate,36,4.0,144.0
+2025-03-23,Sunday,March,Drip Coffee,146,3.0,438.0
+2025-03-23,Sunday,March,Latte,102,5.25,535.5
+2025-03-23,Sunday,March,Cold Brew,43,4.75,204.25
+2025-03-23,Sunday,March,Cappuccino,41,4.75,194.75
+2025-03-23,Sunday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-23,Sunday,March,Hot Chocolate,31,4.0,124.0
+2025-03-24,Monday,March,Drip Coffee,85,3.0,255.0
+2025-03-24,Monday,March,Latte,68,5.25,357.0
+2025-03-24,Monday,March,Cold Brew,23,4.75,109.25
+2025-03-24,Monday,March,Cappuccino,33,4.75,156.75
+2025-03-24,Monday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-24,Monday,March,Hot Chocolate,19,4.0,76.0
+2025-03-25,Tuesday,March,Drip Coffee,102,3.0,306.0
+2025-03-25,Tuesday,March,Latte,74,5.25,388.5
+2025-03-25,Tuesday,March,Cold Brew,28,4.75,133.0
+2025-03-25,Tuesday,March,Cappuccino,26,4.75,123.5
+2025-03-25,Tuesday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-25,Tuesday,March,Hot Chocolate,31,4.0,124.0
+2025-03-26,Wednesday,March,Drip Coffee,91,3.0,273.0
+2025-03-26,Wednesday,March,Latte,89,5.25,467.25
+2025-03-26,Wednesday,March,Cold Brew,29,4.75,137.75
+2025-03-26,Wednesday,March,Cappuccino,28,4.75,133.0
+2025-03-26,Wednesday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-26,Wednesday,March,Hot Chocolate,30,4.0,120.0
+2025-03-27,Thursday,March,Drip Coffee,88,3.0,264.0
+2025-03-27,Thursday,March,Latte,80,5.25,420.0
+2025-03-27,Thursday,March,Cold Brew,34,4.75,161.5
+2025-03-27,Thursday,March,Cappuccino,32,4.75,152.0
+2025-03-27,Thursday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-27,Thursday,March,Hot Chocolate,27,4.0,108.0
+2025-03-28,Friday,March,Drip Coffee,89,3.0,267.0
+2025-03-28,Friday,March,Latte,63,5.25,330.75
+2025-03-28,Friday,March,Cold Brew,30,4.75,142.5
+2025-03-28,Friday,March,Cappuccino,31,4.75,147.25
+2025-03-28,Friday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-28,Friday,March,Hot Chocolate,29,4.0,116.0
+2025-03-29,Saturday,March,Drip Coffee,132,3.0,396.0
+2025-03-29,Saturday,March,Latte,82,5.25,430.5
+2025-03-29,Saturday,March,Cold Brew,37,4.75,175.75
+2025-03-29,Saturday,March,Cappuccino,33,4.75,156.75
+2025-03-29,Saturday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-29,Saturday,March,Hot Chocolate,32,4.0,128.0
+2025-03-30,Sunday,March,Drip Coffee,108,3.0,324.0
+2025-03-30,Sunday,March,Latte,88,5.25,462.0
+2025-03-30,Sunday,March,Cold Brew,51,4.75,242.25
+2025-03-30,Sunday,March,Cappuccino,48,4.75,228.0
+2025-03-30,Sunday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-30,Sunday,March,Hot Chocolate,29,4.0,116.0
+2025-03-31,Monday,March,Drip Coffee,90,3.0,270.0
+2025-03-31,Monday,March,Latte,57,5.25,299.25
+2025-03-31,Monday,March,Cold Brew,35,4.75,166.25
+2025-03-31,Monday,March,Cappuccino,28,4.75,133.0
+2025-03-31,Monday,March,Pumpkin Spice Latte,0,6.5,0.0
+2025-03-31,Monday,March,Hot Chocolate,27,4.0,108.0
+2025-04-01,Tuesday,April,Drip Coffee,88,3.0,264.0
+2025-04-01,Tuesday,April,Latte,76,5.25,399.0
+2025-04-01,Tuesday,April,Cold Brew,36,4.75,171.0
+2025-04-01,Tuesday,April,Cappuccino,21,4.75,99.75
+2025-04-01,Tuesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-01,Tuesday,April,Hot Chocolate,22,4.0,88.0
+2025-04-02,Wednesday,April,Drip Coffee,69,3.0,207.0
+2025-04-02,Wednesday,April,Latte,68,5.25,357.0
+2025-04-02,Wednesday,April,Cold Brew,43,4.75,204.25
+2025-04-02,Wednesday,April,Cappuccino,36,4.75,171.0
+2025-04-02,Wednesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-02,Wednesday,April,Hot Chocolate,27,4.0,108.0
+2025-04-03,Thursday,April,Drip Coffee,87,3.0,261.0
+2025-04-03,Thursday,April,Latte,64,5.25,336.0
+2025-04-03,Thursday,April,Cold Brew,38,4.75,180.5
+2025-04-03,Thursday,April,Cappuccino,29,4.75,137.75
+2025-04-03,Thursday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-03,Thursday,April,Hot Chocolate,17,4.0,68.0
+2025-04-04,Friday,April,Drip Coffee,97,3.0,291.0
+2025-04-04,Friday,April,Latte,56,5.25,294.0
+2025-04-04,Friday,April,Cold Brew,30,4.75,142.5
+2025-04-04,Friday,April,Cappuccino,29,4.75,137.75
+2025-04-04,Friday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-04,Friday,April,Hot Chocolate,27,4.0,108.0
+2025-04-05,Saturday,April,Drip Coffee,112,3.0,336.0
+2025-04-05,Saturday,April,Latte,88,5.25,462.0
+2025-04-05,Saturday,April,Cold Brew,54,4.75,256.5
+2025-04-05,Saturday,April,Cappuccino,47,4.75,223.25
+2025-04-05,Saturday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-05,Saturday,April,Hot Chocolate,30,4.0,120.0
+2025-04-06,Sunday,April,Drip Coffee,113,3.0,339.0
+2025-04-06,Sunday,April,Latte,102,5.25,535.5
+2025-04-06,Sunday,April,Cold Brew,54,4.75,256.5
+2025-04-06,Sunday,April,Cappuccino,36,4.75,171.0
+2025-04-06,Sunday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-06,Sunday,April,Hot Chocolate,25,4.0,100.0
+2025-04-07,Monday,April,Drip Coffee,95,3.0,285.0
+2025-04-07,Monday,April,Latte,82,5.25,430.5
+2025-04-07,Monday,April,Cold Brew,39,4.75,185.25
+2025-04-07,Monday,April,Cappuccino,41,4.75,194.75
+2025-04-07,Monday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-07,Monday,April,Hot Chocolate,16,4.0,64.0
+2025-04-08,Tuesday,April,Drip Coffee,81,3.0,243.0
+2025-04-08,Tuesday,April,Latte,62,5.25,325.5
+2025-04-08,Tuesday,April,Cold Brew,34,4.75,161.5
+2025-04-08,Tuesday,April,Cappuccino,24,4.75,114.0
+2025-04-08,Tuesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-08,Tuesday,April,Hot Chocolate,26,4.0,104.0
+2025-04-09,Wednesday,April,Drip Coffee,86,3.0,258.0
+2025-04-09,Wednesday,April,Latte,66,5.25,346.5
+2025-04-09,Wednesday,April,Cold Brew,43,4.75,204.25
+2025-04-09,Wednesday,April,Cappuccino,22,4.75,104.5
+2025-04-09,Wednesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-09,Wednesday,April,Hot Chocolate,13,4.0,52.0
+2025-04-10,Thursday,April,Drip Coffee,77,3.0,231.0
+2025-04-10,Thursday,April,Latte,77,5.25,404.25
+2025-04-10,Thursday,April,Cold Brew,26,4.75,123.5
+2025-04-10,Thursday,April,Cappuccino,27,4.75,128.25
+2025-04-10,Thursday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-10,Thursday,April,Hot Chocolate,21,4.0,84.0
+2025-04-11,Friday,April,Drip Coffee,90,3.0,270.0
+2025-04-11,Friday,April,Latte,67,5.25,351.75
+2025-04-11,Friday,April,Cold Brew,34,4.75,161.5
+2025-04-11,Friday,April,Cappuccino,24,4.75,114.0
+2025-04-11,Friday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-11,Friday,April,Hot Chocolate,25,4.0,100.0
+2025-04-12,Saturday,April,Drip Coffee,117,3.0,351.0
+2025-04-12,Saturday,April,Latte,92,5.25,483.0
+2025-04-12,Saturday,April,Cold Brew,55,4.75,261.25
+2025-04-12,Saturday,April,Cappuccino,40,4.75,190.0
+2025-04-12,Saturday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-12,Saturday,April,Hot Chocolate,25,4.0,100.0
+2025-04-13,Sunday,April,Drip Coffee,123,3.0,369.0
+2025-04-13,Sunday,April,Latte,90,5.25,472.5
+2025-04-13,Sunday,April,Cold Brew,47,4.75,223.25
+2025-04-13,Sunday,April,Cappuccino,45,4.75,213.75
+2025-04-13,Sunday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-13,Sunday,April,Hot Chocolate,21,4.0,84.0
+2025-04-14,Monday,April,Drip Coffee,97,3.0,291.0
+2025-04-14,Monday,April,Latte,72,5.25,378.0
+2025-04-14,Monday,April,Cold Brew,42,4.75,199.5
+2025-04-14,Monday,April,Cappuccino,31,4.75,147.25
+2025-04-14,Monday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-14,Monday,April,Hot Chocolate,19,4.0,76.0
+2025-04-15,Tuesday,April,Drip Coffee,97,3.0,291.0
+2025-04-15,Tuesday,April,Latte,70,5.25,367.5
+2025-04-15,Tuesday,April,Cold Brew,41,4.75,194.75
+2025-04-15,Tuesday,April,Cappuccino,28,4.75,133.0
+2025-04-15,Tuesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-15,Tuesday,April,Hot Chocolate,15,4.0,60.0
+2025-04-16,Wednesday,April,Drip Coffee,98,3.0,294.0
+2025-04-16,Wednesday,April,Latte,71,5.25,372.75
+2025-04-16,Wednesday,April,Cold Brew,38,4.75,180.5
+2025-04-16,Wednesday,April,Cappuccino,37,4.75,175.75
+2025-04-16,Wednesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-16,Wednesday,April,Hot Chocolate,12,4.0,48.0
+2025-04-17,Thursday,April,Drip Coffee,89,3.0,267.0
+2025-04-17,Thursday,April,Latte,68,5.25,357.0
+2025-04-17,Thursday,April,Cold Brew,44,4.75,209.0
+2025-04-17,Thursday,April,Cappuccino,26,4.75,123.5
+2025-04-17,Thursday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-17,Thursday,April,Hot Chocolate,23,4.0,92.0
+2025-04-18,Friday,April,Drip Coffee,90,3.0,270.0
+2025-04-18,Friday,April,Latte,75,5.25,393.75
+2025-04-18,Friday,April,Cold Brew,50,4.75,237.5
+2025-04-18,Friday,April,Cappuccino,32,4.75,152.0
+2025-04-18,Friday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-18,Friday,April,Hot Chocolate,17,4.0,68.0
+2025-04-19,Saturday,April,Drip Coffee,111,3.0,333.0
+2025-04-19,Saturday,April,Latte,85,5.25,446.25
+2025-04-19,Saturday,April,Cold Brew,61,4.75,289.75
+2025-04-19,Saturday,April,Cappuccino,62,4.75,294.5
+2025-04-19,Saturday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-19,Saturday,April,Hot Chocolate,25,4.0,100.0
+2025-04-20,Sunday,April,Drip Coffee,126,3.0,378.0
+2025-04-20,Sunday,April,Latte,92,5.25,483.0
+2025-04-20,Sunday,April,Cold Brew,85,4.75,403.75
+2025-04-20,Sunday,April,Cappuccino,44,4.75,209.0
+2025-04-20,Sunday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-20,Sunday,April,Hot Chocolate,30,4.0,120.0
+2025-04-21,Monday,April,Drip Coffee,108,3.0,324.0
+2025-04-21,Monday,April,Latte,58,5.25,304.5
+2025-04-21,Monday,April,Cold Brew,56,4.75,266.0
+2025-04-21,Monday,April,Cappuccino,30,4.75,142.5
+2025-04-21,Monday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-21,Monday,April,Hot Chocolate,18,4.0,72.0
+2025-04-22,Tuesday,April,Drip Coffee,88,3.0,264.0
+2025-04-22,Tuesday,April,Latte,95,5.25,498.75
+2025-04-22,Tuesday,April,Cold Brew,42,4.75,199.5
+2025-04-22,Tuesday,April,Cappuccino,45,4.75,213.75
+2025-04-22,Tuesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-22,Tuesday,April,Hot Chocolate,11,4.0,44.0
+2025-04-23,Wednesday,April,Drip Coffee,91,3.0,273.0
+2025-04-23,Wednesday,April,Latte,75,5.25,393.75
+2025-04-23,Wednesday,April,Cold Brew,49,4.75,232.75
+2025-04-23,Wednesday,April,Cappuccino,28,4.75,133.0
+2025-04-23,Wednesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-23,Wednesday,April,Hot Chocolate,10,4.0,40.0
+2025-04-24,Thursday,April,Drip Coffee,98,3.0,294.0
+2025-04-24,Thursday,April,Latte,86,5.25,451.5
+2025-04-24,Thursday,April,Cold Brew,31,4.75,147.25
+2025-04-24,Thursday,April,Cappuccino,25,4.75,118.75
+2025-04-24,Thursday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-24,Thursday,April,Hot Chocolate,13,4.0,52.0
+2025-04-25,Friday,April,Drip Coffee,79,3.0,237.0
+2025-04-25,Friday,April,Latte,62,5.25,325.5
+2025-04-25,Friday,April,Cold Brew,62,4.75,294.5
+2025-04-25,Friday,April,Cappuccino,32,4.75,152.0
+2025-04-25,Friday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-25,Friday,April,Hot Chocolate,20,4.0,80.0
+2025-04-26,Saturday,April,Drip Coffee,116,3.0,348.0
+2025-04-26,Saturday,April,Latte,86,5.25,451.5
+2025-04-26,Saturday,April,Cold Brew,87,4.75,413.25
+2025-04-26,Saturday,April,Cappuccino,46,4.75,218.5
+2025-04-26,Saturday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-26,Saturday,April,Hot Chocolate,16,4.0,64.0
+2025-04-27,Sunday,April,Drip Coffee,126,3.0,378.0
+2025-04-27,Sunday,April,Latte,93,5.25,488.25
+2025-04-27,Sunday,April,Cold Brew,76,4.75,361.0
+2025-04-27,Sunday,April,Cappuccino,53,4.75,251.75
+2025-04-27,Sunday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-27,Sunday,April,Hot Chocolate,14,4.0,56.0
+2025-04-28,Monday,April,Drip Coffee,90,3.0,270.0
+2025-04-28,Monday,April,Latte,70,5.25,367.5
+2025-04-28,Monday,April,Cold Brew,51,4.75,242.25
+2025-04-28,Monday,April,Cappuccino,31,4.75,147.25
+2025-04-28,Monday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-28,Monday,April,Hot Chocolate,17,4.0,68.0
+2025-04-29,Tuesday,April,Drip Coffee,104,3.0,312.0
+2025-04-29,Tuesday,April,Latte,74,5.25,388.5
+2025-04-29,Tuesday,April,Cold Brew,52,4.75,247.0
+2025-04-29,Tuesday,April,Cappuccino,37,4.75,175.75
+2025-04-29,Tuesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-29,Tuesday,April,Hot Chocolate,13,4.0,52.0
+2025-04-30,Wednesday,April,Drip Coffee,86,3.0,258.0
+2025-04-30,Wednesday,April,Latte,78,5.25,409.5
+2025-04-30,Wednesday,April,Cold Brew,59,4.75,280.25
+2025-04-30,Wednesday,April,Cappuccino,25,4.75,118.75
+2025-04-30,Wednesday,April,Pumpkin Spice Latte,0,6.5,0.0
+2025-04-30,Wednesday,April,Hot Chocolate,9,4.0,36.0
+2025-05-01,Thursday,May,Drip Coffee,93,3.0,279.0
+2025-05-01,Thursday,May,Latte,82,5.25,430.5
+2025-05-01,Thursday,May,Cold Brew,44,4.75,209.0
+2025-05-01,Thursday,May,Cappuccino,23,4.75,109.25
+2025-05-01,Thursday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-01,Thursday,May,Hot Chocolate,12,4.0,48.0
+2025-05-02,Friday,May,Drip Coffee,103,3.0,309.0
+2025-05-02,Friday,May,Latte,75,5.25,393.75
+2025-05-02,Friday,May,Cold Brew,52,4.75,247.0
+2025-05-02,Friday,May,Cappuccino,23,4.75,109.25
+2025-05-02,Friday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-02,Friday,May,Hot Chocolate,12,4.0,48.0
+2025-05-03,Saturday,May,Drip Coffee,123,3.0,369.0
+2025-05-03,Saturday,May,Latte,76,5.25,399.0
+2025-05-03,Saturday,May,Cold Brew,83,4.75,394.25
+2025-05-03,Saturday,May,Cappuccino,47,4.75,223.25
+2025-05-03,Saturday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-03,Saturday,May,Hot Chocolate,23,4.0,92.0
+2025-05-04,Sunday,May,Drip Coffee,117,3.0,351.0
+2025-05-04,Sunday,May,Latte,94,5.25,493.5
+2025-05-04,Sunday,May,Cold Brew,69,4.75,327.75
+2025-05-04,Sunday,May,Cappuccino,37,4.75,175.75
+2025-05-04,Sunday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-04,Sunday,May,Hot Chocolate,13,4.0,52.0
+2025-05-05,Monday,May,Drip Coffee,84,3.0,252.0
+2025-05-05,Monday,May,Latte,63,5.25,330.75
+2025-05-05,Monday,May,Cold Brew,70,4.75,332.5
+2025-05-05,Monday,May,Cappuccino,32,4.75,152.0
+2025-05-05,Monday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-05,Monday,May,Hot Chocolate,17,4.0,68.0
+2025-05-06,Tuesday,May,Drip Coffee,74,3.0,222.0
+2025-05-06,Tuesday,May,Latte,69,5.25,362.25
+2025-05-06,Tuesday,May,Cold Brew,55,4.75,261.25
+2025-05-06,Tuesday,May,Cappuccino,31,4.75,147.25
+2025-05-06,Tuesday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-06,Tuesday,May,Hot Chocolate,8,4.0,32.0
+2025-05-07,Wednesday,May,Drip Coffee,104,3.0,312.0
+2025-05-07,Wednesday,May,Latte,68,5.25,357.0
+2025-05-07,Wednesday,May,Cold Brew,60,4.75,285.0
+2025-05-07,Wednesday,May,Cappuccino,27,4.75,128.25
+2025-05-07,Wednesday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-07,Wednesday,May,Hot Chocolate,10,4.0,40.0
+2025-05-08,Thursday,May,Drip Coffee,81,3.0,243.0
+2025-05-08,Thursday,May,Latte,89,5.25,467.25
+2025-05-08,Thursday,May,Cold Brew,67,4.75,318.25
+2025-05-08,Thursday,May,Cappuccino,24,4.75,114.0
+2025-05-08,Thursday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-08,Thursday,May,Hot Chocolate,16,4.0,64.0
+2025-05-09,Friday,May,Drip Coffee,106,3.0,318.0
+2025-05-09,Friday,May,Latte,74,5.25,388.5
+2025-05-09,Friday,May,Cold Brew,52,4.75,247.0
+2025-05-09,Friday,May,Cappuccino,45,4.75,213.75
+2025-05-09,Friday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-09,Friday,May,Hot Chocolate,11,4.0,44.0
+2025-05-10,Saturday,May,Drip Coffee,113,3.0,339.0
+2025-05-10,Saturday,May,Latte,103,5.25,540.75
+2025-05-10,Saturday,May,Cold Brew,90,4.75,427.5
+2025-05-10,Saturday,May,Cappuccino,34,4.75,161.5
+2025-05-10,Saturday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-10,Saturday,May,Hot Chocolate,20,4.0,80.0
+2025-05-11,Sunday,May,Drip Coffee,118,3.0,354.0
+2025-05-11,Sunday,May,Latte,91,5.25,477.75
+2025-05-11,Sunday,May,Cold Brew,72,4.75,342.0
+2025-05-11,Sunday,May,Cappuccino,40,4.75,190.0
+2025-05-11,Sunday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-11,Sunday,May,Hot Chocolate,18,4.0,72.0
+2025-05-12,Monday,May,Drip Coffee,87,3.0,261.0
+2025-05-12,Monday,May,Latte,63,5.25,330.75
+2025-05-12,Monday,May,Cold Brew,67,4.75,318.25
+2025-05-12,Monday,May,Cappuccino,29,4.75,137.75
+2025-05-12,Monday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-12,Monday,May,Hot Chocolate,8,4.0,32.0
+2025-05-13,Tuesday,May,Drip Coffee,84,3.0,252.0
+2025-05-13,Tuesday,May,Latte,83,5.25,435.75
+2025-05-13,Tuesday,May,Cold Brew,55,4.75,261.25
+2025-05-13,Tuesday,May,Cappuccino,26,4.75,123.5
+2025-05-13,Tuesday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-13,Tuesday,May,Hot Chocolate,18,4.0,72.0
+2025-05-14,Wednesday,May,Drip Coffee,82,3.0,246.0
+2025-05-14,Wednesday,May,Latte,67,5.25,351.75
+2025-05-14,Wednesday,May,Cold Brew,53,4.75,251.75
+2025-05-14,Wednesday,May,Cappuccino,35,4.75,166.25
+2025-05-14,Wednesday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-14,Wednesday,May,Hot Chocolate,15,4.0,60.0
+2025-05-15,Thursday,May,Drip Coffee,84,3.0,252.0
+2025-05-15,Thursday,May,Latte,77,5.25,404.25
+2025-05-15,Thursday,May,Cold Brew,68,4.75,323.0
+2025-05-15,Thursday,May,Cappuccino,37,4.75,175.75
+2025-05-15,Thursday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-15,Thursday,May,Hot Chocolate,13,4.0,52.0
+2025-05-16,Friday,May,Drip Coffee,77,3.0,231.0
+2025-05-16,Friday,May,Latte,70,5.25,367.5
+2025-05-16,Friday,May,Cold Brew,64,4.75,304.0
+2025-05-16,Friday,May,Cappuccino,26,4.75,123.5
+2025-05-16,Friday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-16,Friday,May,Hot Chocolate,12,4.0,48.0
+2025-05-17,Saturday,May,Drip Coffee,110,3.0,330.0
+2025-05-17,Saturday,May,Latte,90,5.25,472.5
+2025-05-17,Saturday,May,Cold Brew,71,4.75,337.25
+2025-05-17,Saturday,May,Cappuccino,49,4.75,232.75
+2025-05-17,Saturday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-17,Saturday,May,Hot Chocolate,18,4.0,72.0
+2025-05-18,Sunday,May,Drip Coffee,115,3.0,345.0
+2025-05-18,Sunday,May,Latte,90,5.25,472.5
+2025-05-18,Sunday,May,Cold Brew,90,4.75,427.5
+2025-05-18,Sunday,May,Cappuccino,45,4.75,213.75
+2025-05-18,Sunday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-18,Sunday,May,Hot Chocolate,14,4.0,56.0
+2025-05-19,Monday,May,Drip Coffee,86,3.0,258.0
+2025-05-19,Monday,May,Latte,88,5.25,462.0
+2025-05-19,Monday,May,Cold Brew,70,4.75,332.5
+2025-05-19,Monday,May,Cappuccino,37,4.75,175.75
+2025-05-19,Monday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-19,Monday,May,Hot Chocolate,10,4.0,40.0
+2025-05-20,Tuesday,May,Drip Coffee,91,3.0,273.0
+2025-05-20,Tuesday,May,Latte,69,5.25,362.25
+2025-05-20,Tuesday,May,Cold Brew,57,4.75,270.75
+2025-05-20,Tuesday,May,Cappuccino,36,4.75,171.0
+2025-05-20,Tuesday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-20,Tuesday,May,Hot Chocolate,9,4.0,36.0
+2025-05-21,Wednesday,May,Drip Coffee,73,3.0,219.0
+2025-05-21,Wednesday,May,Latte,79,5.25,414.75
+2025-05-21,Wednesday,May,Cold Brew,72,4.75,342.0
+2025-05-21,Wednesday,May,Cappuccino,38,4.75,180.5
+2025-05-21,Wednesday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-21,Wednesday,May,Hot Chocolate,9,4.0,36.0
+2025-05-22,Thursday,May,Drip Coffee,101,3.0,303.0
+2025-05-22,Thursday,May,Latte,75,5.25,393.75
+2025-05-22,Thursday,May,Cold Brew,51,4.75,242.25
+2025-05-22,Thursday,May,Cappuccino,27,4.75,128.25
+2025-05-22,Thursday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-22,Thursday,May,Hot Chocolate,13,4.0,52.0
+2025-05-23,Friday,May,Drip Coffee,88,3.0,264.0
+2025-05-23,Friday,May,Latte,56,5.25,294.0
+2025-05-23,Friday,May,Cold Brew,65,4.75,308.75
+2025-05-23,Friday,May,Cappuccino,25,4.75,118.75
+2025-05-23,Friday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-23,Friday,May,Hot Chocolate,13,4.0,52.0
+2025-05-24,Saturday,May,Drip Coffee,121,3.0,363.0
+2025-05-24,Saturday,May,Latte,120,5.25,630.0
+2025-05-24,Saturday,May,Cold Brew,80,4.75,380.0
+2025-05-24,Saturday,May,Cappuccino,30,4.75,142.5
+2025-05-24,Saturday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-24,Saturday,May,Hot Chocolate,11,4.0,44.0
+2025-05-25,Sunday,May,Drip Coffee,129,3.0,387.0
+2025-05-25,Sunday,May,Latte,96,5.25,504.0
+2025-05-25,Sunday,May,Cold Brew,110,4.75,522.5
+2025-05-25,Sunday,May,Cappuccino,43,4.75,204.25
+2025-05-25,Sunday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-25,Sunday,May,Hot Chocolate,13,4.0,52.0
+2025-05-26,Monday,May,Drip Coffee,98,3.0,294.0
+2025-05-26,Monday,May,Latte,83,5.25,435.75
+2025-05-26,Monday,May,Cold Brew,74,4.75,351.5
+2025-05-26,Monday,May,Cappuccino,26,4.75,123.5
+2025-05-26,Monday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-26,Monday,May,Hot Chocolate,17,4.0,68.0
+2025-05-27,Tuesday,May,Drip Coffee,85,3.0,255.0
+2025-05-27,Tuesday,May,Latte,71,5.25,372.75
+2025-05-27,Tuesday,May,Cold Brew,71,4.75,337.25
+2025-05-27,Tuesday,May,Cappuccino,34,4.75,161.5
+2025-05-27,Tuesday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-27,Tuesday,May,Hot Chocolate,8,4.0,32.0
+2025-05-28,Wednesday,May,Drip Coffee,85,3.0,255.0
+2025-05-28,Wednesday,May,Latte,74,5.25,388.5
+2025-05-28,Wednesday,May,Cold Brew,52,4.75,247.0
+2025-05-28,Wednesday,May,Cappuccino,31,4.75,147.25
+2025-05-28,Wednesday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-28,Wednesday,May,Hot Chocolate,8,4.0,32.0
+2025-05-29,Thursday,May,Drip Coffee,91,3.0,273.0
+2025-05-29,Thursday,May,Latte,62,5.25,325.5
+2025-05-29,Thursday,May,Cold Brew,75,4.75,356.25
+2025-05-29,Thursday,May,Cappuccino,43,4.75,204.25
+2025-05-29,Thursday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-29,Thursday,May,Hot Chocolate,5,4.0,20.0
+2025-05-30,Friday,May,Drip Coffee,96,3.0,288.0
+2025-05-30,Friday,May,Latte,68,5.25,357.0
+2025-05-30,Friday,May,Cold Brew,72,4.75,342.0
+2025-05-30,Friday,May,Cappuccino,36,4.75,171.0
+2025-05-30,Friday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-30,Friday,May,Hot Chocolate,4,4.0,16.0
+2025-05-31,Saturday,May,Drip Coffee,112,3.0,336.0
+2025-05-31,Saturday,May,Latte,92,5.25,483.0
+2025-05-31,Saturday,May,Cold Brew,117,4.75,555.75
+2025-05-31,Saturday,May,Cappuccino,41,4.75,194.75
+2025-05-31,Saturday,May,Pumpkin Spice Latte,0,6.5,0.0
+2025-05-31,Saturday,May,Hot Chocolate,14,4.0,56.0
+2025-06-01,Sunday,June,Drip Coffee,125,3.0,375.0
+2025-06-01,Sunday,June,Latte,96,5.25,504.0
+2025-06-01,Sunday,June,Cold Brew,102,4.75,484.5
+2025-06-01,Sunday,June,Cappuccino,45,4.75,213.75
+2025-06-01,Sunday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-01,Sunday,June,Hot Chocolate,12,4.0,48.0
+2025-06-02,Monday,June,Drip Coffee,87,3.0,261.0
+2025-06-02,Monday,June,Latte,63,5.25,330.75
+2025-06-02,Monday,June,Cold Brew,86,4.75,408.5
+2025-06-02,Monday,June,Cappuccino,23,4.75,109.25
+2025-06-02,Monday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-02,Monday,June,Hot Chocolate,6,4.0,24.0
+2025-06-03,Tuesday,June,Drip Coffee,101,3.0,303.0
+2025-06-03,Tuesday,June,Latte,80,5.25,420.0
+2025-06-03,Tuesday,June,Cold Brew,91,4.75,432.25
+2025-06-03,Tuesday,June,Cappuccino,30,4.75,142.5
+2025-06-03,Tuesday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-03,Tuesday,June,Hot Chocolate,4,4.0,16.0
+2025-06-04,Wednesday,June,Drip Coffee,88,3.0,264.0
+2025-06-04,Wednesday,June,Latte,70,5.25,367.5
+2025-06-04,Wednesday,June,Cold Brew,68,4.75,323.0
+2025-06-04,Wednesday,June,Cappuccino,22,4.75,104.5
+2025-06-04,Wednesday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-04,Wednesday,June,Hot Chocolate,7,4.0,28.0
+2025-06-05,Thursday,June,Drip Coffee,90,3.0,270.0
+2025-06-05,Thursday,June,Latte,68,5.25,357.0
+2025-06-05,Thursday,June,Cold Brew,79,4.75,375.25
+2025-06-05,Thursday,June,Cappuccino,35,4.75,166.25
+2025-06-05,Thursday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-05,Thursday,June,Hot Chocolate,6,4.0,24.0
+2025-06-06,Friday,June,Drip Coffee,89,3.0,267.0
+2025-06-06,Friday,June,Latte,66,5.25,346.5
+2025-06-06,Friday,June,Cold Brew,61,4.75,289.75
+2025-06-06,Friday,June,Cappuccino,42,4.75,199.5
+2025-06-06,Friday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-06,Friday,June,Hot Chocolate,7,4.0,28.0
+2025-06-07,Saturday,June,Drip Coffee,135,3.0,405.0
+2025-06-07,Saturday,June,Latte,88,5.25,462.0
+2025-06-07,Saturday,June,Cold Brew,95,4.75,451.25
+2025-06-07,Saturday,June,Cappuccino,37,4.75,175.75
+2025-06-07,Saturday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-07,Saturday,June,Hot Chocolate,8,4.0,32.0
+2025-06-08,Sunday,June,Drip Coffee,120,3.0,360.0
+2025-06-08,Sunday,June,Latte,106,5.25,556.5
+2025-06-08,Sunday,June,Cold Brew,90,4.75,427.5
+2025-06-08,Sunday,June,Cappuccino,37,4.75,175.75
+2025-06-08,Sunday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-08,Sunday,June,Hot Chocolate,11,4.0,44.0
+2025-06-09,Monday,June,Drip Coffee,79,3.0,237.0
+2025-06-09,Monday,June,Latte,71,5.25,372.75
+2025-06-09,Monday,June,Cold Brew,76,4.75,361.0
+2025-06-09,Monday,June,Cappuccino,40,4.75,190.0
+2025-06-09,Monday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-09,Monday,June,Hot Chocolate,2,4.0,8.0
+2025-06-10,Tuesday,June,Drip Coffee,83,3.0,249.0
+2025-06-10,Tuesday,June,Latte,64,5.25,336.0
+2025-06-10,Tuesday,June,Cold Brew,71,4.75,337.25
+2025-06-10,Tuesday,June,Cappuccino,27,4.75,128.25
+2025-06-10,Tuesday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-10,Tuesday,June,Hot Chocolate,1,4.0,4.0
+2025-06-11,Wednesday,June,Drip Coffee,81,3.0,243.0
+2025-06-11,Wednesday,June,Latte,70,5.25,367.5
+2025-06-11,Wednesday,June,Cold Brew,69,4.75,327.75
+2025-06-11,Wednesday,June,Cappuccino,38,4.75,180.5
+2025-06-11,Wednesday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-11,Wednesday,June,Hot Chocolate,7,4.0,28.0
+2025-06-12,Thursday,June,Drip Coffee,94,3.0,282.0
+2025-06-12,Thursday,June,Latte,77,5.25,404.25
+2025-06-12,Thursday,June,Cold Brew,77,4.75,365.75
+2025-06-12,Thursday,June,Cappuccino,21,4.75,99.75
+2025-06-12,Thursday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-12,Thursday,June,Hot Chocolate,3,4.0,12.0
+2025-06-13,Friday,June,Drip Coffee,87,3.0,261.0
+2025-06-13,Friday,June,Latte,81,5.25,425.25
+2025-06-13,Friday,June,Cold Brew,88,4.75,418.0
+2025-06-13,Friday,June,Cappuccino,27,4.75,128.25
+2025-06-13,Friday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-13,Friday,June,Hot Chocolate,4,4.0,16.0
+2025-06-14,Saturday,June,Drip Coffee,124,3.0,372.0
+2025-06-14,Saturday,June,Latte,105,5.25,551.25
+2025-06-14,Saturday,June,Cold Brew,89,4.75,422.75
+2025-06-14,Saturday,June,Cappuccino,42,4.75,199.5
+2025-06-14,Saturday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-14,Saturday,June,Hot Chocolate,7,4.0,28.0
+2025-06-15,Sunday,June,Drip Coffee,122,3.0,366.0
+2025-06-15,Sunday,June,Latte,99,5.25,519.75
+2025-06-15,Sunday,June,Cold Brew,91,4.75,432.25
+2025-06-15,Sunday,June,Cappuccino,42,4.75,199.5
+2025-06-15,Sunday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-15,Sunday,June,Hot Chocolate,8,4.0,32.0
+2025-06-16,Monday,June,Drip Coffee,77,3.0,231.0
+2025-06-16,Monday,June,Latte,88,5.25,462.0
+2025-06-16,Monday,June,Cold Brew,72,4.75,342.0
+2025-06-16,Monday,June,Cappuccino,29,4.75,137.75
+2025-06-16,Monday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-16,Monday,June,Hot Chocolate,4,4.0,16.0
+2025-06-17,Tuesday,June,Drip Coffee,94,3.0,282.0
+2025-06-17,Tuesday,June,Latte,74,5.25,388.5
+2025-06-17,Tuesday,June,Cold Brew,88,4.75,418.0
+2025-06-17,Tuesday,June,Cappuccino,27,4.75,128.25
+2025-06-17,Tuesday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-17,Tuesday,June,Hot Chocolate,3,4.0,12.0
+2025-06-18,Wednesday,June,Drip Coffee,83,3.0,249.0
+2025-06-18,Wednesday,June,Latte,62,5.25,325.5
+2025-06-18,Wednesday,June,Cold Brew,80,4.75,380.0
+2025-06-18,Wednesday,June,Cappuccino,27,4.75,128.25
+2025-06-18,Wednesday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-18,Wednesday,June,Hot Chocolate,7,4.0,28.0
+2025-06-19,Thursday,June,Drip Coffee,88,3.0,264.0
+2025-06-19,Thursday,June,Latte,57,5.25,299.25
+2025-06-19,Thursday,June,Cold Brew,65,4.75,308.75
+2025-06-19,Thursday,June,Cappuccino,30,4.75,142.5
+2025-06-19,Thursday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-19,Thursday,June,Hot Chocolate,6,4.0,24.0
+2025-06-20,Friday,June,Drip Coffee,91,3.0,273.0
+2025-06-20,Friday,June,Latte,80,5.25,420.0
+2025-06-20,Friday,June,Cold Brew,75,4.75,356.25
+2025-06-20,Friday,June,Cappuccino,27,4.75,128.25
+2025-06-20,Friday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-20,Friday,June,Hot Chocolate,4,4.0,16.0
+2025-06-21,Saturday,June,Drip Coffee,115,3.0,345.0
+2025-06-21,Saturday,June,Latte,101,5.25,530.25
+2025-06-21,Saturday,June,Cold Brew,98,4.75,465.5
+2025-06-21,Saturday,June,Cappuccino,25,4.75,118.75
+2025-06-21,Saturday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-21,Saturday,June,Hot Chocolate,9,4.0,36.0
+2025-06-22,Sunday,June,Drip Coffee,102,3.0,306.0
+2025-06-22,Sunday,June,Latte,84,5.25,441.0
+2025-06-22,Sunday,June,Cold Brew,98,4.75,465.5
+2025-06-22,Sunday,June,Cappuccino,46,4.75,218.5
+2025-06-22,Sunday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-22,Sunday,June,Hot Chocolate,2,4.0,8.0
+2025-06-23,Monday,June,Drip Coffee,87,3.0,261.0
+2025-06-23,Monday,June,Latte,62,5.25,325.5
+2025-06-23,Monday,June,Cold Brew,79,4.75,375.25
+2025-06-23,Monday,June,Cappuccino,31,4.75,147.25
+2025-06-23,Monday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-23,Monday,June,Hot Chocolate,5,4.0,20.0
+2025-06-24,Tuesday,June,Drip Coffee,92,3.0,276.0
+2025-06-24,Tuesday,June,Latte,61,5.25,320.25
+2025-06-24,Tuesday,June,Cold Brew,84,4.75,399.0
+2025-06-24,Tuesday,June,Cappuccino,34,4.75,161.5
+2025-06-24,Tuesday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-24,Tuesday,June,Hot Chocolate,3,4.0,12.0
+2025-06-25,Wednesday,June,Drip Coffee,82,3.0,246.0
+2025-06-25,Wednesday,June,Latte,68,5.25,357.0
+2025-06-25,Wednesday,June,Cold Brew,78,4.75,370.5
+2025-06-25,Wednesday,June,Cappuccino,36,4.75,171.0
+2025-06-25,Wednesday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-25,Wednesday,June,Hot Chocolate,6,4.0,24.0
+2025-06-26,Thursday,June,Drip Coffee,91,3.0,273.0
+2025-06-26,Thursday,June,Latte,66,5.25,346.5
+2025-06-26,Thursday,June,Cold Brew,71,4.75,337.25
+2025-06-26,Thursday,June,Cappuccino,32,4.75,152.0
+2025-06-26,Thursday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-26,Thursday,June,Hot Chocolate,4,4.0,16.0
+2025-06-27,Friday,June,Drip Coffee,97,3.0,291.0
+2025-06-27,Friday,June,Latte,72,5.25,378.0
+2025-06-27,Friday,June,Cold Brew,75,4.75,356.25
+2025-06-27,Friday,June,Cappuccino,26,4.75,123.5
+2025-06-27,Friday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-27,Friday,June,Hot Chocolate,6,4.0,24.0
+2025-06-28,Saturday,June,Drip Coffee,113,3.0,339.0
+2025-06-28,Saturday,June,Latte,88,5.25,462.0
+2025-06-28,Saturday,June,Cold Brew,126,4.75,598.5
+2025-06-28,Saturday,June,Cappuccino,41,4.75,194.75
+2025-06-28,Saturday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-28,Saturday,June,Hot Chocolate,3,4.0,12.0
+2025-06-29,Sunday,June,Drip Coffee,142,3.0,426.0
+2025-06-29,Sunday,June,Latte,85,5.25,446.25
+2025-06-29,Sunday,June,Cold Brew,114,4.75,541.5
+2025-06-29,Sunday,June,Cappuccino,44,4.75,209.0
+2025-06-29,Sunday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-29,Sunday,June,Hot Chocolate,12,4.0,48.0
+2025-06-30,Monday,June,Drip Coffee,81,3.0,243.0
+2025-06-30,Monday,June,Latte,69,5.25,362.25
+2025-06-30,Monday,June,Cold Brew,59,4.75,280.25
+2025-06-30,Monday,June,Cappuccino,31,4.75,147.25
+2025-06-30,Monday,June,Pumpkin Spice Latte,0,6.5,0.0
+2025-06-30,Monday,June,Hot Chocolate,7,4.0,28.0
+2025-07-01,Tuesday,July,Drip Coffee,83,3.0,249.0
+2025-07-01,Tuesday,July,Latte,81,5.25,425.25
+2025-07-01,Tuesday,July,Cold Brew,65,4.75,308.75
+2025-07-01,Tuesday,July,Cappuccino,25,4.75,118.75
+2025-07-01,Tuesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-01,Tuesday,July,Hot Chocolate,6,4.0,24.0
+2025-07-02,Wednesday,July,Drip Coffee,90,3.0,270.0
+2025-07-02,Wednesday,July,Latte,51,5.25,267.75
+2025-07-02,Wednesday,July,Cold Brew,70,4.75,332.5
+2025-07-02,Wednesday,July,Cappuccino,41,4.75,194.75
+2025-07-02,Wednesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-02,Wednesday,July,Hot Chocolate,1,4.0,4.0
+2025-07-03,Thursday,July,Drip Coffee,85,3.0,255.0
+2025-07-03,Thursday,July,Latte,67,5.25,351.75
+2025-07-03,Thursday,July,Cold Brew,88,4.75,418.0
+2025-07-03,Thursday,July,Cappuccino,28,4.75,133.0
+2025-07-03,Thursday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-03,Thursday,July,Hot Chocolate,6,4.0,24.0
+2025-07-04,Friday,July,Drip Coffee,111,3.0,333.0
+2025-07-04,Friday,July,Latte,64,5.25,336.0
+2025-07-04,Friday,July,Cold Brew,80,4.75,380.0
+2025-07-04,Friday,July,Cappuccino,29,4.75,137.75
+2025-07-04,Friday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-04,Friday,July,Hot Chocolate,1,4.0,4.0
+2025-07-05,Saturday,July,Drip Coffee,112,3.0,336.0
+2025-07-05,Saturday,July,Latte,83,5.25,435.75
+2025-07-05,Saturday,July,Cold Brew,109,4.75,517.75
+2025-07-05,Saturday,July,Cappuccino,33,4.75,156.75
+2025-07-05,Saturday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-05,Saturday,July,Hot Chocolate,8,4.0,32.0
+2025-07-06,Sunday,July,Drip Coffee,126,3.0,378.0
+2025-07-06,Sunday,July,Latte,97,5.25,509.25
+2025-07-06,Sunday,July,Cold Brew,104,4.75,494.0
+2025-07-06,Sunday,July,Cappuccino,41,4.75,194.75
+2025-07-06,Sunday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-06,Sunday,July,Hot Chocolate,4,4.0,16.0
+2025-07-07,Monday,July,Drip Coffee,119,3.0,357.0
+2025-07-07,Monday,July,Latte,65,5.25,341.25
+2025-07-07,Monday,July,Cold Brew,81,4.75,384.75
+2025-07-07,Monday,July,Cappuccino,26,4.75,123.5
+2025-07-07,Monday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-07,Monday,July,Hot Chocolate,0,4.0,0.0
+2025-07-08,Tuesday,July,Drip Coffee,83,3.0,249.0
+2025-07-08,Tuesday,July,Latte,74,5.25,388.5
+2025-07-08,Tuesday,July,Cold Brew,80,4.75,380.0
+2025-07-08,Tuesday,July,Cappuccino,28,4.75,133.0
+2025-07-08,Tuesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-08,Tuesday,July,Hot Chocolate,3,4.0,12.0
+2025-07-09,Wednesday,July,Drip Coffee,92,3.0,276.0
+2025-07-09,Wednesday,July,Latte,79,5.25,414.75
+2025-07-09,Wednesday,July,Cold Brew,83,4.75,394.25
+2025-07-09,Wednesday,July,Cappuccino,37,4.75,175.75
+2025-07-09,Wednesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-09,Wednesday,July,Hot Chocolate,1,4.0,4.0
+2025-07-10,Thursday,July,Drip Coffee,101,3.0,303.0
+2025-07-10,Thursday,July,Latte,62,5.25,325.5
+2025-07-10,Thursday,July,Cold Brew,79,4.75,375.25
+2025-07-10,Thursday,July,Cappuccino,24,4.75,114.0
+2025-07-10,Thursday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-10,Thursday,July,Hot Chocolate,4,4.0,16.0
+2025-07-11,Friday,July,Drip Coffee,84,3.0,252.0
+2025-07-11,Friday,July,Latte,56,5.25,294.0
+2025-07-11,Friday,July,Cold Brew,78,4.75,370.5
+2025-07-11,Friday,July,Cappuccino,29,4.75,137.75
+2025-07-11,Friday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-11,Friday,July,Hot Chocolate,0,4.0,0.0
+2025-07-12,Saturday,July,Drip Coffee,108,3.0,324.0
+2025-07-12,Saturday,July,Latte,86,5.25,451.5
+2025-07-12,Saturday,July,Cold Brew,104,4.75,494.0
+2025-07-12,Saturday,July,Cappuccino,47,4.75,223.25
+2025-07-12,Saturday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-12,Saturday,July,Hot Chocolate,5,4.0,20.0
+2025-07-13,Sunday,July,Drip Coffee,138,3.0,414.0
+2025-07-13,Sunday,July,Latte,119,5.25,624.75
+2025-07-13,Sunday,July,Cold Brew,128,4.75,608.0
+2025-07-13,Sunday,July,Cappuccino,39,4.75,185.25
+2025-07-13,Sunday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-13,Sunday,July,Hot Chocolate,3,4.0,12.0
+2025-07-14,Monday,July,Drip Coffee,90,3.0,270.0
+2025-07-14,Monday,July,Latte,73,5.25,383.25
+2025-07-14,Monday,July,Cold Brew,79,4.75,375.25
+2025-07-14,Monday,July,Cappuccino,25,4.75,118.75
+2025-07-14,Monday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-14,Monday,July,Hot Chocolate,5,4.0,20.0
+2025-07-15,Tuesday,July,Drip Coffee,103,3.0,309.0
+2025-07-15,Tuesday,July,Latte,78,5.25,409.5
+2025-07-15,Tuesday,July,Cold Brew,78,4.75,370.5
+2025-07-15,Tuesday,July,Cappuccino,34,4.75,161.5
+2025-07-15,Tuesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-15,Tuesday,July,Hot Chocolate,3,4.0,12.0
+2025-07-16,Wednesday,July,Drip Coffee,82,3.0,246.0
+2025-07-16,Wednesday,July,Latte,67,5.25,351.75
+2025-07-16,Wednesday,July,Cold Brew,73,4.75,346.75
+2025-07-16,Wednesday,July,Cappuccino,20,4.75,95.0
+2025-07-16,Wednesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-16,Wednesday,July,Hot Chocolate,4,4.0,16.0
+2025-07-17,Thursday,July,Drip Coffee,92,3.0,276.0
+2025-07-17,Thursday,July,Latte,69,5.25,362.25
+2025-07-17,Thursday,July,Cold Brew,87,4.75,413.25
+2025-07-17,Thursday,July,Cappuccino,23,4.75,109.25
+2025-07-17,Thursday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-17,Thursday,July,Hot Chocolate,3,4.0,12.0
+2025-07-18,Friday,July,Drip Coffee,83,3.0,249.0
+2025-07-18,Friday,July,Latte,88,5.25,462.0
+2025-07-18,Friday,July,Cold Brew,92,4.75,437.0
+2025-07-18,Friday,July,Cappuccino,36,4.75,171.0
+2025-07-18,Friday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-18,Friday,July,Hot Chocolate,4,4.0,16.0
+2025-07-19,Saturday,July,Drip Coffee,133,3.0,399.0
+2025-07-19,Saturday,July,Latte,94,5.25,493.5
+2025-07-19,Saturday,July,Cold Brew,100,4.75,475.0
+2025-07-19,Saturday,July,Cappuccino,35,4.75,166.25
+2025-07-19,Saturday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-19,Saturday,July,Hot Chocolate,3,4.0,12.0
+2025-07-20,Sunday,July,Drip Coffee,123,3.0,369.0
+2025-07-20,Sunday,July,Latte,104,5.25,546.0
+2025-07-20,Sunday,July,Cold Brew,106,4.75,503.5
+2025-07-20,Sunday,July,Cappuccino,45,4.75,213.75
+2025-07-20,Sunday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-20,Sunday,July,Hot Chocolate,3,4.0,12.0
+2025-07-21,Monday,July,Drip Coffee,84,3.0,252.0
+2025-07-21,Monday,July,Latte,66,5.25,346.5
+2025-07-21,Monday,July,Cold Brew,79,4.75,375.25
+2025-07-21,Monday,July,Cappuccino,30,4.75,142.5
+2025-07-21,Monday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-21,Monday,July,Hot Chocolate,2,4.0,8.0
+2025-07-22,Tuesday,July,Drip Coffee,80,3.0,240.0
+2025-07-22,Tuesday,July,Latte,66,5.25,346.5
+2025-07-22,Tuesday,July,Cold Brew,72,4.75,342.0
+2025-07-22,Tuesday,July,Cappuccino,30,4.75,142.5
+2025-07-22,Tuesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-22,Tuesday,July,Hot Chocolate,3,4.0,12.0
+2025-07-23,Wednesday,July,Drip Coffee,103,3.0,309.0
+2025-07-23,Wednesday,July,Latte,81,5.25,425.25
+2025-07-23,Wednesday,July,Cold Brew,85,4.75,403.75
+2025-07-23,Wednesday,July,Cappuccino,32,4.75,152.0
+2025-07-23,Wednesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-23,Wednesday,July,Hot Chocolate,1,4.0,4.0
+2025-07-24,Thursday,July,Drip Coffee,88,3.0,264.0
+2025-07-24,Thursday,July,Latte,60,5.25,315.0
+2025-07-24,Thursday,July,Cold Brew,93,4.75,441.75
+2025-07-24,Thursday,July,Cappuccino,34,4.75,161.5
+2025-07-24,Thursday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-24,Thursday,July,Hot Chocolate,3,4.0,12.0
+2025-07-25,Friday,July,Drip Coffee,77,3.0,231.0
+2025-07-25,Friday,July,Latte,73,5.25,383.25
+2025-07-25,Friday,July,Cold Brew,72,4.75,342.0
+2025-07-25,Friday,July,Cappuccino,33,4.75,156.75
+2025-07-25,Friday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-25,Friday,July,Hot Chocolate,3,4.0,12.0
+2025-07-26,Saturday,July,Drip Coffee,134,3.0,402.0
+2025-07-26,Saturday,July,Latte,98,5.25,514.5
+2025-07-26,Saturday,July,Cold Brew,114,4.75,541.5
+2025-07-26,Saturday,July,Cappuccino,28,4.75,133.0
+2025-07-26,Saturday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-26,Saturday,July,Hot Chocolate,2,4.0,8.0
+2025-07-27,Sunday,July,Drip Coffee,129,3.0,387.0
+2025-07-27,Sunday,July,Latte,84,5.25,441.0
+2025-07-27,Sunday,July,Cold Brew,122,4.75,579.5
+2025-07-27,Sunday,July,Cappuccino,24,4.75,114.0
+2025-07-27,Sunday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-27,Sunday,July,Hot Chocolate,5,4.0,20.0
+2025-07-28,Monday,July,Drip Coffee,95,3.0,285.0
+2025-07-28,Monday,July,Latte,76,5.25,399.0
+2025-07-28,Monday,July,Cold Brew,72,4.75,342.0
+2025-07-28,Monday,July,Cappuccino,34,4.75,161.5
+2025-07-28,Monday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-28,Monday,July,Hot Chocolate,6,4.0,24.0
+2025-07-29,Tuesday,July,Drip Coffee,86,3.0,258.0
+2025-07-29,Tuesday,July,Latte,78,5.25,409.5
+2025-07-29,Tuesday,July,Cold Brew,78,4.75,370.5
+2025-07-29,Tuesday,July,Cappuccino,25,4.75,118.75
+2025-07-29,Tuesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-29,Tuesday,July,Hot Chocolate,1,4.0,4.0
+2025-07-30,Wednesday,July,Drip Coffee,98,3.0,294.0
+2025-07-30,Wednesday,July,Latte,67,5.25,351.75
+2025-07-30,Wednesday,July,Cold Brew,89,4.75,422.75
+2025-07-30,Wednesday,July,Cappuccino,33,4.75,156.75
+2025-07-30,Wednesday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-30,Wednesday,July,Hot Chocolate,4,4.0,16.0
+2025-07-31,Thursday,July,Drip Coffee,76,3.0,228.0
+2025-07-31,Thursday,July,Latte,59,5.25,309.75
+2025-07-31,Thursday,July,Cold Brew,81,4.75,384.75
+2025-07-31,Thursday,July,Cappuccino,29,4.75,137.75
+2025-07-31,Thursday,July,Pumpkin Spice Latte,0,6.5,0.0
+2025-07-31,Thursday,July,Hot Chocolate,1,4.0,4.0
+2025-08-01,Friday,August,Drip Coffee,81,3.0,243.0
+2025-08-01,Friday,August,Latte,68,5.25,357.0
+2025-08-01,Friday,August,Cold Brew,65,4.75,308.75
+2025-08-01,Friday,August,Cappuccino,27,4.75,128.25
+2025-08-01,Friday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-01,Friday,August,Hot Chocolate,1,4.0,4.0
+2025-08-02,Saturday,August,Drip Coffee,144,3.0,432.0
+2025-08-02,Saturday,August,Latte,82,5.25,430.5
+2025-08-02,Saturday,August,Cold Brew,97,4.75,460.75
+2025-08-02,Saturday,August,Cappuccino,39,4.75,185.25
+2025-08-02,Saturday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-02,Saturday,August,Hot Chocolate,6,4.0,24.0
+2025-08-03,Sunday,August,Drip Coffee,141,3.0,423.0
+2025-08-03,Sunday,August,Latte,100,5.25,525.0
+2025-08-03,Sunday,August,Cold Brew,107,4.75,508.25
+2025-08-03,Sunday,August,Cappuccino,40,4.75,190.0
+2025-08-03,Sunday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-03,Sunday,August,Hot Chocolate,3,4.0,12.0
+2025-08-04,Monday,August,Drip Coffee,79,3.0,237.0
+2025-08-04,Monday,August,Latte,53,5.25,278.25
+2025-08-04,Monday,August,Cold Brew,84,4.75,399.0
+2025-08-04,Monday,August,Cappuccino,28,4.75,133.0
+2025-08-04,Monday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-04,Monday,August,Hot Chocolate,5,4.0,20.0
+2025-08-05,Tuesday,August,Drip Coffee,85,3.0,255.0
+2025-08-05,Tuesday,August,Latte,63,5.25,330.75
+2025-08-05,Tuesday,August,Cold Brew,88,4.75,418.0
+2025-08-05,Tuesday,August,Cappuccino,26,4.75,123.5
+2025-08-05,Tuesday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-05,Tuesday,August,Hot Chocolate,6,4.0,24.0
+2025-08-06,Wednesday,August,Drip Coffee,106,3.0,318.0
+2025-08-06,Wednesday,August,Latte,66,5.25,346.5
+2025-08-06,Wednesday,August,Cold Brew,93,4.75,441.75
+2025-08-06,Wednesday,August,Cappuccino,46,4.75,218.5
+2025-08-06,Wednesday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-06,Wednesday,August,Hot Chocolate,4,4.0,16.0
+2025-08-07,Thursday,August,Drip Coffee,92,3.0,276.0
+2025-08-07,Thursday,August,Latte,69,5.25,362.25
+2025-08-07,Thursday,August,Cold Brew,78,4.75,370.5
+2025-08-07,Thursday,August,Cappuccino,32,4.75,152.0
+2025-08-07,Thursday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-07,Thursday,August,Hot Chocolate,4,4.0,16.0
+2025-08-08,Friday,August,Drip Coffee,93,3.0,279.0
+2025-08-08,Friday,August,Latte,63,5.25,330.75
+2025-08-08,Friday,August,Cold Brew,79,4.75,375.25
+2025-08-08,Friday,August,Cappuccino,32,4.75,152.0
+2025-08-08,Friday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-08,Friday,August,Hot Chocolate,6,4.0,24.0
+2025-08-09,Saturday,August,Drip Coffee,133,3.0,399.0
+2025-08-09,Saturday,August,Latte,87,5.25,456.75
+2025-08-09,Saturday,August,Cold Brew,88,4.75,418.0
+2025-08-09,Saturday,August,Cappuccino,42,4.75,199.5
+2025-08-09,Saturday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-09,Saturday,August,Hot Chocolate,6,4.0,24.0
+2025-08-10,Sunday,August,Drip Coffee,104,3.0,312.0
+2025-08-10,Sunday,August,Latte,86,5.25,451.5
+2025-08-10,Sunday,August,Cold Brew,112,4.75,532.0
+2025-08-10,Sunday,August,Cappuccino,42,4.75,199.5
+2025-08-10,Sunday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-10,Sunday,August,Hot Chocolate,6,4.0,24.0
+2025-08-11,Monday,August,Drip Coffee,83,3.0,249.0
+2025-08-11,Monday,August,Latte,73,5.25,383.25
+2025-08-11,Monday,August,Cold Brew,68,4.75,323.0
+2025-08-11,Monday,August,Cappuccino,28,4.75,133.0
+2025-08-11,Monday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-11,Monday,August,Hot Chocolate,9,4.0,36.0
+2025-08-12,Tuesday,August,Drip Coffee,94,3.0,282.0
+2025-08-12,Tuesday,August,Latte,73,5.25,383.25
+2025-08-12,Tuesday,August,Cold Brew,80,4.75,380.0
+2025-08-12,Tuesday,August,Cappuccino,25,4.75,118.75
+2025-08-12,Tuesday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-12,Tuesday,August,Hot Chocolate,5,4.0,20.0
+2025-08-13,Wednesday,August,Drip Coffee,87,3.0,261.0
+2025-08-13,Wednesday,August,Latte,76,5.25,399.0
+2025-08-13,Wednesday,August,Cold Brew,86,4.75,408.5
+2025-08-13,Wednesday,August,Cappuccino,27,4.75,128.25
+2025-08-13,Wednesday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-13,Wednesday,August,Hot Chocolate,3,4.0,12.0
+2025-08-14,Thursday,August,Drip Coffee,94,3.0,282.0
+2025-08-14,Thursday,August,Latte,77,5.25,404.25
+2025-08-14,Thursday,August,Cold Brew,68,4.75,323.0
+2025-08-14,Thursday,August,Cappuccino,31,4.75,147.25
+2025-08-14,Thursday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-14,Thursday,August,Hot Chocolate,6,4.0,24.0
+2025-08-15,Friday,August,Drip Coffee,87,3.0,261.0
+2025-08-15,Friday,August,Latte,77,5.25,404.25
+2025-08-15,Friday,August,Cold Brew,81,4.75,384.75
+2025-08-15,Friday,August,Cappuccino,32,4.75,152.0
+2025-08-15,Friday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-15,Friday,August,Hot Chocolate,7,4.0,28.0
+2025-08-16,Saturday,August,Drip Coffee,127,3.0,381.0
+2025-08-16,Saturday,August,Latte,88,5.25,462.0
+2025-08-16,Saturday,August,Cold Brew,97,4.75,460.75
+2025-08-16,Saturday,August,Cappuccino,40,4.75,190.0
+2025-08-16,Saturday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-16,Saturday,August,Hot Chocolate,7,4.0,28.0
+2025-08-17,Sunday,August,Drip Coffee,130,3.0,390.0
+2025-08-17,Sunday,August,Latte,91,5.25,477.75
+2025-08-17,Sunday,August,Cold Brew,106,4.75,503.5
+2025-08-17,Sunday,August,Cappuccino,34,4.75,161.5
+2025-08-17,Sunday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-17,Sunday,August,Hot Chocolate,5,4.0,20.0
+2025-08-18,Monday,August,Drip Coffee,116,3.0,348.0
+2025-08-18,Monday,August,Latte,75,5.25,393.75
+2025-08-18,Monday,August,Cold Brew,80,4.75,380.0
+2025-08-18,Monday,August,Cappuccino,24,4.75,114.0
+2025-08-18,Monday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-18,Monday,August,Hot Chocolate,8,4.0,32.0
+2025-08-19,Tuesday,August,Drip Coffee,109,3.0,327.0
+2025-08-19,Tuesday,August,Latte,70,5.25,367.5
+2025-08-19,Tuesday,August,Cold Brew,57,4.75,270.75
+2025-08-19,Tuesday,August,Cappuccino,23,4.75,109.25
+2025-08-19,Tuesday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-19,Tuesday,August,Hot Chocolate,2,4.0,8.0
+2025-08-20,Wednesday,August,Drip Coffee,96,3.0,288.0
+2025-08-20,Wednesday,August,Latte,67,5.25,351.75
+2025-08-20,Wednesday,August,Cold Brew,61,4.75,289.75
+2025-08-20,Wednesday,August,Cappuccino,40,4.75,190.0
+2025-08-20,Wednesday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-20,Wednesday,August,Hot Chocolate,5,4.0,20.0
+2025-08-21,Thursday,August,Drip Coffee,71,3.0,213.0
+2025-08-21,Thursday,August,Latte,57,5.25,299.25
+2025-08-21,Thursday,August,Cold Brew,79,4.75,375.25
+2025-08-21,Thursday,August,Cappuccino,31,4.75,147.25
+2025-08-21,Thursday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-21,Thursday,August,Hot Chocolate,3,4.0,12.0
+2025-08-22,Friday,August,Drip Coffee,85,3.0,255.0
+2025-08-22,Friday,August,Latte,78,5.25,409.5
+2025-08-22,Friday,August,Cold Brew,79,4.75,375.25
+2025-08-22,Friday,August,Cappuccino,35,4.75,166.25
+2025-08-22,Friday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-22,Friday,August,Hot Chocolate,5,4.0,20.0
+2025-08-23,Saturday,August,Drip Coffee,105,3.0,315.0
+2025-08-23,Saturday,August,Latte,88,5.25,462.0
+2025-08-23,Saturday,August,Cold Brew,94,4.75,446.5
+2025-08-23,Saturday,August,Cappuccino,42,4.75,199.5
+2025-08-23,Saturday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-23,Saturday,August,Hot Chocolate,10,4.0,40.0
+2025-08-24,Sunday,August,Drip Coffee,105,3.0,315.0
+2025-08-24,Sunday,August,Latte,96,5.25,504.0
+2025-08-24,Sunday,August,Cold Brew,81,4.75,384.75
+2025-08-24,Sunday,August,Cappuccino,29,4.75,137.75
+2025-08-24,Sunday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-24,Sunday,August,Hot Chocolate,11,4.0,44.0
+2025-08-25,Monday,August,Drip Coffee,89,3.0,267.0
+2025-08-25,Monday,August,Latte,66,5.25,346.5
+2025-08-25,Monday,August,Cold Brew,77,4.75,365.75
+2025-08-25,Monday,August,Cappuccino,26,4.75,123.5
+2025-08-25,Monday,August,Pumpkin Spice Latte,0,6.5,0.0
+2025-08-25,Monday,August,Hot Chocolate,5,4.0,20.0
+2025-08-26,Tuesday,August,Drip Coffee,86,3.0,258.0
+2025-08-26,Tuesday,August,Latte,72,5.25,378.0
+2025-08-26,Tuesday,August,Cold Brew,72,4.75,342.0
+2025-08-26,Tuesday,August,Cappuccino,34,4.75,161.5
+2025-08-26,Tuesday,August,Pumpkin Spice Latte,54,6.5,351.0
+2025-08-26,Tuesday,August,Hot Chocolate,6,4.0,24.0
+2025-08-27,Wednesday,August,Drip Coffee,73,3.0,219.0
+2025-08-27,Wednesday,August,Latte,86,5.25,451.5
+2025-08-27,Wednesday,August,Cold Brew,75,4.75,356.25
+2025-08-27,Wednesday,August,Cappuccino,22,4.75,104.5
+2025-08-27,Wednesday,August,Pumpkin Spice Latte,51,6.5,331.5
+2025-08-27,Wednesday,August,Hot Chocolate,11,4.0,44.0
+2025-08-28,Thursday,August,Drip Coffee,82,3.0,246.0
+2025-08-28,Thursday,August,Latte,66,5.25,346.5
+2025-08-28,Thursday,August,Cold Brew,83,4.75,394.25
+2025-08-28,Thursday,August,Cappuccino,30,4.75,142.5
+2025-08-28,Thursday,August,Pumpkin Spice Latte,63,6.5,409.5
+2025-08-28,Thursday,August,Hot Chocolate,7,4.0,28.0
+2025-08-29,Friday,August,Drip Coffee,77,3.0,231.0
+2025-08-29,Friday,August,Latte,66,5.25,346.5
+2025-08-29,Friday,August,Cold Brew,67,4.75,318.25
+2025-08-29,Friday,August,Cappuccino,30,4.75,142.5
+2025-08-29,Friday,August,Pumpkin Spice Latte,59,6.5,383.5
+2025-08-29,Friday,August,Hot Chocolate,7,4.0,28.0
+2025-08-30,Saturday,August,Drip Coffee,120,3.0,360.0
+2025-08-30,Saturday,August,Latte,83,5.25,435.75
+2025-08-30,Saturday,August,Cold Brew,93,4.75,441.75
+2025-08-30,Saturday,August,Cappuccino,51,4.75,242.25
+2025-08-30,Saturday,August,Pumpkin Spice Latte,95,6.5,617.5
+2025-08-30,Saturday,August,Hot Chocolate,12,4.0,48.0
+2025-08-31,Sunday,August,Drip Coffee,102,3.0,306.0
+2025-08-31,Sunday,August,Latte,100,5.25,525.0
+2025-08-31,Sunday,August,Cold Brew,77,4.75,365.75
+2025-08-31,Sunday,August,Cappuccino,41,4.75,194.75
+2025-08-31,Sunday,August,Pumpkin Spice Latte,86,6.5,559.0
+2025-08-31,Sunday,August,Hot Chocolate,7,4.0,28.0
+2025-09-01,Monday,September,Drip Coffee,84,3.0,252.0
+2025-09-01,Monday,September,Latte,73,5.25,383.25
+2025-09-01,Monday,September,Cold Brew,80,4.75,380.0
+2025-09-01,Monday,September,Cappuccino,33,4.75,156.75
+2025-09-01,Monday,September,Pumpkin Spice Latte,46,6.5,299.0
+2025-09-01,Monday,September,Hot Chocolate,8,4.0,32.0
+2025-09-02,Tuesday,September,Drip Coffee,92,3.0,276.0
+2025-09-02,Tuesday,September,Latte,65,5.25,341.25
+2025-09-02,Tuesday,September,Cold Brew,72,4.75,342.0
+2025-09-02,Tuesday,September,Cappuccino,24,4.75,114.0
+2025-09-02,Tuesday,September,Pumpkin Spice Latte,52,6.5,338.0
+2025-09-02,Tuesday,September,Hot Chocolate,7,4.0,28.0
+2025-09-03,Wednesday,September,Drip Coffee,105,3.0,315.0
+2025-09-03,Wednesday,September,Latte,78,5.25,409.5
+2025-09-03,Wednesday,September,Cold Brew,77,4.75,365.75
+2025-09-03,Wednesday,September,Cappuccino,26,4.75,123.5
+2025-09-03,Wednesday,September,Pumpkin Spice Latte,62,6.5,403.0
+2025-09-03,Wednesday,September,Hot Chocolate,13,4.0,52.0
+2025-09-04,Thursday,September,Drip Coffee,96,3.0,288.0
+2025-09-04,Thursday,September,Latte,71,5.25,372.75
+2025-09-04,Thursday,September,Cold Brew,75,4.75,356.25
+2025-09-04,Thursday,September,Cappuccino,34,4.75,161.5
+2025-09-04,Thursday,September,Pumpkin Spice Latte,55,6.5,357.5
+2025-09-04,Thursday,September,Hot Chocolate,3,4.0,12.0
+2025-09-05,Friday,September,Drip Coffee,100,3.0,300.0
+2025-09-05,Friday,September,Latte,77,5.25,404.25
+2025-09-05,Friday,September,Cold Brew,78,4.75,370.5
+2025-09-05,Friday,September,Cappuccino,31,4.75,147.25
+2025-09-05,Friday,September,Pumpkin Spice Latte,58,6.5,377.0
+2025-09-05,Friday,September,Hot Chocolate,17,4.0,68.0
+2025-09-06,Saturday,September,Drip Coffee,118,3.0,354.0
+2025-09-06,Saturday,September,Latte,93,5.25,488.25
+2025-09-06,Saturday,September,Cold Brew,80,4.75,380.0
+2025-09-06,Saturday,September,Cappuccino,40,4.75,190.0
+2025-09-06,Saturday,September,Pumpkin Spice Latte,64,6.5,416.0
+2025-09-06,Saturday,September,Hot Chocolate,15,4.0,60.0
+2025-09-07,Sunday,September,Drip Coffee,124,3.0,372.0
+2025-09-07,Sunday,September,Latte,89,5.25,467.25
+2025-09-07,Sunday,September,Cold Brew,92,4.75,437.0
+2025-09-07,Sunday,September,Cappuccino,35,4.75,166.25
+2025-09-07,Sunday,September,Pumpkin Spice Latte,73,6.5,474.5
+2025-09-07,Sunday,September,Hot Chocolate,12,4.0,48.0
+2025-09-08,Monday,September,Drip Coffee,90,3.0,270.0
+2025-09-08,Monday,September,Latte,78,5.25,409.5
+2025-09-08,Monday,September,Cold Brew,81,4.75,384.75
+2025-09-08,Monday,September,Cappuccino,30,4.75,142.5
+2025-09-08,Monday,September,Pumpkin Spice Latte,55,6.5,357.5
+2025-09-08,Monday,September,Hot Chocolate,11,4.0,44.0
+2025-09-09,Tuesday,September,Drip Coffee,87,3.0,261.0
+2025-09-09,Tuesday,September,Latte,64,5.25,336.0
+2025-09-09,Tuesday,September,Cold Brew,51,4.75,242.25
+2025-09-09,Tuesday,September,Cappuccino,35,4.75,166.25
+2025-09-09,Tuesday,September,Pumpkin Spice Latte,62,6.5,403.0
+2025-09-09,Tuesday,September,Hot Chocolate,7,4.0,28.0
+2025-09-10,Wednesday,September,Drip Coffee,88,3.0,264.0
+2025-09-10,Wednesday,September,Latte,59,5.25,309.75
+2025-09-10,Wednesday,September,Cold Brew,59,4.75,280.25
+2025-09-10,Wednesday,September,Cappuccino,25,4.75,118.75
+2025-09-10,Wednesday,September,Pumpkin Spice Latte,51,6.5,331.5
+2025-09-10,Wednesday,September,Hot Chocolate,15,4.0,60.0
+2025-09-11,Thursday,September,Drip Coffee,80,3.0,240.0
+2025-09-11,Thursday,September,Latte,68,5.25,357.0
+2025-09-11,Thursday,September,Cold Brew,58,4.75,275.5
+2025-09-11,Thursday,September,Cappuccino,30,4.75,142.5
+2025-09-11,Thursday,September,Pumpkin Spice Latte,47,6.5,305.5
+2025-09-11,Thursday,September,Hot Chocolate,9,4.0,36.0
+2025-09-12,Friday,September,Drip Coffee,74,3.0,222.0
+2025-09-12,Friday,September,Latte,68,5.25,357.0
+2025-09-12,Friday,September,Cold Brew,48,4.75,228.0
+2025-09-12,Friday,September,Cappuccino,33,4.75,156.75
+2025-09-12,Friday,September,Pumpkin Spice Latte,53,6.5,344.5
+2025-09-12,Friday,September,Hot Chocolate,11,4.0,44.0
+2025-09-13,Saturday,September,Drip Coffee,98,3.0,294.0
+2025-09-13,Saturday,September,Latte,84,5.25,441.0
+2025-09-13,Saturday,September,Cold Brew,86,4.75,408.5
+2025-09-13,Saturday,September,Cappuccino,30,4.75,142.5
+2025-09-13,Saturday,September,Pumpkin Spice Latte,94,6.5,611.0
+2025-09-13,Saturday,September,Hot Chocolate,12,4.0,48.0
+2025-09-14,Sunday,September,Drip Coffee,125,3.0,375.0
+2025-09-14,Sunday,September,Latte,96,5.25,504.0
+2025-09-14,Sunday,September,Cold Brew,84,4.75,399.0
+2025-09-14,Sunday,September,Cappuccino,26,4.75,123.5
+2025-09-14,Sunday,September,Pumpkin Spice Latte,72,6.5,468.0
+2025-09-14,Sunday,September,Hot Chocolate,11,4.0,44.0
+2025-09-15,Monday,September,Drip Coffee,95,3.0,285.0
+2025-09-15,Monday,September,Latte,60,5.25,315.0
+2025-09-15,Monday,September,Cold Brew,67,4.75,318.25
+2025-09-15,Monday,September,Cappuccino,34,4.75,161.5
+2025-09-15,Monday,September,Pumpkin Spice Latte,63,6.5,409.5
+2025-09-15,Monday,September,Hot Chocolate,10,4.0,40.0
+2025-09-16,Tuesday,September,Drip Coffee,90,3.0,270.0
+2025-09-16,Tuesday,September,Latte,68,5.25,357.0
+2025-09-16,Tuesday,September,Cold Brew,56,4.75,266.0
+2025-09-16,Tuesday,September,Cappuccino,39,4.75,185.25
+2025-09-16,Tuesday,September,Pumpkin Spice Latte,57,6.5,370.5
+2025-09-16,Tuesday,September,Hot Chocolate,21,4.0,84.0
+2025-09-17,Wednesday,September,Drip Coffee,96,3.0,288.0
+2025-09-17,Wednesday,September,Latte,69,5.25,362.25
+2025-09-17,Wednesday,September,Cold Brew,54,4.75,256.5
+2025-09-17,Wednesday,September,Cappuccino,30,4.75,142.5
+2025-09-17,Wednesday,September,Pumpkin Spice Latte,60,6.5,390.0
+2025-09-17,Wednesday,September,Hot Chocolate,15,4.0,60.0
+2025-09-18,Thursday,September,Drip Coffee,81,3.0,243.0
+2025-09-18,Thursday,September,Latte,70,5.25,367.5
+2025-09-18,Thursday,September,Cold Brew,68,4.75,323.0
+2025-09-18,Thursday,September,Cappuccino,27,4.75,128.25
+2025-09-18,Thursday,September,Pumpkin Spice Latte,50,6.5,325.0
+2025-09-18,Thursday,September,Hot Chocolate,9,4.0,36.0
+2025-09-19,Friday,September,Drip Coffee,83,3.0,249.0
+2025-09-19,Friday,September,Latte,78,5.25,409.5
+2025-09-19,Friday,September,Cold Brew,57,4.75,270.75
+2025-09-19,Friday,September,Cappuccino,30,4.75,142.5
+2025-09-19,Friday,September,Pumpkin Spice Latte,42,6.5,273.0
+2025-09-19,Friday,September,Hot Chocolate,20,4.0,80.0
+2025-09-20,Saturday,September,Drip Coffee,112,3.0,336.0
+2025-09-20,Saturday,September,Latte,82,5.25,430.5
+2025-09-20,Saturday,September,Cold Brew,87,4.75,413.25
+2025-09-20,Saturday,September,Cappuccino,37,4.75,175.75
+2025-09-20,Saturday,September,Pumpkin Spice Latte,64,6.5,416.0
+2025-09-20,Saturday,September,Hot Chocolate,17,4.0,68.0
+2025-09-21,Sunday,September,Drip Coffee,131,3.0,393.0
+2025-09-21,Sunday,September,Latte,88,5.25,462.0
+2025-09-21,Sunday,September,Cold Brew,72,4.75,342.0
+2025-09-21,Sunday,September,Cappuccino,34,4.75,161.5
+2025-09-21,Sunday,September,Pumpkin Spice Latte,64,6.5,416.0
+2025-09-21,Sunday,September,Hot Chocolate,20,4.0,80.0
+2025-09-22,Monday,September,Drip Coffee,78,3.0,234.0
+2025-09-22,Monday,September,Latte,53,5.25,278.25
+2025-09-22,Monday,September,Cold Brew,57,4.75,270.75
+2025-09-22,Monday,September,Cappuccino,26,4.75,123.5
+2025-09-22,Monday,September,Pumpkin Spice Latte,63,6.5,409.5
+2025-09-22,Monday,September,Hot Chocolate,13,4.0,52.0
+2025-09-23,Tuesday,September,Drip Coffee,91,3.0,273.0
+2025-09-23,Tuesday,September,Latte,66,5.25,346.5
+2025-09-23,Tuesday,September,Cold Brew,62,4.75,294.5
+2025-09-23,Tuesday,September,Cappuccino,32,4.75,152.0
+2025-09-23,Tuesday,September,Pumpkin Spice Latte,54,6.5,351.0
+2025-09-23,Tuesday,September,Hot Chocolate,12,4.0,48.0
+2025-09-24,Wednesday,September,Drip Coffee,84,3.0,252.0
+2025-09-24,Wednesday,September,Latte,73,5.25,383.25
+2025-09-24,Wednesday,September,Cold Brew,58,4.75,275.5
+2025-09-24,Wednesday,September,Cappuccino,33,4.75,156.75
+2025-09-24,Wednesday,September,Pumpkin Spice Latte,50,6.5,325.0
+2025-09-24,Wednesday,September,Hot Chocolate,10,4.0,40.0
+2025-09-25,Thursday,September,Drip Coffee,87,3.0,261.0
+2025-09-25,Thursday,September,Latte,62,5.25,325.5
+2025-09-25,Thursday,September,Cold Brew,56,4.75,266.0
+2025-09-25,Thursday,September,Cappuccino,21,4.75,99.75
+2025-09-25,Thursday,September,Pumpkin Spice Latte,51,6.5,331.5
+2025-09-25,Thursday,September,Hot Chocolate,10,4.0,40.0
+2025-09-26,Friday,September,Drip Coffee,89,3.0,267.0
+2025-09-26,Friday,September,Latte,62,5.25,325.5
+2025-09-26,Friday,September,Cold Brew,55,4.75,261.25
+2025-09-26,Friday,September,Cappuccino,43,4.75,204.25
+2025-09-26,Friday,September,Pumpkin Spice Latte,53,6.5,344.5
+2025-09-26,Friday,September,Hot Chocolate,19,4.0,76.0
+2025-09-27,Saturday,September,Drip Coffee,120,3.0,360.0
+2025-09-27,Saturday,September,Latte,87,5.25,456.75
+2025-09-27,Saturday,September,Cold Brew,81,4.75,384.75
+2025-09-27,Saturday,September,Cappuccino,41,4.75,194.75
+2025-09-27,Saturday,September,Pumpkin Spice Latte,77,6.5,500.5
+2025-09-27,Saturday,September,Hot Chocolate,17,4.0,68.0
+2025-09-28,Sunday,September,Drip Coffee,110,3.0,330.0
+2025-09-28,Sunday,September,Latte,104,5.25,546.0
+2025-09-28,Sunday,September,Cold Brew,76,4.75,361.0
+2025-09-28,Sunday,September,Cappuccino,44,4.75,209.0
+2025-09-28,Sunday,September,Pumpkin Spice Latte,86,6.5,559.0
+2025-09-28,Sunday,September,Hot Chocolate,23,4.0,92.0
+2025-09-29,Monday,September,Drip Coffee,89,3.0,267.0
+2025-09-29,Monday,September,Latte,67,5.25,351.75
+2025-09-29,Monday,September,Cold Brew,51,4.75,242.25
+2025-09-29,Monday,September,Cappuccino,31,4.75,147.25
+2025-09-29,Monday,September,Pumpkin Spice Latte,53,6.5,344.5
+2025-09-29,Monday,September,Hot Chocolate,19,4.0,76.0
+2025-09-30,Tuesday,September,Drip Coffee,107,3.0,321.0
+2025-09-30,Tuesday,September,Latte,71,5.25,372.75
+2025-09-30,Tuesday,September,Cold Brew,63,4.75,299.25
+2025-09-30,Tuesday,September,Cappuccino,39,4.75,185.25
+2025-09-30,Tuesday,September,Pumpkin Spice Latte,57,6.5,370.5
+2025-09-30,Tuesday,September,Hot Chocolate,11,4.0,44.0
+2025-10-01,Wednesday,October,Drip Coffee,94,3.0,282.0
+2025-10-01,Wednesday,October,Latte,57,5.25,299.25
+2025-10-01,Wednesday,October,Cold Brew,47,4.75,223.25
+2025-10-01,Wednesday,October,Cappuccino,32,4.75,152.0
+2025-10-01,Wednesday,October,Pumpkin Spice Latte,65,6.5,422.5
+2025-10-01,Wednesday,October,Hot Chocolate,12,4.0,48.0
+2025-10-02,Thursday,October,Drip Coffee,96,3.0,288.0
+2025-10-02,Thursday,October,Latte,88,5.25,462.0
+2025-10-02,Thursday,October,Cold Brew,51,4.75,242.25
+2025-10-02,Thursday,October,Cappuccino,23,4.75,109.25
+2025-10-02,Thursday,October,Pumpkin Spice Latte,50,6.5,325.0
+2025-10-02,Thursday,October,Hot Chocolate,8,4.0,32.0
+2025-10-03,Friday,October,Drip Coffee,79,3.0,237.0
+2025-10-03,Friday,October,Latte,60,5.25,315.0
+2025-10-03,Friday,October,Cold Brew,46,4.75,218.5
+2025-10-03,Friday,October,Cappuccino,25,4.75,118.75
+2025-10-03,Friday,October,Pumpkin Spice Latte,46,6.5,299.0
+2025-10-03,Friday,October,Hot Chocolate,16,4.0,64.0
+2025-10-04,Saturday,October,Drip Coffee,120,3.0,360.0
+2025-10-04,Saturday,October,Latte,86,5.25,451.5
+2025-10-04,Saturday,October,Cold Brew,55,4.75,261.25
+2025-10-04,Saturday,October,Cappuccino,39,4.75,185.25
+2025-10-04,Saturday,October,Pumpkin Spice Latte,70,6.5,455.0
+2025-10-04,Saturday,October,Hot Chocolate,20,4.0,80.0
+2025-10-05,Sunday,October,Drip Coffee,110,3.0,330.0
+2025-10-05,Sunday,October,Latte,90,5.25,472.5
+2025-10-05,Sunday,October,Cold Brew,63,4.75,299.25
+2025-10-05,Sunday,October,Cappuccino,34,4.75,161.5
+2025-10-05,Sunday,October,Pumpkin Spice Latte,64,6.5,416.0
+2025-10-05,Sunday,October,Hot Chocolate,22,4.0,88.0
+2025-10-06,Monday,October,Drip Coffee,80,3.0,240.0
+2025-10-06,Monday,October,Latte,71,5.25,372.75
+2025-10-06,Monday,October,Cold Brew,50,4.75,237.5
+2025-10-06,Monday,October,Cappuccino,34,4.75,161.5
+2025-10-06,Monday,October,Pumpkin Spice Latte,48,6.5,312.0
+2025-10-06,Monday,October,Hot Chocolate,24,4.0,96.0
+2025-10-07,Tuesday,October,Drip Coffee,95,3.0,285.0
+2025-10-07,Tuesday,October,Latte,83,5.25,435.75
+2025-10-07,Tuesday,October,Cold Brew,48,4.75,228.0
+2025-10-07,Tuesday,October,Cappuccino,31,4.75,147.25
+2025-10-07,Tuesday,October,Pumpkin Spice Latte,53,6.5,344.5
+2025-10-07,Tuesday,October,Hot Chocolate,20,4.0,80.0
+2025-10-08,Wednesday,October,Drip Coffee,100,3.0,300.0
+2025-10-08,Wednesday,October,Latte,77,5.25,404.25
+2025-10-08,Wednesday,October,Cold Brew,63,4.75,299.25
+2025-10-08,Wednesday,October,Cappuccino,26,4.75,123.5
+2025-10-08,Wednesday,October,Pumpkin Spice Latte,50,6.5,325.0
+2025-10-08,Wednesday,October,Hot Chocolate,18,4.0,72.0
+2025-10-09,Thursday,October,Drip Coffee,89,3.0,267.0
+2025-10-09,Thursday,October,Latte,80,5.25,420.0
+2025-10-09,Thursday,October,Cold Brew,66,4.75,313.5
+2025-10-09,Thursday,October,Cappuccino,33,4.75,156.75
+2025-10-09,Thursday,October,Pumpkin Spice Latte,57,6.5,370.5
+2025-10-09,Thursday,October,Hot Chocolate,20,4.0,80.0
+2025-10-10,Friday,October,Drip Coffee,80,3.0,240.0
+2025-10-10,Friday,October,Latte,74,5.25,388.5
+2025-10-10,Friday,October,Cold Brew,41,4.75,194.75
+2025-10-10,Friday,October,Cappuccino,28,4.75,133.0
+2025-10-10,Friday,October,Pumpkin Spice Latte,57,6.5,370.5
+2025-10-10,Friday,October,Hot Chocolate,16,4.0,64.0
+2025-10-11,Saturday,October,Drip Coffee,114,3.0,342.0
+2025-10-11,Saturday,October,Latte,89,5.25,467.25
+2025-10-11,Saturday,October,Cold Brew,79,4.75,375.25
+2025-10-11,Saturday,October,Cappuccino,43,4.75,204.25
+2025-10-11,Saturday,October,Pumpkin Spice Latte,65,6.5,422.5
+2025-10-11,Saturday,October,Hot Chocolate,18,4.0,72.0
+2025-10-12,Sunday,October,Drip Coffee,116,3.0,348.0
+2025-10-12,Sunday,October,Latte,98,5.25,514.5
+2025-10-12,Sunday,October,Cold Brew,77,4.75,365.75
+2025-10-12,Sunday,October,Cappuccino,43,4.75,204.25
+2025-10-12,Sunday,October,Pumpkin Spice Latte,69,6.5,448.5
+2025-10-12,Sunday,October,Hot Chocolate,15,4.0,60.0
+2025-10-13,Monday,October,Drip Coffee,90,3.0,270.0
+2025-10-13,Monday,October,Latte,79,5.25,414.75
+2025-10-13,Monday,October,Cold Brew,47,4.75,223.25
+2025-10-13,Monday,October,Cappuccino,26,4.75,123.5
+2025-10-13,Monday,October,Pumpkin Spice Latte,64,6.5,416.0
+2025-10-13,Monday,October,Hot Chocolate,12,4.0,48.0
+2025-10-14,Tuesday,October,Drip Coffee,89,3.0,267.0
+2025-10-14,Tuesday,October,Latte,83,5.25,435.75
+2025-10-14,Tuesday,October,Cold Brew,49,4.75,232.75
+2025-10-14,Tuesday,October,Cappuccino,30,4.75,142.5
+2025-10-14,Tuesday,October,Pumpkin Spice Latte,64,6.5,416.0
+2025-10-14,Tuesday,October,Hot Chocolate,22,4.0,88.0
+2025-10-15,Wednesday,October,Drip Coffee,91,3.0,273.0
+2025-10-15,Wednesday,October,Latte,67,5.25,351.75
+2025-10-15,Wednesday,October,Cold Brew,41,4.75,194.75
+2025-10-15,Wednesday,October,Cappuccino,33,4.75,156.75
+2025-10-15,Wednesday,October,Pumpkin Spice Latte,53,6.5,344.5
+2025-10-15,Wednesday,October,Hot Chocolate,18,4.0,72.0
+2025-10-16,Thursday,October,Drip Coffee,89,3.0,267.0
+2025-10-16,Thursday,October,Latte,55,5.25,288.75
+2025-10-16,Thursday,October,Cold Brew,39,4.75,185.25
+2025-10-16,Thursday,October,Cappuccino,26,4.75,123.5
+2025-10-16,Thursday,October,Pumpkin Spice Latte,53,6.5,344.5
+2025-10-16,Thursday,October,Hot Chocolate,15,4.0,60.0
+2025-10-17,Friday,October,Drip Coffee,87,3.0,261.0
+2025-10-17,Friday,October,Latte,69,5.25,362.25
+2025-10-17,Friday,October,Cold Brew,40,4.75,190.0
+2025-10-17,Friday,October,Cappuccino,31,4.75,147.25
+2025-10-17,Friday,October,Pumpkin Spice Latte,66,6.5,429.0
+2025-10-17,Friday,October,Hot Chocolate,13,4.0,52.0
+2025-10-18,Saturday,October,Drip Coffee,121,3.0,363.0
+2025-10-18,Saturday,October,Latte,104,5.25,546.0
+2025-10-18,Saturday,October,Cold Brew,50,4.75,237.5
+2025-10-18,Saturday,October,Cappuccino,40,4.75,190.0
+2025-10-18,Saturday,October,Pumpkin Spice Latte,80,6.5,520.0
+2025-10-18,Saturday,October,Hot Chocolate,31,4.0,124.0
+2025-10-19,Sunday,October,Drip Coffee,122,3.0,366.0
+2025-10-19,Sunday,October,Latte,108,5.25,567.0
+2025-10-19,Sunday,October,Cold Brew,47,4.75,223.25
+2025-10-19,Sunday,October,Cappuccino,47,4.75,223.25
+2025-10-19,Sunday,October,Pumpkin Spice Latte,77,6.5,500.5
+2025-10-19,Sunday,October,Hot Chocolate,29,4.0,116.0
+2025-10-20,Monday,October,Drip Coffee,71,3.0,213.0
+2025-10-20,Monday,October,Latte,62,5.25,325.5
+2025-10-20,Monday,October,Cold Brew,40,4.75,190.0
+2025-10-20,Monday,October,Cappuccino,22,4.75,104.5
+2025-10-20,Monday,October,Pumpkin Spice Latte,47,6.5,305.5
+2025-10-20,Monday,October,Hot Chocolate,22,4.0,88.0
+2025-10-21,Tuesday,October,Drip Coffee,79,3.0,237.0
+2025-10-21,Tuesday,October,Latte,81,5.25,425.25
+2025-10-21,Tuesday,October,Cold Brew,35,4.75,166.25
+2025-10-21,Tuesday,October,Cappuccino,35,4.75,166.25
+2025-10-21,Tuesday,October,Pumpkin Spice Latte,47,6.5,305.5
+2025-10-21,Tuesday,October,Hot Chocolate,25,4.0,100.0
+2025-10-22,Wednesday,October,Drip Coffee,94,3.0,282.0
+2025-10-22,Wednesday,October,Latte,79,5.25,414.75
+2025-10-22,Wednesday,October,Cold Brew,42,4.75,199.5
+2025-10-22,Wednesday,October,Cappuccino,26,4.75,123.5
+2025-10-22,Wednesday,October,Pumpkin Spice Latte,62,6.5,403.0
+2025-10-22,Wednesday,October,Hot Chocolate,14,4.0,56.0
+2025-10-23,Thursday,October,Drip Coffee,91,3.0,273.0
+2025-10-23,Thursday,October,Latte,54,5.25,283.5
+2025-10-23,Thursday,October,Cold Brew,40,4.75,190.0
+2025-10-23,Thursday,October,Cappuccino,38,4.75,180.5
+2025-10-23,Thursday,October,Pumpkin Spice Latte,63,6.5,409.5
+2025-10-23,Thursday,October,Hot Chocolate,20,4.0,80.0
+2025-10-24,Friday,October,Drip Coffee,100,3.0,300.0
+2025-10-24,Friday,October,Latte,69,5.25,362.25
+2025-10-24,Friday,October,Cold Brew,49,4.75,232.75
+2025-10-24,Friday,October,Cappuccino,37,4.75,175.75
+2025-10-24,Friday,October,Pumpkin Spice Latte,59,6.5,383.5
+2025-10-24,Friday,October,Hot Chocolate,18,4.0,72.0
+2025-10-25,Saturday,October,Drip Coffee,107,3.0,321.0
+2025-10-25,Saturday,October,Latte,97,5.25,509.25
+2025-10-25,Saturday,October,Cold Brew,40,4.75,190.0
+2025-10-25,Saturday,October,Cappuccino,42,4.75,199.5
+2025-10-25,Saturday,October,Pumpkin Spice Latte,72,6.5,468.0
+2025-10-25,Saturday,October,Hot Chocolate,29,4.0,116.0
+2025-10-26,Sunday,October,Drip Coffee,128,3.0,384.0
+2025-10-26,Sunday,October,Latte,90,5.25,472.5
+2025-10-26,Sunday,October,Cold Brew,43,4.75,204.25
+2025-10-26,Sunday,October,Cappuccino,43,4.75,204.25
+2025-10-26,Sunday,October,Pumpkin Spice Latte,82,6.5,533.0
+2025-10-26,Sunday,October,Hot Chocolate,33,4.0,132.0
+2025-10-27,Monday,October,Drip Coffee,93,3.0,279.0
+2025-10-27,Monday,October,Latte,67,5.25,351.75
+2025-10-27,Monday,October,Cold Brew,40,4.75,190.0
+2025-10-27,Monday,October,Cappuccino,19,4.75,90.25
+2025-10-27,Monday,October,Pumpkin Spice Latte,56,6.5,364.0
+2025-10-27,Monday,October,Hot Chocolate,24,4.0,96.0
+2025-10-28,Tuesday,October,Drip Coffee,106,3.0,318.0
+2025-10-28,Tuesday,October,Latte,87,5.25,456.75
+2025-10-28,Tuesday,October,Cold Brew,38,4.75,180.5
+2025-10-28,Tuesday,October,Cappuccino,20,4.75,95.0
+2025-10-28,Tuesday,October,Pumpkin Spice Latte,62,6.5,403.0
+2025-10-28,Tuesday,October,Hot Chocolate,15,4.0,60.0
+2025-10-29,Wednesday,October,Drip Coffee,82,3.0,246.0
+2025-10-29,Wednesday,October,Latte,81,5.25,425.25
+2025-10-29,Wednesday,October,Cold Brew,44,4.75,209.0
+2025-10-29,Wednesday,October,Cappuccino,20,4.75,95.0
+2025-10-29,Wednesday,October,Pumpkin Spice Latte,51,6.5,331.5
+2025-10-29,Wednesday,October,Hot Chocolate,25,4.0,100.0
+2025-10-30,Thursday,October,Drip Coffee,91,3.0,273.0
+2025-10-30,Thursday,October,Latte,58,5.25,304.5
+2025-10-30,Thursday,October,Cold Brew,39,4.75,185.25
+2025-10-30,Thursday,October,Cappuccino,29,4.75,137.75
+2025-10-30,Thursday,October,Pumpkin Spice Latte,45,6.5,292.5
+2025-10-30,Thursday,October,Hot Chocolate,16,4.0,64.0
+2025-10-31,Friday,October,Drip Coffee,80,3.0,240.0
+2025-10-31,Friday,October,Latte,62,5.25,325.5
+2025-10-31,Friday,October,Cold Brew,33,4.75,156.75
+2025-10-31,Friday,October,Cappuccino,29,4.75,137.75
+2025-10-31,Friday,October,Pumpkin Spice Latte,67,6.5,435.5
+2025-10-31,Friday,October,Hot Chocolate,16,4.0,64.0
+2025-11-01,Saturday,November,Drip Coffee,124,3.0,372.0
+2025-11-01,Saturday,November,Latte,102,5.25,535.5
+2025-11-01,Saturday,November,Cold Brew,52,4.75,247.0
+2025-11-01,Saturday,November,Cappuccino,39,4.75,185.25
+2025-11-01,Saturday,November,Pumpkin Spice Latte,81,6.5,526.5
+2025-11-01,Saturday,November,Hot Chocolate,34,4.0,136.0
+2025-11-02,Sunday,November,Drip Coffee,114,3.0,342.0
+2025-11-02,Sunday,November,Latte,97,5.25,509.25
+2025-11-02,Sunday,November,Cold Brew,45,4.75,213.75
+2025-11-02,Sunday,November,Cappuccino,33,4.75,156.75
+2025-11-02,Sunday,November,Pumpkin Spice Latte,64,6.5,416.0
+2025-11-02,Sunday,November,Hot Chocolate,35,4.0,140.0
+2025-11-03,Monday,November,Drip Coffee,90,3.0,270.0
+2025-11-03,Monday,November,Latte,61,5.25,320.25
+2025-11-03,Monday,November,Cold Brew,30,4.75,142.5
+2025-11-03,Monday,November,Cappuccino,28,4.75,133.0
+2025-11-03,Monday,November,Pumpkin Spice Latte,46,6.5,299.0
+2025-11-03,Monday,November,Hot Chocolate,21,4.0,84.0
+2025-11-04,Tuesday,November,Drip Coffee,92,3.0,276.0
+2025-11-04,Tuesday,November,Latte,63,5.25,330.75
+2025-11-04,Tuesday,November,Cold Brew,30,4.75,142.5
+2025-11-04,Tuesday,November,Cappuccino,27,4.75,128.25
+2025-11-04,Tuesday,November,Pumpkin Spice Latte,67,6.5,435.5
+2025-11-04,Tuesday,November,Hot Chocolate,22,4.0,88.0
+2025-11-05,Wednesday,November,Drip Coffee,90,3.0,270.0
+2025-11-05,Wednesday,November,Latte,74,5.25,388.5
+2025-11-05,Wednesday,November,Cold Brew,31,4.75,147.25
+2025-11-05,Wednesday,November,Cappuccino,31,4.75,147.25
+2025-11-05,Wednesday,November,Pumpkin Spice Latte,63,6.5,409.5
+2025-11-05,Wednesday,November,Hot Chocolate,22,4.0,88.0
+2025-11-06,Thursday,November,Drip Coffee,119,3.0,357.0
+2025-11-06,Thursday,November,Latte,60,5.25,315.0
+2025-11-06,Thursday,November,Cold Brew,29,4.75,137.75
+2025-11-06,Thursday,November,Cappuccino,32,4.75,152.0
+2025-11-06,Thursday,November,Pumpkin Spice Latte,49,6.5,318.5
+2025-11-06,Thursday,November,Hot Chocolate,25,4.0,100.0
+2025-11-07,Friday,November,Drip Coffee,82,3.0,246.0
+2025-11-07,Friday,November,Latte,64,5.25,336.0
+2025-11-07,Friday,November,Cold Brew,24,4.75,114.0
+2025-11-07,Friday,November,Cappuccino,30,4.75,142.5
+2025-11-07,Friday,November,Pumpkin Spice Latte,44,6.5,286.0
+2025-11-07,Friday,November,Hot Chocolate,21,4.0,84.0
+2025-11-08,Saturday,November,Drip Coffee,121,3.0,363.0
+2025-11-08,Saturday,November,Latte,103,5.25,540.75
+2025-11-08,Saturday,November,Cold Brew,42,4.75,199.5
+2025-11-08,Saturday,November,Cappuccino,40,4.75,190.0
+2025-11-08,Saturday,November,Pumpkin Spice Latte,72,6.5,468.0
+2025-11-08,Saturday,November,Hot Chocolate,26,4.0,104.0
+2025-11-09,Sunday,November,Drip Coffee,116,3.0,348.0
+2025-11-09,Sunday,November,Latte,95,5.25,498.75
+2025-11-09,Sunday,November,Cold Brew,33,4.75,156.75
+2025-11-09,Sunday,November,Cappuccino,37,4.75,175.75
+2025-11-09,Sunday,November,Pumpkin Spice Latte,69,6.5,448.5
+2025-11-09,Sunday,November,Hot Chocolate,28,4.0,112.0
+2025-11-10,Monday,November,Drip Coffee,88,3.0,264.0
+2025-11-10,Monday,November,Latte,80,5.25,420.0
+2025-11-10,Monday,November,Cold Brew,32,4.75,152.0
+2025-11-10,Monday,November,Cappuccino,33,4.75,156.75
+2025-11-10,Monday,November,Pumpkin Spice Latte,56,6.5,364.0
+2025-11-10,Monday,November,Hot Chocolate,21,4.0,84.0
+2025-11-11,Tuesday,November,Drip Coffee,89,3.0,267.0
+2025-11-11,Tuesday,November,Latte,56,5.25,294.0
+2025-11-11,Tuesday,November,Cold Brew,37,4.75,175.75
+2025-11-11,Tuesday,November,Cappuccino,28,4.75,133.0
+2025-11-11,Tuesday,November,Pumpkin Spice Latte,55,6.5,357.5
+2025-11-11,Tuesday,November,Hot Chocolate,21,4.0,84.0
+2025-11-12,Wednesday,November,Drip Coffee,84,3.0,252.0
+2025-11-12,Wednesday,November,Latte,75,5.25,393.75
+2025-11-12,Wednesday,November,Cold Brew,33,4.75,156.75
+2025-11-12,Wednesday,November,Cappuccino,34,4.75,161.5
+2025-11-12,Wednesday,November,Pumpkin Spice Latte,60,6.5,390.0
+2025-11-12,Wednesday,November,Hot Chocolate,21,4.0,84.0
+2025-11-13,Thursday,November,Drip Coffee,100,3.0,300.0
+2025-11-13,Thursday,November,Latte,74,5.25,388.5
+2025-11-13,Thursday,November,Cold Brew,30,4.75,142.5
+2025-11-13,Thursday,November,Cappuccino,37,4.75,175.75
+2025-11-13,Thursday,November,Pumpkin Spice Latte,52,6.5,338.0
+2025-11-13,Thursday,November,Hot Chocolate,20,4.0,80.0
+2025-11-14,Friday,November,Drip Coffee,73,3.0,219.0
+2025-11-14,Friday,November,Latte,55,5.25,288.75
+2025-11-14,Friday,November,Cold Brew,33,4.75,156.75
+2025-11-14,Friday,November,Cappuccino,39,4.75,185.25
+2025-11-14,Friday,November,Pumpkin Spice Latte,65,6.5,422.5
+2025-11-14,Friday,November,Hot Chocolate,25,4.0,100.0
+2025-11-15,Saturday,November,Drip Coffee,111,3.0,333.0
+2025-11-15,Saturday,November,Latte,84,5.25,441.0
+2025-11-15,Saturday,November,Cold Brew,36,4.75,171.0
+2025-11-15,Saturday,November,Cappuccino,43,4.75,204.25
+2025-11-15,Saturday,November,Pumpkin Spice Latte,70,6.5,455.0
+2025-11-15,Saturday,November,Hot Chocolate,29,4.0,116.0
+2025-11-16,Sunday,November,Drip Coffee,115,3.0,345.0
+2025-11-16,Sunday,November,Latte,94,5.25,493.5
+2025-11-16,Sunday,November,Cold Brew,33,4.75,156.75
+2025-11-16,Sunday,November,Cappuccino,41,4.75,194.75
+2025-11-16,Sunday,November,Pumpkin Spice Latte,74,6.5,481.0
+2025-11-16,Sunday,November,Hot Chocolate,46,4.0,184.0
+2025-11-17,Monday,November,Drip Coffee,104,3.0,312.0
+2025-11-17,Monday,November,Latte,73,5.25,383.25
+2025-11-17,Monday,November,Cold Brew,24,4.75,114.0
+2025-11-17,Monday,November,Cappuccino,26,4.75,123.5
+2025-11-17,Monday,November,Pumpkin Spice Latte,54,6.5,351.0
+2025-11-17,Monday,November,Hot Chocolate,22,4.0,88.0
+2025-11-18,Tuesday,November,Drip Coffee,69,3.0,207.0
+2025-11-18,Tuesday,November,Latte,75,5.25,393.75
+2025-11-18,Tuesday,November,Cold Brew,22,4.75,104.5
+2025-11-18,Tuesday,November,Cappuccino,16,4.75,76.0
+2025-11-18,Tuesday,November,Pumpkin Spice Latte,48,6.5,312.0
+2025-11-18,Tuesday,November,Hot Chocolate,26,4.0,104.0
+2025-11-19,Wednesday,November,Drip Coffee,99,3.0,297.0
+2025-11-19,Wednesday,November,Latte,59,5.25,309.75
+2025-11-19,Wednesday,November,Cold Brew,18,4.75,85.5
+2025-11-19,Wednesday,November,Cappuccino,23,4.75,109.25
+2025-11-19,Wednesday,November,Pumpkin Spice Latte,67,6.5,435.5
+2025-11-19,Wednesday,November,Hot Chocolate,18,4.0,72.0
+2025-11-20,Thursday,November,Drip Coffee,87,3.0,261.0
+2025-11-20,Thursday,November,Latte,66,5.25,346.5
+2025-11-20,Thursday,November,Cold Brew,22,4.75,104.5
+2025-11-20,Thursday,November,Cappuccino,27,4.75,128.25
+2025-11-20,Thursday,November,Pumpkin Spice Latte,50,6.5,325.0
+2025-11-20,Thursday,November,Hot Chocolate,20,4.0,80.0
+2025-11-21,Friday,November,Drip Coffee,78,3.0,234.0
+2025-11-21,Friday,November,Latte,66,5.25,346.5
+2025-11-21,Friday,November,Cold Brew,24,4.75,114.0
+2025-11-21,Friday,November,Cappuccino,34,4.75,161.5
+2025-11-21,Friday,November,Pumpkin Spice Latte,49,6.5,318.5
+2025-11-21,Friday,November,Hot Chocolate,33,4.0,132.0
+2025-11-22,Saturday,November,Drip Coffee,127,3.0,381.0
+2025-11-22,Saturday,November,Latte,94,5.25,493.5
+2025-11-22,Saturday,November,Cold Brew,32,4.75,152.0
+2025-11-22,Saturday,November,Cappuccino,38,4.75,180.5
+2025-11-22,Saturday,November,Pumpkin Spice Latte,69,6.5,448.5
+2025-11-22,Saturday,November,Hot Chocolate,35,4.0,140.0
+2025-11-23,Sunday,November,Drip Coffee,116,3.0,348.0
+2025-11-23,Sunday,November,Latte,87,5.25,456.75
+2025-11-23,Sunday,November,Cold Brew,41,4.75,194.75
+2025-11-23,Sunday,November,Cappuccino,34,4.75,161.5
+2025-11-23,Sunday,November,Pumpkin Spice Latte,76,6.5,494.0
+2025-11-23,Sunday,November,Hot Chocolate,29,4.0,116.0
+2025-11-24,Monday,November,Drip Coffee,91,3.0,273.0
+2025-11-24,Monday,November,Latte,73,5.25,383.25
+2025-11-24,Monday,November,Cold Brew,21,4.75,99.75
+2025-11-24,Monday,November,Cappuccino,26,4.75,123.5
+2025-11-24,Monday,November,Pumpkin Spice Latte,53,6.5,344.5
+2025-11-24,Monday,November,Hot Chocolate,36,4.0,144.0
+2025-11-25,Tuesday,November,Drip Coffee,97,3.0,291.0
+2025-11-25,Tuesday,November,Latte,51,5.25,267.75
+2025-11-25,Tuesday,November,Cold Brew,25,4.75,118.75
+2025-11-25,Tuesday,November,Cappuccino,25,4.75,118.75
+2025-11-25,Tuesday,November,Pumpkin Spice Latte,50,6.5,325.0
+2025-11-25,Tuesday,November,Hot Chocolate,29,4.0,116.0
+2025-11-26,Wednesday,November,Drip Coffee,76,3.0,228.0
+2025-11-26,Wednesday,November,Latte,71,5.25,372.75
+2025-11-26,Wednesday,November,Cold Brew,22,4.75,104.5
+2025-11-26,Wednesday,November,Cappuccino,31,4.75,147.25
+2025-11-26,Wednesday,November,Pumpkin Spice Latte,69,6.5,448.5
+2025-11-26,Wednesday,November,Hot Chocolate,28,4.0,112.0
+2025-11-27,Thursday,November,Drip Coffee,90,3.0,270.0
+2025-11-27,Thursday,November,Latte,64,5.25,336.0
+2025-11-27,Thursday,November,Cold Brew,23,4.75,109.25
+2025-11-27,Thursday,November,Cappuccino,33,4.75,156.75
+2025-11-27,Thursday,November,Pumpkin Spice Latte,53,6.5,344.5
+2025-11-27,Thursday,November,Hot Chocolate,27,4.0,108.0
+2025-11-28,Friday,November,Drip Coffee,73,3.0,219.0
+2025-11-28,Friday,November,Latte,56,5.25,294.0
+2025-11-28,Friday,November,Cold Brew,24,4.75,114.0
+2025-11-28,Friday,November,Cappuccino,37,4.75,175.75
+2025-11-28,Friday,November,Pumpkin Spice Latte,61,6.5,396.5
+2025-11-28,Friday,November,Hot Chocolate,31,4.0,124.0
+2025-11-29,Saturday,November,Drip Coffee,148,3.0,444.0
+2025-11-29,Saturday,November,Latte,84,5.25,441.0
+2025-11-29,Saturday,November,Cold Brew,28,4.75,133.0
+2025-11-29,Saturday,November,Cappuccino,46,4.75,218.5
+2025-11-29,Saturday,November,Pumpkin Spice Latte,66,6.5,429.0
+2025-11-29,Saturday,November,Hot Chocolate,38,4.0,152.0
+2025-11-30,Sunday,November,Drip Coffee,129,3.0,387.0
+2025-11-30,Sunday,November,Latte,97,5.25,509.25
+2025-11-30,Sunday,November,Cold Brew,29,4.75,137.75
+2025-11-30,Sunday,November,Cappuccino,44,4.75,209.0
+2025-11-30,Sunday,November,Pumpkin Spice Latte,92,6.5,598.0
+2025-11-30,Sunday,November,Hot Chocolate,38,4.0,152.0
+2025-12-01,Monday,December,Drip Coffee,91,3.0,273.0
+2025-12-01,Monday,December,Latte,64,5.25,336.0
+2025-12-01,Monday,December,Cold Brew,23,4.75,109.25
+2025-12-01,Monday,December,Cappuccino,28,4.75,133.0
+2025-12-01,Monday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-01,Monday,December,Hot Chocolate,27,4.0,108.0
+2025-12-02,Tuesday,December,Drip Coffee,105,3.0,315.0
+2025-12-02,Tuesday,December,Latte,65,5.25,341.25
+2025-12-02,Tuesday,December,Cold Brew,23,4.75,109.25
+2025-12-02,Tuesday,December,Cappuccino,36,4.75,171.0
+2025-12-02,Tuesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-02,Tuesday,December,Hot Chocolate,28,4.0,112.0
+2025-12-03,Wednesday,December,Drip Coffee,88,3.0,264.0
+2025-12-03,Wednesday,December,Latte,65,5.25,341.25
+2025-12-03,Wednesday,December,Cold Brew,22,4.75,104.5
+2025-12-03,Wednesday,December,Cappuccino,35,4.75,166.25
+2025-12-03,Wednesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-03,Wednesday,December,Hot Chocolate,33,4.0,132.0
+2025-12-04,Thursday,December,Drip Coffee,77,3.0,231.0
+2025-12-04,Thursday,December,Latte,89,5.25,467.25
+2025-12-04,Thursday,December,Cold Brew,21,4.75,99.75
+2025-12-04,Thursday,December,Cappuccino,26,4.75,123.5
+2025-12-04,Thursday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-04,Thursday,December,Hot Chocolate,37,4.0,148.0
+2025-12-05,Friday,December,Drip Coffee,98,3.0,294.0
+2025-12-05,Friday,December,Latte,58,5.25,304.5
+2025-12-05,Friday,December,Cold Brew,15,4.75,71.25
+2025-12-05,Friday,December,Cappuccino,32,4.75,152.0
+2025-12-05,Friday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-05,Friday,December,Hot Chocolate,25,4.0,100.0
+2025-12-06,Saturday,December,Drip Coffee,124,3.0,372.0
+2025-12-06,Saturday,December,Latte,96,5.25,504.0
+2025-12-06,Saturday,December,Cold Brew,28,4.75,133.0
+2025-12-06,Saturday,December,Cappuccino,38,4.75,180.5
+2025-12-06,Saturday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-06,Saturday,December,Hot Chocolate,42,4.0,168.0
+2025-12-07,Sunday,December,Drip Coffee,116,3.0,348.0
+2025-12-07,Sunday,December,Latte,106,5.25,556.5
+2025-12-07,Sunday,December,Cold Brew,27,4.75,128.25
+2025-12-07,Sunday,December,Cappuccino,36,4.75,171.0
+2025-12-07,Sunday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-07,Sunday,December,Hot Chocolate,36,4.0,144.0
+2025-12-08,Monday,December,Drip Coffee,89,3.0,267.0
+2025-12-08,Monday,December,Latte,70,5.25,367.5
+2025-12-08,Monday,December,Cold Brew,22,4.75,104.5
+2025-12-08,Monday,December,Cappuccino,26,4.75,123.5
+2025-12-08,Monday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-08,Monday,December,Hot Chocolate,37,4.0,148.0
+2025-12-09,Tuesday,December,Drip Coffee,92,3.0,276.0
+2025-12-09,Tuesday,December,Latte,59,5.25,309.75
+2025-12-09,Tuesday,December,Cold Brew,13,4.75,61.75
+2025-12-09,Tuesday,December,Cappuccino,29,4.75,137.75
+2025-12-09,Tuesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-09,Tuesday,December,Hot Chocolate,41,4.0,164.0
+2025-12-10,Wednesday,December,Drip Coffee,100,3.0,300.0
+2025-12-10,Wednesday,December,Latte,74,5.25,388.5
+2025-12-10,Wednesday,December,Cold Brew,16,4.75,76.0
+2025-12-10,Wednesday,December,Cappuccino,24,4.75,114.0
+2025-12-10,Wednesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-10,Wednesday,December,Hot Chocolate,38,4.0,152.0
+2025-12-11,Thursday,December,Drip Coffee,85,3.0,255.0
+2025-12-11,Thursday,December,Latte,70,5.25,367.5
+2025-12-11,Thursday,December,Cold Brew,14,4.75,66.5
+2025-12-11,Thursday,December,Cappuccino,32,4.75,152.0
+2025-12-11,Thursday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-11,Thursday,December,Hot Chocolate,26,4.0,104.0
+2025-12-12,Friday,December,Drip Coffee,79,3.0,237.0
+2025-12-12,Friday,December,Latte,76,5.25,399.0
+2025-12-12,Friday,December,Cold Brew,8,4.75,38.0
+2025-12-12,Friday,December,Cappuccino,35,4.75,166.25
+2025-12-12,Friday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-12,Friday,December,Hot Chocolate,35,4.0,140.0
+2025-12-13,Saturday,December,Drip Coffee,128,3.0,384.0
+2025-12-13,Saturday,December,Latte,102,5.25,535.5
+2025-12-13,Saturday,December,Cold Brew,18,4.75,85.5
+2025-12-13,Saturday,December,Cappuccino,35,4.75,166.25
+2025-12-13,Saturday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-13,Saturday,December,Hot Chocolate,46,4.0,184.0
+2025-12-14,Sunday,December,Drip Coffee,109,3.0,327.0
+2025-12-14,Sunday,December,Latte,87,5.25,456.75
+2025-12-14,Sunday,December,Cold Brew,19,4.75,90.25
+2025-12-14,Sunday,December,Cappuccino,43,4.75,204.25
+2025-12-14,Sunday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-14,Sunday,December,Hot Chocolate,30,4.0,120.0
+2025-12-15,Monday,December,Drip Coffee,103,3.0,309.0
+2025-12-15,Monday,December,Latte,68,5.25,357.0
+2025-12-15,Monday,December,Cold Brew,12,4.75,57.0
+2025-12-15,Monday,December,Cappuccino,25,4.75,118.75
+2025-12-15,Monday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-15,Monday,December,Hot Chocolate,24,4.0,96.0
+2025-12-16,Tuesday,December,Drip Coffee,85,3.0,255.0
+2025-12-16,Tuesday,December,Latte,57,5.25,299.25
+2025-12-16,Tuesday,December,Cold Brew,13,4.75,61.75
+2025-12-16,Tuesday,December,Cappuccino,25,4.75,118.75
+2025-12-16,Tuesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-16,Tuesday,December,Hot Chocolate,31,4.0,124.0
+2025-12-17,Wednesday,December,Drip Coffee,93,3.0,279.0
+2025-12-17,Wednesday,December,Latte,74,5.25,388.5
+2025-12-17,Wednesday,December,Cold Brew,10,4.75,47.5
+2025-12-17,Wednesday,December,Cappuccino,29,4.75,137.75
+2025-12-17,Wednesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-17,Wednesday,December,Hot Chocolate,34,4.0,136.0
+2025-12-18,Thursday,December,Drip Coffee,87,3.0,261.0
+2025-12-18,Thursday,December,Latte,71,5.25,372.75
+2025-12-18,Thursday,December,Cold Brew,17,4.75,80.75
+2025-12-18,Thursday,December,Cappuccino,26,4.75,123.5
+2025-12-18,Thursday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-18,Thursday,December,Hot Chocolate,31,4.0,124.0
+2025-12-19,Friday,December,Drip Coffee,88,3.0,264.0
+2025-12-19,Friday,December,Latte,73,5.25,383.25
+2025-12-19,Friday,December,Cold Brew,15,4.75,71.25
+2025-12-19,Friday,December,Cappuccino,27,4.75,128.25
+2025-12-19,Friday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-19,Friday,December,Hot Chocolate,12,4.0,48.0
+2025-12-20,Saturday,December,Drip Coffee,135,3.0,405.0
+2025-12-20,Saturday,December,Latte,95,5.25,498.75
+2025-12-20,Saturday,December,Cold Brew,22,4.75,104.5
+2025-12-20,Saturday,December,Cappuccino,33,4.75,156.75
+2025-12-20,Saturday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-20,Saturday,December,Hot Chocolate,41,4.0,164.0
+2025-12-21,Sunday,December,Drip Coffee,134,3.0,402.0
+2025-12-21,Sunday,December,Latte,92,5.25,483.0
+2025-12-21,Sunday,December,Cold Brew,15,4.75,71.25
+2025-12-21,Sunday,December,Cappuccino,41,4.75,194.75
+2025-12-21,Sunday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-21,Sunday,December,Hot Chocolate,29,4.0,116.0
+2025-12-22,Monday,December,Drip Coffee,79,3.0,237.0
+2025-12-22,Monday,December,Latte,60,5.25,315.0
+2025-12-22,Monday,December,Cold Brew,14,4.75,66.5
+2025-12-22,Monday,December,Cappuccino,28,4.75,133.0
+2025-12-22,Monday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-22,Monday,December,Hot Chocolate,32,4.0,128.0
+2025-12-23,Tuesday,December,Drip Coffee,86,3.0,258.0
+2025-12-23,Tuesday,December,Latte,63,5.25,330.75
+2025-12-23,Tuesday,December,Cold Brew,9,4.75,42.75
+2025-12-23,Tuesday,December,Cappuccino,34,4.75,161.5
+2025-12-23,Tuesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-23,Tuesday,December,Hot Chocolate,33,4.0,132.0
+2025-12-24,Wednesday,December,Drip Coffee,88,3.0,264.0
+2025-12-24,Wednesday,December,Latte,68,5.25,357.0
+2025-12-24,Wednesday,December,Cold Brew,11,4.75,52.25
+2025-12-24,Wednesday,December,Cappuccino,34,4.75,161.5
+2025-12-24,Wednesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-24,Wednesday,December,Hot Chocolate,33,4.0,132.0
+2025-12-25,Thursday,December,Drip Coffee,94,3.0,282.0
+2025-12-25,Thursday,December,Latte,80,5.25,420.0
+2025-12-25,Thursday,December,Cold Brew,10,4.75,47.5
+2025-12-25,Thursday,December,Cappuccino,32,4.75,152.0
+2025-12-25,Thursday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-25,Thursday,December,Hot Chocolate,31,4.0,124.0
+2025-12-26,Friday,December,Drip Coffee,84,3.0,252.0
+2025-12-26,Friday,December,Latte,79,5.25,414.75
+2025-12-26,Friday,December,Cold Brew,14,4.75,66.5
+2025-12-26,Friday,December,Cappuccino,41,4.75,194.75
+2025-12-26,Friday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-26,Friday,December,Hot Chocolate,42,4.0,168.0
+2025-12-27,Saturday,December,Drip Coffee,131,3.0,393.0
+2025-12-27,Saturday,December,Latte,95,5.25,498.75
+2025-12-27,Saturday,December,Cold Brew,14,4.75,66.5
+2025-12-27,Saturday,December,Cappuccino,41,4.75,194.75
+2025-12-27,Saturday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-27,Saturday,December,Hot Chocolate,36,4.0,144.0
+2025-12-28,Sunday,December,Drip Coffee,121,3.0,363.0
+2025-12-28,Sunday,December,Latte,94,5.25,493.5
+2025-12-28,Sunday,December,Cold Brew,6,4.75,28.5
+2025-12-28,Sunday,December,Cappuccino,48,4.75,228.0
+2025-12-28,Sunday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-28,Sunday,December,Hot Chocolate,45,4.0,180.0
+2025-12-29,Monday,December,Drip Coffee,107,3.0,321.0
+2025-12-29,Monday,December,Latte,70,5.25,367.5
+2025-12-29,Monday,December,Cold Brew,9,4.75,42.75
+2025-12-29,Monday,December,Cappuccino,21,4.75,99.75
+2025-12-29,Monday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-29,Monday,December,Hot Chocolate,27,4.0,108.0
+2025-12-30,Tuesday,December,Drip Coffee,92,3.0,276.0
+2025-12-30,Tuesday,December,Latte,87,5.25,456.75
+2025-12-30,Tuesday,December,Cold Brew,11,4.75,52.25
+2025-12-30,Tuesday,December,Cappuccino,34,4.75,161.5
+2025-12-30,Tuesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-30,Tuesday,December,Hot Chocolate,37,4.0,148.0
+2025-12-31,Wednesday,December,Drip Coffee,85,3.0,255.0
+2025-12-31,Wednesday,December,Latte,73,5.25,383.25
+2025-12-31,Wednesday,December,Cold Brew,4,4.75,19.0
+2025-12-31,Wednesday,December,Cappuccino,18,4.75,85.5
+2025-12-31,Wednesday,December,Pumpkin Spice Latte,0,6.5,0.0
+2025-12-31,Wednesday,December,Hot Chocolate,33,4.0,132.0
