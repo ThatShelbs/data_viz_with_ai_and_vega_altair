@@ -80,7 +80,7 @@ uv run jupyter nbconvert --to notebook --execute --inplace 101_introduction_to_a
 ```
 
 ```powershell
-uv run jupyter nbconvert --to html --output-dir portables 101_introduction_to_altair.ipynb
+uv run jupyter nbconvert --to html --embed-images --output-dir portables 101_introduction_to_altair.ipynb
 ```
 
 ## Datasets and credits
